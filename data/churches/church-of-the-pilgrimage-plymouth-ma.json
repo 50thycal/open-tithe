@@ -1,0 +1,516 @@
+{
+  "schema_version": "1.0",
+  "slug": "church-of-the-pilgrimage-plymouth-ma",
+  "church": {
+    "name": "The Church of the Pilgrimage",
+    "denomination": "United Church of Christ, Southern New England Conference",
+    "street_address": "15 Town Square",
+    "city": "Plymouth",
+    "region": "MA",
+    "country": "US",
+    "location": {
+      "lat": 41.95576,
+      "lng": -70.664467
+    },
+    "website": "https://www.churchofthepilgrimage.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1221621.95,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 13",
+          "accessed": "2026-12-25",
+          "quote": "Total revenue 1,217,775.55"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 12",
+          "accessed": "2026-12-25",
+          "quote": "Total income for 2025 was $1,217,775 which includes the $750,000 lease buyout, a one-time anomaly."
+        },
+        {
+          "type": "county_recorder",
+          "url": "https://titleview.org/plymouthdeeds/",
+          "title": "Plymouth County Registry of Deeds, easement of June 9, 2025, book 60026 page 86",
+          "accessed": "2026-12-25",
+          "quote": "Consideration 759,000.00"
+        }
+      ],
+      "note": "Not a normal year. It includes a one-time 759,000 for selling the lease on the cell tower in the steeple. Without that, 2025 income is 462,621.95. Added up: 1,217,775.55 total income, less 35,000 moved in from the church's own savings, plus 23,523.38 in gifts for set purposes and 15,323.02 earned by two church funds. Left out: a 20,000 entry the report doesn't explain, and an 848.01 paper loss. The church's own figures, not audited. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 303331.13,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 13",
+          "accessed": "2026-12-25",
+          "quote": "Total contributions 279,807.75"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 16",
+          "accessed": "2026-12-25",
+          "quote": "Total RESTRICTED CONTRIBUTIONS 23,523.38"
+        }
+      ],
+      "note": "279,807.75 in pledges, plate and other gifts, plus 23,523.38 given for set purposes such as the building fund and the Good Samaritan fund. Fundraising events (42,775) are under other income. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 918290.82,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 13",
+          "accessed": "2026-12-25",
+          "quote": "AT&T Cell Tower Rental 775,079.51; Total use of space 805,604.51"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_recorder",
+          "url": "https://titleview.org/plymouthdeeds/",
+          "title": "Plymouth County Registry of Deeds, easement of June 9, 2025, book 60026 page 86",
+          "accessed": "2026-12-25",
+          "quote": "Consideration 759,000.00"
+        }
+      ],
+      "note": "Includes the one-time 759,000 cell tower lease sale. Without it, 159,290.82: fundraising 42,775, investment and trust income 69,897.31, rent and use of space 46,604.51, and 14 of other income. The church invested the sale money to replace the monthly tower rent. Left out: 35,000 drawn from its own savings and a 20,000 entry the report doesn't explain. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 34824.98,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Total MISSIONS 30,063.63"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 16",
+          "accessed": "2026-12-25",
+          "quote": "Good Sam Personal Assistance 4,761.35"
+        }
+      ],
+      "note": "30,063.63 of missions spending plus 4,761.35 to help people in need. Some of the special offerings in it may go through the United Church of Christ. The church's 5,470 to its denomination is separate. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 29810.76,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Missions General 21,499.76; Special Offerings 8,311.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 25",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "What the church calls missions: 21,499.76 general plus 8,311 in special offerings. The report doesn't say which of those offerings, if any, went to the denomination. Much of it supports local and overseas charities, but the report gives no amount for each. Republishing terms unclear."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 4761.35,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 16",
+          "accessed": "2026-12-25",
+          "quote": "Good Sam Personal Assistance 4,761.35"
+        }
+      ],
+      "note": "Help for people in need, paid from the church's Good Samaritan fund. Republishing terms unclear."
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 252.87,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Monday Meals 252.87"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 25",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Cash spent on the Monday Meals program, which feeds nearly 30 people a week. Volunteers donate the food, so the program's real cost is higher. Republishing terms unclear."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The 2025 report names charities the church supports, including Habitat for Humanity of Greater Plymouth and the Plymouth Area Coalition for the Homeless, but gives no amount for each. They are inside the missions figure. The one amount near it, 'over $8,000' for Heifer, is what an appeal raised, not a payment shown in the books."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 5470,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Total UCC Conference Donation (Dues) 5,470.00"
+        }
+      ],
+      "note": "5,000 given to the United Church of Christ conference plus 470 in dues. Special offerings that go through the denomination are under missions. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 520921.5,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenditures 504,694.75"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 16",
+          "accessed": "2026-12-25",
+          "quote": "Total RESTRICTED EXPENSES 16,226.75"
+        }
+      ],
+      "note": "504,694.75 in running costs plus 16,226.75 paid from funds held for set purposes, including 7,000 for organ repair. The treasurer says the year would have shown a small deficit without the tower lease sale. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 237614.54,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 14",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 15",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 16",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Added up from the report's staff lines: pay, housing and benefits, plus payroll taxes and workers' compensation insurance. Totals only. Fees for guest preachers and substitutes are left out. Custodian pay is counted here and not in building costs, though the church lists it there. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 183989.94,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 14",
+          "accessed": "2026-12-25",
+          "quote": "Repair & Maintenance 91,045.23; Insurance 50,612.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 12",
+          "accessed": "2026-12-25",
+          "quote": "Building and Grounds which was nearly $15,000 over budget"
+        }
+      ],
+      "note": "Repairs 91,045.23, insurance 50,612 and utilities 29,119.66 are the largest parts. The church's own total is higher because it includes custodian pay, which is in Staff pay here. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No value for sound, video or lighting gear is published. The church spent 1,771.64 on streaming worship in 2025, but the report doesn't say if that bought equipment. In March 2026 its council noted that a mixing board was still needed."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://opportunities.ucc.org/CustomerFTP/5826/Attachments/Church%20of%20the%20Pilgrimage%20Profile%207-2023.pdf",
+      "note": "What building projects cost wasn't found on open pages. A 2023 profile of the church on a United Church of Christ job site covers its building campaign, but the denomination's main site turns AI readers away by name, so nothing from it is used. The church asked for bids on a new roof in 2026, with no price published. Repairs in 2025 are under building costs."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2444700,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://plymouth.patriotproperties.com/Summary.asp?AccountNumber=2248&Card=1",
+          "title": "Town of Plymouth Assessor, 15 Town Square, fiscal 2026",
+          "accessed": "2026-12-25",
+          "quote": "Total value 1,405,300"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://plymouth.patriotproperties.com/Summary.asp?AccountNumber=2207&Card=1",
+          "title": "Town of Plymouth Assessor, 8 Town Square, fiscal 2026",
+          "accessed": "2026-12-25",
+          "quote": "Total value 1,039,400"
+        }
+      ],
+      "note": "Town value for tax records: the church at 15 Town Square (1,405,300) and its hall and offices at 8 Town Square (1,039,400). Land is 737,100 of it. Values are as of January 1, 2025. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://plymouth.patriotproperties.com/Summary.asp?AccountNumber=2248&Card=1",
+          "title": "Town of Plymouth Assessor, 15 Town Square",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://plymouth.patriotproperties.com/Summary.asp?AccountNumber=2207&Card=1",
+          "title": "Town of Plymouth Assessor, 8 Town Square",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "The church and the John Robinson Center. An owner search and a street search both show only these two. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1988109.1,
+      "year": 2025,
+      "period": "As of December 31, 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 17",
+          "accessed": "2026-12-25",
+          "quote": "Total bank and investment accounts 1,988,109.10"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 18",
+          "accessed": "2026-12-25",
+          "quote": "Fund Balances as of December 31, 2025"
+        }
+      ],
+      "note": "Bank and investment accounts. About 794,768 is the money from the 2025 tower lease sale, invested to pay the church about 13,000 a quarter. Another 613,600 may only be used for building costs. One investment account is 30,000 higher on page 18 than on page 17, and the report doesn't say why. Buildings aren't included. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "period": "As of December 31, 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+          "title": "Church of the Pilgrimage, 2025 annual report, page 17",
+          "accessed": "2026-12-25",
+          "quote": "Total liabilities 4,970.48"
+        },
+        {
+          "type": "county_recorder",
+          "url": "https://titleview.org/plymouthdeeds/",
+          "title": "Plymouth County Registry of Deeds, search by owner name",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "No loans. The balance sheet lists only 4,970.48 of payroll items and a tenant's deposit. County records show the last mortgage was released in March 2017, with no newer loan recorded. Republishing terms unclear."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=church of the pilgrimage&state=MA",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No Form 990 filer by this name in Massachusetts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.churchofthepilgrimage.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address, history and newsletters. Its robots file allows AI readers."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://files.constantcontact.com/a7603b4e401/dcafc067-c56e-4de4-aa83-ec8f15abf94f.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "35 pages, full year 2025. Money pages (12 to 18) read by eye. Monthly statement, balance sheet and fund list."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.churchofthepilgrimage.org/weeklynewsletters",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Eight 2026 newsletters read. No totals beyond the annual report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Council minutes, February 24 and March 24, 2026 (linked from the newsletters)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Roof bids under way with no price. A mixing board is still needed. No loans mentioned."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://opportunities.ucc.org/CustomerFTP/5826/Attachments/Church%20of%20the%20Pilgrimage%20Profile%207-2023.pdf",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not used: the denomination's main site turns AI readers away by name, so its other addresses are left to people. A profile of the church from July 2023."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "United Church of Christ yearbook and statistics, Church of the Pilgrimage",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "A web search showed national reports only, with nothing for this church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://plymouth.patriotproperties.com/ owner CHURCH OF THE PIL; street Town Sq",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Two properties. 19 Town Square belongs to the Mayflower Descendants society and was left out."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://titleview.org/plymouthdeeds/ name CHURCH OF THE PILGRIMAGE",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "50 entries to December 24, 2026. Tower easement of June 9, 2025 for 759,000. Last mortgage released March 1, 2017. Two very old mortgages (1967, 1973) show no release in the index."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://plymouthma.viewpointcloud.com/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The permit site showed a check for robots, so it was left alone."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://plymouth-ma.gov/Archive.aspx?AMID=38",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Monthly permit lists are open but run to about 170 pages each. Not searched: permits give estimates, not what was spent."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "Church of the Pilgrimage Plymouth",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Church of the Pilgrimage Plymouth",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "news",
+      "query": "Church of the Pilgrimage Plymouth renovation, cell tower, campaign",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story gives a money figure."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report. 2025 figures come from the church's annual report, property from the town assessor, and the tower lease sale and loan history from county deed records. 2025 income includes a one-time 759,000 lease sale. Not found: grants to each charity, stage and sound gear, and building project costs."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "capital_projects",
+      "url": "https://opportunities.ucc.org/CustomerFTP/5826/Attachments/Church%20of%20the%20Pilgrimage%20Profile%207-2023.pdf",
+      "finds": "What the church's building campaign raised and what the work cost",
+      "steps": "Open the PDF and go to page 16. Look for the repair estimate and the total raised.",
+      "write_down": "The estimate, the total raised, any final cost, and the years. Take only the church's money totals.",
+      "why": "Person only: the denomination's main site turns AI readers away.",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.churchofthepilgrimage.org/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Open the site, follow its link to a recent service video, or visit. Count cameras, screens, projectors, speakers and moving lights.",
+      "write_down": "The count of each, the date, and any brand names you can read",
+      "why": "Person only: the videos are on YouTube, which bars AI readers.",
+      "minutes": 8
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://www.churchofthepilgrimage.org/weeklynewsletters",
+      "finds": "What the new roof costs, once a contract is signed",
+      "steps": "Open the newest newsletters and look for council minutes, a roof contract or the 2026 annual report (due early 2027).",
+      "write_down": "The link, the date, the amount, and whether it is a bid, a contract or money spent",
+      "why": "Browser AI or person: no price was published by December 2026.",
+      "minutes": 6
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

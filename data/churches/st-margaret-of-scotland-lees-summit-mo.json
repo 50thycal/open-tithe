@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-margaret-of-scotland-lees-summit-mo",
+  "church": {
+    "name": "St. Margaret of Scotland Catholic Church",
+    "legal_name": "Parcel titled to The Roman Catholic Diocese of KC-St Jos (Jackson County record)",
+    "denomination": "Roman Catholic (Diocese of Kansas City-St. Joseph)",
+    "street_address": "777 NE Blackwell Rd, Lee's Summit, MO 64086",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": { "lat": 38.92431, "lng": -94.31681 },
+    "website": "https://www.stmos.org/",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2022,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 805663,
+      "year": 2022,
+      "period": "Fiscal year July 1, 2021 to June 30, 2022; cash basis; column 'Total Ord Income' (ordinary income)",
+      "note": "Row for this parish in the Diocese of Kansas City-St. Joseph's 2022 Central Financing Report, 'Report of Parish Income and Expenses'. Figures are reported by the parish to the diocese. The column is 'ordinary' income; the report does not define it, so non-ordinary receipts (for example building-fund or insurance money) may not be included. A newer 2024-2025 edition exists but could not be opened (see manual_lookups).",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Report of Parish Income and Expenses (p. 30)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit,St. Margaret $ 641,611 164,052 805,663 693,685 111,978 86%"
+        }
+      ]
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 641611,
+      "year": 2022,
+      "period": "Fiscal year July 1, 2021 to June 30, 2022; cash basis; column 'Contribution Income'",
+      "note": "Contribution Income column of the parish's row in the diocese's 2022 Central Financing Report; reported by the parish to the diocese. The report does not define the column.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Report of Parish Income and Expenses (p. 30)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit,St. Margaret $ 641,611 164,052 805,663 693,685 111,978 86%"
+        }
+      ]
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 164052,
+      "year": 2022,
+      "period": "Fiscal year July 1, 2021 to June 30, 2022; cash basis; column 'Other Ord Income'",
+      "note": "Other ordinary income column of the parish's row in the diocese's 2022 Central Financing Report; the report does not say what it includes. Contribution 641,611 + other 164,052 = 805,663 total, matching the row.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Report of Parish Income and Expenses (p. 30)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit,St. Margaret $ 641,611 164,052 805,663 693,685 111,978 86%"
+        }
+      ]
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "note": "Checked: parish website (home, Giving, Parish Life, Worthy is the Lamb, Bulletins pages), the current weekly bulletin (Dec 13, 2026) and the December 2026 monthly bulletin, and the diocese's 2022 Central Financing Report, whose parish table has only contribution income, other income, total income, total expense and net columns. The Parish Life page names outreach partners and drives but gives no dollar amounts. Older weekly bulletins on stmos.org/bulletins were not each read. The 2024-2025 Central Financing Report could not be opened; its 2022 edition has no outreach column. That newer report is on a site that turns AI readers away, so this stays open until a person has looked."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "No breakdown of outside giving found in the parish website, current bulletins or the diocese's 2022 Central Financing Report (see giving_outside_total)."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "No direct-aid figure found in the parish website, current bulletins or the diocese's 2022 Central Financing Report (see giving_outside_total)."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "Parish Life page lists a food drive, garden produce for Lee's Summit food pantries and volunteer service, with no costs or volumes. No figure found elsewhere (see giving_outside_total)."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "No grants-to-charities figure found in the parish website, current bulletins or the diocese's 2022 Central Financing Report (see giving_outside_total)."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "year": 2022,
+      "blocked_url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "note": "The 2022 Central Financing Report has no per-parish assessment column. Its Annual Catholic Appeal table credits this parish with 32,615 in total payments (average gift 413); those are parishioners' appeal gifts to the diocese, not a parish assessment, and the table's period is unclear (headed both '2020 Campaign Summary' and 'Receipts July 1, 2021-Oct. 31, 2022'), so it is not used as this field's value. The 2024-2025 Central Financing Report (Adobe viewer) could not be opened and may show more.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Annual Catholic Appeal (p. 26)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit, St. Margaret 32,615 413"
+        }
+      ]
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 693685,
+      "year": 2022,
+      "period": "Fiscal year July 1, 2021 to June 30, 2022; cash basis; column 'Total Ord Expense'",
+      "note": "Total ordinary expense in the parish's row of the diocese's 2022 Central Financing Report; reported by the parish. Net income 111,978; expenses were 86% of income per the row.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Report of Parish Income and Expenses (p. 30)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit,St. Margaret $ 641,611 164,052 805,663 693,685 111,978 86%"
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "note": "No personnel line found. The parish publishes no budget or annual report on stmos.org (home, Giving, Parish Life, Bulletins pages and current bulletins checked); the parish does not file a Form 990 (IRS treats it as a church); the diocese's 2022 Central Financing Report gives only total expense per parish. The 2024-2025 edition could not be opened; if it has a different layout this should be rechecked. That newer report is on a site that turns AI readers away, so this stays open until a person has looked."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "note": "No facilities/operations line found. Same sources checked as staff_compensation_total: parish website and current bulletins (no budget), no Form 990, and the diocese's 2022 Central Financing Report (total expense only). The 2024-2025 edition could not be opened. That newer report is on a site that turns AI readers away, so this stays open until a person has looked."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://conradschmitt.com/project/st-margaret-of-scotland-lees-summit-mo/",
+      "note": "No AV integrator case study, technical job post or news found. The Conrad Schmitt project page (decorative painting and furnishings for what it calls 'a new build') carries interior photos dated March 2026, and the parish's Worthy is the Lamb page shows construction progress; text-only browsing cannot view photos, so the photo method could not be applied. On the to-do list."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "note": "The parish's 'Worthy is the Lamb' Church Furnishings Fundraiser page (2025-2026) speaks of a 'historic rebuilding of its parish building' and an 'interior rebuild', with a 'First Phase Completed' milestone; the Conrad Schmitt page calls the church 'a new build'. No cost, amount raised or permit valuation is published. City of Lee's Summit permits (CityView) refuse automated readers: on the to-do list."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2405000,
+      "year": 2024,
+      "note": "Jackson County Market_Value_Total, tax year 2024, for parcel 53-800-03-01-00-0-00-000 at the church's address (777 NE Blackwell Rd), titled to 'THE ROMAN CATHOLIC DIOCESE OF KC-ST JOS'; land use 2230 Church; exemption E09 Religious; taxable value 0; parcel about 625,653 sq ft (about 14.4 acres). Market value used. The parish's website describes a rebuild of the church in 2025-2026, so the 2024 value may predate that work. The diocese also owns other Lee's Summit parcels (including residential parcels), but the county record does not tie any of them to this parish, so none is counted.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27%25777+NE+BLACKWELL%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer (ArcGIS JSON), situs 777 NE BLACKWELL",
+          "accessed": "2026-12-24",
+          "quote": "owner_info: THE ROMAN CATHOLIC DIOCESE OF KC-ST JOS; situs_address: 777 NE BLACKWELL RD; Market_Value_Total: 2405000; Taxable_Value_Total: 0"
+        }
+      ]
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "note": "One parcel at the church's address, titled to the Roman Catholic Diocese of Kansas City-St. Joseph. Searches by address (Blackwell + Catholic) and by owner (Catholic owners in Lee's Summit; 'ST MARGARET') found no other parcel tied to this parish. Includes 0 residential parcels. Whether the parish uses one of the diocese's other Lee's Summit parcels (for example as a rectory) is not shown in the county record.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27%25BLACKWELL%25%27+AND+owner_info+LIKE+%27%25CATHOLIC%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer (ArcGIS JSON), situs Blackwell and Catholic owner",
+          "accessed": "2026-12-24",
+          "quote": "1 feature: parcel_number 53-800-03-01-00-0-00-000, 777 NE Blackwell Rd, land use 2230 Church"
+        }
+      ]
+    },
+    "other_assets": {
+      "status": "sourced",
+      "value": 1619334,
+      "year": 2022,
+      "minimum": true,
+      "period": "Deposit balance at June 30, 2022",
+      "note": "Parish funds on deposit with the diocese's Deposit and Loan Fund, from the diocese's own Statement of Parish Funds on Deposit (balance 7/1/2021 1,591,241; withdrawals 0; deposits 28,093; balance 6/30/2022 1,619,334). Other cash, investments or vehicles held outside the diocese are not shown, so this is a minimum.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Statement of Parish Funds on Deposit (p. 33)",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit, St. Margaret 1,591,241 0 28,093 1,619,334"
+        }
+      ]
+    },
+    "debt_total": {
+      "status": "blocked",
+      "year": 2022,
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "The diocese's 2022 Statement of Parish Loans lists no loan for this parish as of June 30, 2022, and the county parcel record shows no mortgage company. Loans from outside lenders, and any loan taken for the 2025-2026 rebuild, would show in the Jackson County Recorder of Deeds (a name-search form, person only) or in the diocese's 2024-2025 Central Financing / Deposit and Loan Fund reports (Adobe viewer, could not be opened). Not recorded as zero.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+          "title": "Diocese of Kansas City-St. Joseph, 2022 Central Financing Report, Statement of Parish Loans",
+          "accessed": "2026-12-24",
+          "quote": "No row for St. Margaret in the Statement of Parish Loans (the Lee's Summit row listed is Presentation)"
+        }
+      ]
+    }
+  },
+  "search_log": [
+    { "source_type": "other", "query": "https://opentithe.vercel.app/api/churches", "result": "found", "date": "2026-12-24", "note": "4 churches listed (1 real, 3 demo); St. Margaret of Scotland not on the site under any name. New report." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=St.%20Margaret%20of%20Scotland%20Catholic%20Church&state=MO", "result": "not_applicable", "date": "2026-12-24", "note": "Only match is St Margaret Of Scotland Catholic Church, Saint Louis MO, EIN 43-0653523: a different parish (same-name trap)." },
+    { "source_type": "propublica", "query": "https://projects.propublica.org/nonprofits/organizations/430653523", "result": "not_applicable", "date": "2026-12-24", "note": "Saint Louis parish; IRS designates it a church, no 990s. Rejected look-alike." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=St%20Margaret&state=MO", "result": "not_found", "date": "2026-12-24", "note": "3 results, none in Lee's Summit (two St. Louis parishes, one Richmond Heights charity)." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=Diocese%20of%20Kansas%20City%20St%20Joseph&state=MO", "result": "found", "date": "2026-12-24", "note": "Parent bodies: Catholic Diocese of KC-St Joseph 44-0546494; Real Estate Corporation 47-2787799; Real Estate Trust 47-2772212; Deposit and Loan Fund 47-2758298. No Form 990 data." },
+    { "source_type": "irs_form_990", "query": "https://apps.irs.gov/app/eos/", "result": "blocked", "date": "2026-12-24", "note": "Search app needs JavaScript. Not on the to-do list: it would fill no field (ProPublica already shows the parish has no 990)." },
+    { "source_type": "denomination_report", "query": "https://kcsjcatholic.org/parish/st-margaret-of-scotland", "result": "found", "date": "2026-12-24", "note": "Diocese parish page; links parish website stmos.org. No parish finances." },
+    { "source_type": "church_website", "query": "https://stmos.org", "result": "found", "date": "2026-12-24", "note": "Address 777 NE Blackwell Rd, Lee's Summit MO 64086. No finance, stewardship or annual report pages. No school listed." },
+    { "source_type": "church_website", "query": "https://www.stmos.org/giving", "result": "not_found", "date": "2026-12-24", "note": "Online giving page; no figures." },
+    { "source_type": "church_website", "query": "https://www.stmos.org/worthy-is-the-lamb", "result": "found", "date": "2026-12-24", "note": "'Worthy is the Lamb' Church Furnishings Fundraiser 2025-2026; interior rebuild; no goal, raised amount or cost stated." },
+    { "source_type": "church_website", "query": "https://www.stmos.org/parish-life", "result": "not_found", "date": "2026-12-24", "note": "Outreach activities named (food pantry produce, Catholic Charities giving tree, thrift shop volunteering); no dollar amounts." },
+    { "source_type": "church_website", "query": "https://www.stmos.org/bulletins", "result": "not_found", "date": "2026-12-24", "note": "List of weekly and monthly bulletin links (Jun-Dec 2026); no figures on the page." },
+    { "source_type": "church_website", "query": "https://conta.cc/3XD3gYD (weekly bulletin Dec 13, 2026)", "result": "not_found", "date": "2026-12-24", "note": "No offertory, budget or campaign figures." },
+    { "source_type": "church_website", "query": "https://conta.cc/3V92im9 (monthly bulletin Dec 2026)", "result": "not_found", "date": "2026-12-24", "note": "No offertory, budget, campaign or outreach figures." },
+    { "source_type": "church_website", "query": "site:stmos.org (annual report OR budget OR financial OR stewardship OR offertory)", "result": "not_found", "date": "2026-12-24", "note": "Only other parishes' pages returned (St. Louis, Toronto and others), rejected." },
+    { "source_type": "church_annual_report", "query": "https://irp.cdn-website.com/7be49825/files/uploaded/ (Summary of Campaign, Detailed Campaign Info, 20261025 Q-A for Capital Campaign)", "result": "not_applicable", "date": "2026-12-24", "note": "Returned by searches for this church but they are Sacred Heart parish, Warrensburg MO capital-campaign documents. Rejected look-alike." },
+    { "source_type": "denomination_report", "query": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf", "result": "found", "date": "2026-12-24", "note": "FY 7/1/2021-6/30/2022 per-parish tables: income and expenses (p. 30), funds on deposit (p. 33), Annual Catholic Appeal (p. 26), parish loans (no St. Margaret row). No assessment column." },
+    { "source_type": "denomination_report", "query": "https://kcsjcatholic.org/office/finance-management-services/diocesan-finance-office/", "result": "found", "date": "2026-12-24", "note": "Links 2024-2025 Central Financing Report and Deposit & Loan Fund Report as Adobe Acrobat share links." },
+    { "source_type": "denomination_report", "query": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78", "result": "blocked", "date": "2026-12-24", "note": "2024-2025 Central Financing Report in Adobe viewer; refused automated readers. On the to-do list." },
+    { "source_type": "denomination_report", "query": "https://kcsjcatholic.org/2026/02/2025-bishops-report-to-the-diocese/", "result": "found", "date": "2026-12-24", "note": "Diocese-wide statements FY ending 6/30/2025 only (parish deposits held by the Deposit and Loan Fund). Used in parent_body." },
+    { "source_type": "denomination_report", "query": "kcsjcatholic.org \"Central Financing Report\" 2023 OR 2024 OR 2025 (two searches)", "result": "not_found", "date": "2026-12-24", "note": "No 2023 or 2024 per-parish PDF found; results for other dioceses and other St. Margaret parishes rejected." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27%25777+NE+BLACKWELL%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "Parcel 53-800-03-01-00-0-00-000, owner Roman Catholic Diocese of KC-St Jos, market value 2,405,000, tax year 2024, Jackson County." },
+    { "source_type": "county_assessor", "query": "Jackson County ArcGIS: situs_address LIKE '%BLACKWELL%' AND owner_info LIKE '%CATHOLIC%'", "result": "found", "date": "2026-12-24", "note": "Only the church parcel." },
+    { "source_type": "county_assessor", "query": "Jackson County ArcGIS: owner_info LIKE '%CATHOLIC%' AND situs_city LIKE '%LEES%'", "result": "found", "date": "2026-12-24", "note": "5 diocese-owned Lee's Summit parcels; only the church parcel is tied to this parish by its address. Others not counted." },
+    { "source_type": "county_assessor", "query": "Jackson County ArcGIS: owner_info LIKE '%DIOCESE OF KC%'", "result": "not_applicable", "date": "2026-12-24", "note": "Diocese parcels elsewhere and another parish's (Murray Rd) parcels; output truncated. None added." },
+    { "source_type": "county_assessor", "query": "Jackson County ArcGIS: owner_info LIKE '%ST MARGARET%'", "result": "not_applicable", "date": "2026-12-24", "note": "Only privately owned homes matched; no church parcels. Details not recorded." },
+    { "source_type": "county_recorder", "query": "https://aumentumweb.jacksongov.org/", "result": "blocked", "date": "2026-12-24", "note": "Recorder of Deeds name search (person only); not visited. On the to-do list for debt_total." },
+    { "source_type": "building_permit", "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/", "result": "blocked", "date": "2026-12-24", "note": "City of Lee's Summit CityView portal refused the reader (person only). On the to-do list." },
+    { "source_type": "building_permit", "query": "https://cityofls.net/ds/doing-business/maps-plans/current-development-activities-map", "result": "not_found", "date": "2026-12-24", "note": "Interactive map; no list entry for 777 NE Blackwell readable." },
+    { "source_type": "building_permit", "query": "\"777 NE Blackwell\" Lee's Summit church permit OR construction OR site plan; devservices.cityofls.net \"St. Margaret\"", "result": "not_found", "date": "2026-12-24", "note": "Permit files returned were for other churches and projects (opened two, plus a state sewer permit for a nearby development); none for this church." },
+    { "source_type": "integrator_case_study", "query": "https://conradschmitt.com/project/st-margaret-of-scotland-lees-summit-mo/", "result": "found", "date": "2026-12-24", "note": "Decorative painting and furnishings for 'a new build'; photos dated March 2026; no dollar figures, no AV gear named." },
+    { "source_type": "other", "query": "https://issuu.com/straubcon/docs/religious_brochure", "result": "not_found", "date": "2026-12-24", "note": "Construction firm brochure; no project entry for this church." },
+    { "source_type": "ecfa", "query": "https://ecfa.org/members", "result": "blocked", "date": "2026-12-24", "note": "Member search is a form (person only); not visited. Not on the to-do list: membership fills no field." },
+    { "source_type": "ministrywatch", "query": "https://ministrywatch.com/?s=St+Margaret+of+Scotland; web search ministrywatch St. Margaret of Scotland Lee's Summit", "result": "not_found", "date": "2026-12-24", "note": "Site search refused automated readers; web search found no MinistryWatch profile for the parish." },
+    { "source_type": "news", "query": "St. Margaret of Scotland Lee's Summit church rebuild fire; \"St. Margaret of Scotland\" \"Lee's Summit\" building rebuild OR renovation OR construction", "result": "not_found", "date": "2026-12-24", "note": "No news story about this parish's money or property; results were other churches." },
+    { "source_type": "news", "query": "\"St. Margaret of Scotland\" \"Lee's Summit\" donation OR loan OR lawsuit OR campaign OR expansion; new church dedicated OR groundbreaking", "result": "not_found", "date": "2026-12-24", "note": "No relevant story. Diocese's Jan 2025 Lee's Summit strategic plan article names the parish but gives no figures." },
+    { "source_type": "news", "query": "https://issuu.com/dkcsj/docs/catholic_key_april_-_may_2026 and catholic_key_june-july_2022 story", "result": "not_found", "date": "2026-12-24", "note": "Diocesan magazine pages on issuu; article text not readable, no mention of this parish found." },
+    { "source_type": "faa_registry", "query": "https://registry.faa.gov/AircraftInquiry", "result": "blocked", "date": "2026-12-24", "note": "Name-search form (person only); not visited and not on the to-do list (no sign of aircraft)." },
+    { "source_type": "other", "query": "https://gcatholic.org/churches/usa-09/35747", "result": "found", "date": "2026-12-24", "note": "Address and plus code 86C7WMFM+P7, decoded to 38.92431, -94.31681 for church.location. Nominatim refused automated readers." }
+  ],
+  "church_response": { "status": "none" },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude (Opus 5.5), text-only browsing",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "First research run. Diocese 2022 Central Financing Report row gives FY2022 income 805,663, contributions 641,611, expense 693,685 and 1,619,334 on deposit with the diocese; Jackson County church parcel 2,405,000 (2024). Newer diocesan report, permits and recorder are on the to-do list."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "Changed three figures from no public source to source not open yet, because the diocese's newest financial report hasn't been read."
+    }
+  ],
+  "last_updated": "2026-12-26",
+  "parent_body": {
+    "name": "Catholic Diocese of Kansas City-St. Joseph",
+    "ein": "44-0546494",
+    "relation": "Holds title to the church parcel (county owner 'The Roman Catholic Diocese of KC-St Jos'), holds parish funds on deposit through its Deposit and Loan Fund (EIN 47-2758298), and publishes each parish's income and expenses in its Central Financing Report.",
+    "figures": [
+      {
+        "label": "Total ordinary income, all parishes (Report of Parish Income and Expenses grand total)",
+        "value": 95192127,
+        "year": 2022,
+        "covers": "all parishes of the diocese, FY July 2021-June 2022, cash basis",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+            "accessed": "2026-12-24",
+            "quote": "GRAND TOTALS: $ 52,989,160 $ 42,202,966 $ 95,192,127 $ 84,358,686 $ 10,833,440"
+          }
+        ]
+      },
+      {
+        "label": "Total ordinary expense, all parishes",
+        "value": 84358686,
+        "year": 2022,
+        "covers": "all parishes of the diocese, FY July 2021-June 2022, cash basis",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+            "accessed": "2026-12-24",
+            "quote": "GRAND TOTALS: $ 52,989,160 $ 42,202,966 $ 95,192,127 $ 84,358,686 $ 10,833,440"
+          }
+        ]
+      },
+      {
+        "label": "Parish funds on deposit with the diocese, balance June 30, 2022",
+        "value": 28682674,
+        "year": 2022,
+        "covers": "all parishes of the diocese",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+            "accessed": "2026-12-24",
+            "quote": "GRAND TOTALS: $ 24,317,685 $ 6,546,055 $ 10,911,043 $ 28,682,674"
+          }
+        ]
+      },
+      {
+        "label": "Annual Catholic Appeal total payments received",
+        "value": 1771020,
+        "year": 2022,
+        "covers": "diocese-wide appeal; table period unclear (headed 2020 campaign and July 2021-Oct 2022 receipts)",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+            "accessed": "2026-12-24",
+            "quote": "Total Amount Pledged 1,828,934 Total Payments Received $1,771,020"
+          }
+        ]
+      },
+      {
+        "label": "Parish deposits held by the Deposit and Loan Fund (liability on its balance sheet)",
+        "value": 52896074,
+        "year": 2025,
+        "covers": "all parishes, fiscal year ending June 30, 2025",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://kcsjcatholic.org/2026/02/2025-bishops-report-to-the-diocese/",
+            "accessed": "2026-12-24",
+            "quote": "Parish Deposits $52,896,074 (2025)"
+          }
+        ]
+      }
+    ]
+  },
+  "manual_lookups": [
+    {
+      "field": "revenue_total",
+      "url": "https://kcsjcatholic.org/office/finance-management-services/diocesan-finance-office/",
+      "finds": "The parish's newer income, spending, savings with the diocese and any diocesan loan (fiscal 2024-25)",
+      "steps": "Tap '2024-2025 Central Financing Report'. Find the table 'Report of Parish Income and Expenses' and the row 'Lee's Summit, St. Margaret'. Then check 'Parish Funds on Deposit', 'Parish Loans' and any assessment table for the same row.",
+      "write_down": "Contribution income, other income, total income, total expense; deposit balance 6/30/2025; any loan balance; any assessment; any line for staff pay, buildings or outreach; the page numbers",
+      "why": "Person only: the file is on a site that bars AI readers.",
+      "minutes": 5
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "finds": "Building permits for the church's rebuild and what the city lists as their job value",
+      "steps": "Open permit search, search by address: 777 NE Blackwell (try also 777 NE BLACKWELL RD). Open each permit from 2023 to today.",
+      "write_down": "Each permit: number, date issued, type of work, job valuation (if shown)",
+      "why": "Person only: the city's permit site blocks AI browsers.",
+      "minutes": 8
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.jacksongov.org/Government/Departments/Recorder-of-Deeds/Searching-Documents-Online",
+      "finds": "Any mortgage or deed of trust on the church property, and whether it was paid off",
+      "steps": "Open the free online documents search. Search name: ROMAN CATHOLIC DIOCESE OF KC, From 2018 to today, document type deed of trust. Open only ones naming 777 NE Blackwell or parcel 53-800-03-01-00-0-00-000.",
+      "why": "Person only: the county's deed site turns automated readers away.",
+      "write_down": "Each deed of trust on that parcel: date, lender type (bank, diocese, other), amount; and any release date",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://conradschmitt.com/project/st-margaret-of-scotland-lees-summit-mo/",
+      "finds": "The sound, lighting, screens and cameras visible in the new church interior",
+      "steps": "Look through the interior photos (and the photos on https://www.stmos.org/worthy-is-the-lamb). Count the equipment you can see.",
+      "why": "Person only: counting equipment takes a person's eye.",
+      "write_down": "How many speakers, screens or projectors, cameras, stage lights and mixing desks",
+      "minutes": 10
+    }
+  ]
+}

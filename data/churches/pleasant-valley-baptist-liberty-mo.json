@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "slug": "pleasant-valley-baptist-liberty-mo",
+  "church": {
+    "name": "Pleasant Valley Baptist Church",
+    "legal_name": "Pleasant Valley Baptist Church",
+    "denomination": "Southern Baptist",
+    "street_address": "1600 N 291 Hwy, Liberty, MO 64068",
+    "city": "Liberty",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 39.265086,
+      "lng": -94.452495
+    },
+    "website": "https://pleasantvalley.org/",
+    "ein": "43-0994982",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 9085740,
+      "year": 2025,
+      "period": "Year end 2025. The page doesn't say which month the year ends.",
+      "sources": [
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+          "title": "ECFA member profile, Pleasant Valley Baptist Church, Liberty, MO",
+          "accessed": "2026-12-25",
+          "quote": "Total Revenue $9,226,307.00 (2023) $9,342,059.00 (2024) $9,085,740.00 (2025)"
+        }
+      ],
+      "note": "Whole church, from its own financial statements as given to ECFA, a group that accredits churches on financial standards. Earlier years: 9,342,059 (2024) and 9,226,307 (2023). Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 7873214,
+      "year": 2025,
+      "period": "Year end 2025. The page doesn't say which month the year ends.",
+      "sources": [
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+          "title": "ECFA member profile, Pleasant Valley Baptist Church, Liberty, MO",
+          "accessed": "2026-12-25",
+          "quote": "Cash Donations $7,808,198.00 (2025); Noncash Donations $65,016.00 (2025)"
+        }
+      ],
+      "note": "Added up: 7,808,198 in cash + 65,016 in goods or property. The same lines come to 8,155,369 for 2024 and 8,292,718 for 2023. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 1212526,
+      "year": 2025,
+      "period": "Year end 2025. The page doesn't say which month the year ends.",
+      "sources": [
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+          "title": "ECFA member profile, Pleasant Valley Baptist Church, Liberty, MO",
+          "accessed": "2026-12-25",
+          "quote": "Other Revenue $933,589.00 (2023) $1,186,690.00 (2024) $1,212,526.00 (2025)"
+        }
+      ],
+      "note": "The page doesn't say what it is made of. The church runs a part-time preschool that charges tuition, and files a yearly tax return for side income (Form 990-T) that showed no taxable income for 2025. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "No total is published. The church's missions, giving, care and food kit pages give no amounts. Its ECFA page puts all ministry spending in one 'Program' line (8,139,219 in 2025), which isn't giving to others. The Missouri Baptist Convention's 2025 annual shows zeros for this church, which means it sent no yearly statistics. Money sent through the convention is under denominational giving."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church describes a Missions Fund and work at home and abroad, with no dollar figures. The 77,250 it sent through the Missouri Baptist Convention for named causes in 2024 is counted under denominational giving, and the report doesn't say which causes."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The church's care and community resources pages give no amounts."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church lists community food kits, a city service effort and a part-time preschool, with no program costs. The preschool charges tuition, so it isn't counted as a free program."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The church names partner groups but publishes no grant amounts, and it files no Form 990, where grants would be listed."
+    },
+    "denominational_giving": {
+      "status": "sourced",
+      "value": 80500,
+      "year": 2024,
+      "period": "Calendar 2024, as labeled by the report",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/general/annual-giving-report-2024.pdf",
+          "title": "Missouri Baptist Convention, 2024 Annual Giving Report, West Central Region, printed page 38",
+          "accessed": "2026-12-25",
+          "quote": "Liberty, Pleasant Valley $3,250.00 $0.00 $77,250.00"
+        }
+      ],
+      "note": "Money the Missouri Baptist Convention recorded from this church: 3,250 to the Cooperative Program (the shared Baptist fund), 0 to the Missouri Missions Offering and 77,250 designated by the church for named causes, which the report doesn't list. Money sent straight to national Baptist boards or the local association may not be in it. A year older than the income figures. The 2025 annual lists 2,750 to the Cooperative Program and doesn't show designated gifts. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 9277250,
+      "year": 2025,
+      "period": "Year end 2025. The page doesn't say which month the year ends.",
+      "sources": [
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+          "title": "ECFA member profile, Pleasant Valley Baptist Church, Liberty, MO",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $7,262,145.00 (2023) $8,077,042.00 (2024) $9,277,250.00 (2025)"
+        }
+      ],
+      "note": "Program 8,139,219 + administrative 1,088,639 + fundraising 49,392. That is 191,510 more than income in 2025; income was higher than spending by 1,265,017 in 2024 and 1,964,162 in 2023. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "No staff pay total is published. Checked: the church's giving, personnel team, finance team, treasurer and jobs pages (one open job, no pay stated), its ECFA page (totals only), the Missouri Baptist Convention's 2025 annual and tax filings (the church isn't required to file a Form 990)."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "No building or upkeep cost is published. The church's properties team page mentions budgets for maintenance, utilities and remodeling without amounts, and the ECFA page gives totals only."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. An undated trade article lists the Liberty worship center's sound, lighting, video and camera gear with no prices, and a June 2016 trade article describes 120 new LED house lights with no price, only a utility rebate of more than $45,000. The lists are too old to price today's equipment, so no estimate was made."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://www.libertymissouri.gov/",
+      "note": "No amount was found. A builder's page describes a finished student-area renovation with a venue for about 300 people, with no cost or date. The city's permit reports sit on a website whose rules shut out Claude by name, so permits weren't checked."
+    },
+    "property_value": {
+      "status": "no_public_source",
+      "note": "The county's parcel record for the campus shows an appraised and assessed value of 0 for both 2025 and 2026. Churches don't pay property tax and the county seems to list no value for exempt land, so 0 is not what it's worth. The church's ECFA page gives total assets of 24,254,129 for 2025, which covers buildings, cash and everything else together."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gisweb.claycountymo.gov/ps/",
+          "title": "Clay County Assessor Parcel Search, parcel 14307000400100",
+          "accessed": "2026-12-25",
+          "quote": "PLEASANT VALLEY BAPTIST CHURCH LT 1 EXC ROW; 1600 N 291 HWY"
+        }
+      ],
+      "note": "The main campus. Shown as 'at least' because the county's search takes an address or subdivision but not an owner's name, so land elsewhere wouldn't show up. The other 15 parcels in the 'Pleasant Valley Baptist Church' subdivision have other owners. A 2010 news story mentions a second campus near the airport; the church's site shows only Liberty today. The county site shows no terms of use. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "note": "Cash and investments aren't shown apart from buildings. The ECFA page gives one figure for everything the church owns: 24,254,129 at the end of 2025, or 23,773,334 after what it owes. The federal aircraft registry wasn't searched, because its page treats use as consent to monitoring."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 480795,
+      "year": 2025,
+      "period": "Year end 2025. The page doesn't say which month the year ends.",
+      "sources": [
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+          "title": "ECFA member profile, Pleasant Valley Baptist Church, Liberty, MO",
+          "accessed": "2026-12-25",
+          "quote": "Total Liabilities $930,436.00 (2023) $400,238.00 (2024) $480,795.00 (2025)"
+        }
+      ],
+      "note": "Everything the church owes, including unpaid bills and any loans. The page doesn't split out loans, so the loan balance could be lower or zero. It was 400,238 in 2024 and 930,436 in 2023. Loan records at the county weren't seen: the recorder's site didn't load. Republishing terms unclear."
+    }
+  },
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.claycountymo.gov/",
+      "finds": "Any building loans and whether they were paid off",
+      "steps": "Find the Recorder of Deeds page and open its online record search. Read its terms first. Search the owner name PLEASANT VALLEY BAPTIST CHURCH.",
+      "write_down": "Each deed of trust: date, lender, amount, and any release date",
+      "why": "Person only: the county's main site turns AI readers away, and the search site didn't load for the AI.",
+      "minutes": 10
+    },
+    {
+      "field": "property_parcels",
+      "url": "https://collector.claycountymo.gov/",
+      "finds": "Other land the church owns, and any value the county lists",
+      "steps": "Search the business name PLEASANT VALLEY BAPTIST CHURCH.",
+      "write_down": "The number of parcels, and each one's value and year. Leave out the address of any house.",
+      "why": "Person only: the site's rules turn AI readers away.",
+      "minutes": 5
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://www.libertymissouri.gov/",
+      "finds": "Building permits for the campus and the job values",
+      "steps": "Look for the monthly permit reports, or ask the search for 1600 N 291.",
+      "write_down": "For each permit: number, date, type of work and value",
+      "why": "Person only: the city site's rules turn AI readers away.",
+      "minutes": 10
+    },
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "finds": "Whether the church owns an aircraft",
+      "steps": "Read the notice first. Type PLEASANT VALLEY BAPTIST in Name and press Submit.",
+      "write_down": "None found, or each aircraft's type and year",
+      "why": "Person only: using the page means consenting to monitoring.",
+      "minutes": 2
+    }
+  ],
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 churches listed. This church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/430994982",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "EIN 43-0994982. The IRS lists it under the Missouri Baptist Convention's name, with this church as the second name. No Form 990, which is normal for a church. Form 990-T (side income) filed for 2011 to 2025."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/430994982/202623209339302217/full",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025 Form 990-T. Names Pleasant Valley Baptist Church, 1600 N 291 Hwy, Liberty. No taxable side income. Confirms the EIN and address."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Look-alike check: 'Pleasant Valley Baptist Church' in Missouri",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Rejected: churches of the same name in Rogersville (EIN 43-1908482) and Salem (EIN 43-1331914)."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://media.mobaptist.org/public/general/annual-giving-report-2024.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024 giving report, West Central Region, printed page 38: 3,250 Cooperative Program, 0 state offering, 77,250 designated. No terms on republishing seen."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=301",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025 annual, printed page 295. This church's statistics are all zeros, so it sent no yearly profile; the zeros aren't used as figures. Cooperative Program 2,750."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://media.mobaptist.org/public/general/generosityreport-2025-digital.pdf",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "2025 generosity report has no table by church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gisweb.claycountymo.gov/ps/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Searched 1600 N 291 Hwy: one parcel, owned by the church, use code 90. Appraised and assessed values show 0 for 2025 and 2026. No robots file and no terms page seen."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Clay County parcel search, subdivision PLEASANT VALLEY BAPTIST",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "16 parcels in the subdivision. Only the campus (Lot 1) belongs to the church; the rest have other owners. No owner-name search is offered."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://collector.claycountymo.gov/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the county tax site's robots file turns Claude's readers away by name. Not used."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "http://recorder.claycogov.com/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Didn't load: its robots file timed out, so its rules couldn't be read and nothing was searched. Not looked up is not the same as no loan."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/give/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Ways to give and ECFA membership, no budget or totals. Robots file allows reading."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/missions",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Describes a Missions Fund and work in several regions. No dollar figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/financeteam/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Says the financial records are audited every year. No figures, and the audit isn't posted."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/propertiesteam/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Describes upkeep budgets without amounts. The personnel and missions team pages have no figures either."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/kids-connection-learning-center-2/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Part-time preschool run by the church, 270 or 300 a month in 2026-27. No enrollment or income total."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://pleasantvalley.org/page-sitemap.xml",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Read the titles in the lists of 78 pages and most of 126 posts, looking for a budget, annual report, campaign or second campus. A 'nextchapter' page listed in an older copy is gone. The care, community, food kit, updates and treasurer pages have no figures."
+    },
+    {
+      "source_type": "job_posting",
+      "query": "https://pleasantvalley.apscareerportal.com/jobs",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One open full-time job in Liberty. Benefits listed, no pay stated."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-profile/?id=4498f1d0-15a9-48ea-b952-2d3d645063d8",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Member since November 30, 2016. Three years of income, spending, assets and debts, 'per the organization's financial statements'. Robots file allows the page. No terms on republishing seen."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch \"Pleasant Valley Baptist Church\"",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Web search only. No MinistryWatch profile came up."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation, 2025 grant list: this church isn't on it. Other donor funds weren't read in full, since the church's own giving total is known."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://tfwm.com/?p=138",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Undated article on the Liberty campus: main building opened 1997, over 200,000 square feet, 1,700 seats, and a full gear list with no prices."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.churchproduction.com/news/chroma-q-inspire-house-lights-transform-pleasant-valley-baptist/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "June 2016: 120 LED house lights, no price. Utility rebate of more than $45,000."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://pearce-construction.squarespace.com/news/pleasant-valley-baptist-church-renovations-are-complete",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Student-area renovation finished. No cost or date."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.libertymissouri.gov/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the city site's robots file turns Claude's readers away by name. One monthly permit report had been opened through a page reader before the rules were read; nothing from it is used."
+    },
+    {
+      "source_type": "news",
+      "query": "\"Pleasant Valley Baptist Church\" Liberty Missouri building, campaign, loan, lawsuit",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story about this church's money, loans or lawsuits. A Baptist News story on giving is about Second Baptist, Liberty, a different church."
+    },
+    {
+      "source_type": "news",
+      "query": "https://baptistnews.com/article/seasons-churches-adapt-to-change-by-planting-multiple-campuses/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "June 2010: mentions a second campus near the airport, started about 2009. Whether it still exists wasn't confirmed; the church's site shows only Liberty."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the page says using it means consenting to monitoring, which is a person's choice. Not searched."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Income, spending and debts for 2025 come from the church's ECFA page, and money sent to the denomination from the state convention's 2024 report. No split for giving to others, staff pay or buildings is published."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

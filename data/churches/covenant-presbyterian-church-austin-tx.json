@@ -1,0 +1,492 @@
+{
+  "schema_version": "1.0",
+  "slug": "covenant-presbyterian-church-austin-tx",
+  "church": {
+    "name": "Covenant Presbyterian Church",
+    "denomination": "Presbyterian Church (U.S.A.), Mission Presbytery",
+    "street_address": "3003 Northland Drive",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.3347,
+      "lng": -97.7531
+    },
+    "website": "https://covenant.org/",
+    "files_form_990": "unknown",
+    "attendance_estimate": 687
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 8900534,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Total Income $8,900,534 (2025), $6,929,869 (2024)"
+        }
+      ],
+      "note": "Reported by the church to its denomination. Includes 1,750,935 given to the building fund, and other income of 1,534,286 that isn't broken down. Was 6,929,869 in 2024 and 7,316,192 in 2023. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 7064545,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Regular Contribution $5,313,610; Bequests $0; Capital Building Funds $1,750,935"
+        }
+      ],
+      "note": "Added up: 5,313,610 regular gifts + 1,750,935 for the building fund. No bequests reported. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 1835989,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Investment Income $301,703; Other Income $1,534,286"
+        }
+      ],
+      "note": "Added up: 301,703 investment income + 1,534,286 other income. The denomination doesn't say what the other income is. The church runs a preschool, whose fees may be in it. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 876775,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Local Mission $681,957; Other Mission $194,818"
+        }
+      ],
+      "note": "Added up: Local Mission 681,957 + Other Mission 194,818. Was 952,092 in 2024. Church money for the denomination is shown separately. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church reported 194,818 of 'Other Mission' for 2025, but nothing says how much of it went abroad or to mission agencies. It's in the given-back total."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "No yearly total for direct help to people in need was found on open pages. The church's 2023 annual report isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "No dollar total was found on open pages. The church's 2023 annual report isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "The church's 2023 annual report names some gifts to local groups. It isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it. In August 2026 the church announced 200,000 for four groups, including Foundation Communities and Undue Medical Debt. An October 2026 news story describes the medical debt gift as done, but whether the rest was paid wasn't confirmed, so no yearly figure is entered.",
+      "sources": [
+        {
+          "type": "news",
+          "url": "https://pcusa.org/news-storytelling/news/2026/9/10/covenant-church-austin-texas-directs-200k-help-its-neighbors-overcome-financial-barriers",
+          "title": "PC(USA) news, September 10, 2026",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "news",
+          "url": "https://www.beckershospitalreview.com/finance/14m-in-medical-debt-erased-for-nearly-11000-texans/",
+          "title": "Becker's Hospital Review, October 9, 2026",
+          "accessed": "2026-12-25",
+          "quote": "used part of a $200,000 budget surplus to fund the relief"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 20260,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Per Capita $20,260 (2025), $17,081 (2024)"
+        }
+      ],
+      "note": "Per capita: the yearly amount per member that supports the Presbyterian Church (U.S.A.) and its regional bodies. Any other gifts to the denomination would be in the mission lines. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 12867587,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-26",
+          "quote": "Investment Expense $6,458 (2025), $0 (2024); Total Expenses $12,874,045 (2025), $6,607,347 (2024)"
+        }
+      ],
+      "note": "The church's total is 12,874,045; this leaves out 6,458 of investment expense. An unusual year: 6,566,592 of it was building work. Without that, spending was 6,300,995. Was 6,607,347 in 2024. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "The church's 2023 annual report has a staff pay line. It isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "No cost for utilities, insurance or upkeep was found on open pages. The church's 2023 annual report isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost or equipment list is published. City permits show a 2024 lighting refit worth 32,500, but it replaced ordinary building lights, not stage lights. The church's service videos are on YouTube, which AI readers may not use."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 6566592,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/21668/financials/",
+          "title": "PC(USA) Church Trends, Covenant (Austin, TX), financials",
+          "accessed": "2026-12-25",
+          "quote": "Capital Expenditures $6,566,592 (2025), $1,446,723 (2024)"
+        }
+      ],
+      "note": "The source doesn't list the projects. State records show the Eaton Hall renovation, and drainage and playground work, in these years. Together 2024 and 2025 come to 8,013,315. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 10301950,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/126109/2026",
+          "title": "Travis Central Appraisal District, property 126109, 2026 (certified)",
+          "accessed": "2026-12-25",
+          "quote": "Total Land 10,301,950; Total Improvement 0; Market 10,301,950"
+        }
+      ],
+      "note": "County market value, land only: 4.73 acres. Shown as 'at least' because the county lists the buildings at 0, which is common for tax-exempt churches here. Fully tax-exempt.",
+      "minimum": true
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/126109/2026",
+          "title": "Travis Central Appraisal District, property 126109, 2026 (certified)",
+          "accessed": "2026-12-25",
+          "quote": "COVENANT PRESBYTERIAN CHURCH; ABS 697 SUR 7 SPEAR G W ACR 4.73"
+        }
+      ],
+      "note": "Searched by owner name and by address. The county also has a separate account for the church's movable property, which isn't a parcel."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "The church's 2023 annual report shows its cash and its foundation. It isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "note": "The church's 2023 annual report shows its loans at the end of that year. It isn't used yet: the church's site was refusing the AI's visits when it was read. A person can open it. The county's deed site, which would show newer loans, turns AI readers away."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=covenant presbyterian&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The church isn't listed. Its foundation is (Covenant Presbyterian Foundation Inc, EIN 74-2906689). Churches of the same name in other Texas cities were left out."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/742906689",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No Form 990 data: the IRS doesn't require one from a religious organization."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/church/21668/financials/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025 and 2024 in full, totals back to 2022. Lines add up to the totals. Address matches."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Travis Central Appraisal District: owner Covenant Presbyterian, and 3003 Northland",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel both ways. The site says it isn't for bulk copying; two lookups made."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site refused the page, and its robots rules bar several AI readers by name."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not used. The site served this PDF, but it was refusing its web pages by then. It has the 2023 balance sheet, income and spending, foundation and missions. On the to-do list for a person."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://covenant.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Reading allowed, with 10 seconds between visits. No terms page seen, so republishing isn't stated."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://covenant.org/resources/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site refused this page and others (403) after several quick visits. It may link annual reports for 2024 and 2025."
+    },
+    {
+      "source_type": "church_website",
+      "query": "covenant.org annual report 2024 OR 2025",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Web search finds only the 2022 and 2023 reports."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://covenant.org/construction/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site refused this page (403). It covers the building campaign. Nothing from it is used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://covenant.org/joy/ and https://covenant.org/debt-relief-celebration/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site was refusing visits (403). Nothing from these pages is used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "cpcaustin.org",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Belongs to Central Presbyterian Church, 200 E. 8th Street, Austin: a different church. Nothing from it is used."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "City of Austin open data, Issued Construction Permits, 3003 Northland",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "60 records from 1992 to 2025. Free public data."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Texas Department of Licensing and Regulation, projects at 3003 Northland Drive",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Owner's cost estimates for three projects."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: Covenant Presbyterian",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Not a member."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch Covenant Presbyterian Church Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "FAA registry, name: COVENANT PRESBYTERIAN",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No aircraft."
+    },
+    {
+      "source_type": "news",
+      "query": "Covenant Presbyterian Church Austin: donation, debt relief, building",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "PC(USA) story on the 200,000 of gifts announced in August 2026, and a Becker's Hospital Review story on the 75,000 for medical debt. Two other news sites refused the page reader."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Covenant Presbyterian Austin: construction, sound, lighting",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The project manager's page describes the campus work, with no costs."
+    },
+    {
+      "source_type": "other",
+      "query": "Community foundation grant lists",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not opened: the denomination's figures already cover all gifts for 2025."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report. 2025 income and spending come from the denomination, and land value from the county. The church's 2023 annual report is left for a person to open, because the church's site was refusing the AI's visits."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: investment expense is out of spending. Rechecked at the source."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "staff_compensation_total",
+      "url": "https://covenant.org/wp-content/uploads/2023-Annual-report-FINAL.pdf",
+      "finds": "Staff pay, savings, loans and local gifts for 2023",
+      "steps": "Open the report. Pages 6 and 7 have the balance sheet and spending, page 9 the foundation, page 17 missions.",
+      "write_down": "The Personnel total, cash, long-term debt, the foundation's total assets, and gifts to outside groups, each with its page number",
+      "why": "Person only: the church's site refused the AI's visits.",
+      "minutes": 6
+    },
+    {
+      "field": "campaigns",
+      "url": "https://covenant.org/construction/",
+      "finds": "The building campaign: its goal, what was raised, and any loan",
+      "steps": "Open the page and look for the Unlocking Joy campaign. If it is not there, try covenant.org/joy.",
+      "write_down": "The goal, the amount raised, whether that is pledged or received, the date, and any loan",
+      "why": "Person only: the church's site refused the AI's visits.",
+      "minutes": 3
+    },
+    {
+      "field": "facilities_costs",
+      "url": "https://covenant.org/resources/",
+      "finds": "A newer annual report, with staff pay, building costs, savings and loans",
+      "steps": "Open the page and look for an Annual Report for 2025 or 2024. Open it and find the financial statements.",
+      "write_down": "The link, the year, and the lines for Personnel, Administration or facilities, Cash and Long-Term Debt",
+      "why": "Person only: the church's site refused the AI's visits.",
+      "minutes": 5
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "Whether the church has a loan on its property",
+      "steps": "Open the real property search. Type COVENANT PRESBYTERIAN CHURCH as the name, set dates from 2000 to today, and look for Deed of Trust and Release.",
+      "write_down": "Each deed of trust: date, lender, amount, and any release date",
+      "why": "Person only: the county's site turns AI readers away.",
+      "minutes": 6
+    },
+    {
+      "field": "production_tech",
+      "url": "https://covenant.org/worship-online/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Open a recent service video, or visit. Count cameras, screens, projectors, speakers and moving lights.",
+      "write_down": "The count of each, the date, and any brand names you can read",
+      "why": "Person only: the videos are on YouTube, which bars AI readers.",
+      "minutes": 8
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2024-067943%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2024-067943 BP",
+        "accessed": "2026-12-25",
+        "quote": "Interior and Exterior Remodel of the Existing Eaton Hall Building"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2007-170748%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2007-170748 BP",
+        "accessed": "2026-12-25",
+        "quote": "total_job_valuation 11800000"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=1996-016697%20BP",
+        "title": "City of Austin, Issued Construction Permits, 1996-016697 BP",
+        "accessed": "2026-12-25",
+        "quote": "total_job_valuation 975000"
+      }
+    ],
+    "note": "Values declared to the city, not final costs. The 2024 building permit lists no value. Its electrical part lists 700,000, and the state's registration estimates 5,500,000 for the whole job. Left out: void permits, signs, portable buildings and small repairs.",
+    "items": [
+      {
+        "address": "3003 Northland Dr, Austin, TX 78757",
+        "permit": "2024-067943 BP",
+        "issued": "2024-09-25",
+        "work": "Eaton Hall: interior and exterior remodel, 8,817 square feet",
+        "main": true
+      },
+      {
+        "address": "3003 Northland Dr, Austin, TX 78757",
+        "permit": "2024-026043 EP",
+        "issued": "2024-04-05",
+        "work": "Building lighting refit",
+        "job_value": 32500
+      },
+      {
+        "address": "3003 Northland Dr, Austin, TX 78757",
+        "permit": "2007-170748 BP",
+        "issued": "2007-12-13",
+        "work": "New church and education building, four stories",
+        "job_value": 11800000,
+        "main": true
+      },
+      {
+        "address": "3003 Northland Dr, Austin, TX 78757",
+        "permit": "1996-016697 BP",
+        "issued": "1996-09-27",
+        "work": "New education and office building",
+        "job_value": 975000,
+        "main": true
+      }
+    ]
+  },
+  "last_updated": "2026-12-26"
+}

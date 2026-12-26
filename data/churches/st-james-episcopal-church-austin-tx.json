@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-james-episcopal-church-austin-tx",
+  "church": {
+    "name": "St. James' Episcopal Church",
+    "denomination": "The Episcopal Church (Diocese of Texas)",
+    "street_address": "1941 Webberville Rd",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.28343,
+      "lng": -97.67317
+    },
+    "website": "https://stjamesaustin.org/",
+    "ein": "74-2177979",
+    "files_form_990": "no",
+    "attendance_estimate": 259
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1105996,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 100, Table III",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Total Operating Revenues 1,073,511; Total Non-Operating 32,485; Total Revenues 1,105,996"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Total Income 1,073,873"
+        }
+      ],
+      "note": "What the church reported to its diocese for 2025: 1,073,511 in operating income plus 32,485 in set-purpose gifts and grants. The church's own booklet shows 1,073,873 for operating income, 362 more. The booklet also says a 40,000 diocese grant paid for painting and sidewalks in 2025. The diocese's table doesn't show it as a line of its own, so the total may leave it out. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 897287,
+      "year": 2025,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 100, Table III",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Pledge Payments and Regular Support 897,287"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Pledges 712,971; Op. Contributions 165,476; Loose Plate 18,841"
+        }
+      ],
+      "note": "Pledges, regular gifts and the collection plate. The church's booklet adds up to 897,288. Shown as at least, because gifts for set purposes sit inside another 32,485 that the table doesn't split between members and outside grants. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 176224,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 100, Table III",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Other Operating Income 95,374; Assistance From Diocese 80,850"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Lease Income 83,072; Curate/Campus Grant 80,850; Designated Op. 12,663"
+        }
+      ],
+      "note": "95,374 plus 80,850. The church's booklet shows what is in it: 83,072 in rent from groups that use its buildings, 80,850 from the diocese for a new priest and campus ministry, and 12,663 in other set-purpose money. Giving and other income add to 1,073,511. The remaining 32,485 of total income is set-purpose gifts and grants. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 33837,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 108, Table IV",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Outreach from Operating Budget 6,064; Congregation's Outreach and Mission 20,247; Funds Transmitted to Other Organizations 7,526"
+        }
+      ],
+      "note": "Three outreach columns added together. Leaves out the 81,872 sent to the diocese and 10 to seminaries. The church's own Mission & Outreach line, 19,180, isn't used because it also pays for hospitality and supplies. Not counted: Welcome Table, the food charity the church started. It is a separate nonprofit (EIN 45-3860627) that reported spending 467,543 in 2025, and the church says its members gave it over 100,000 directly. Republishing terms unclear."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 24000,
+      "year": 2025,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 4",
+          "accessed": "2026-12-25",
+          "quote": "$24,000+ in discretionary funds distributed to meet urgent needs."
+        }
+      ],
+      "note": "Clergy discretionary money given to people with urgent needs, in the church's words 24,000 or more. It is probably part of the given-back total already, so don't add the two. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The diocese's table and the church's booklet have no missions line of their own. Any missions money is inside the given-back total."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No separate amount. The food work is run by Welcome Table, a separate nonprofit, and its money isn't the church's."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "No total published. One known part: 7,526 passed on to other organizations in 2025, which is already in the given-back total. The church names partners but gives no amounts."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 81872,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 108, Table IV",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': To Diocese 81,872"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 76, 2026 Diocesan Assessments",
+          "accessed": "2026-12-25",
+          "quote": "St. James', Austin 81,872 85,478"
+        }
+      ],
+      "note": "Paid to the Episcopal Diocese of Texas. It matches the amount the diocese asked for in 2025. The 2026 request is 85,478. The church's booklet shows 82,932 for its diocesan and canonical line, which may include small related costs. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1208887,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 108, Table IV",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Total Operating Expenses 1,061,134; Total Non-Operating 147,753; Total Expenses 1,208,887"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses 1,061,133"
+        }
+      ],
+      "note": "Everyday running costs of 1,061,134 plus 147,753 outside the operating budget, mostly 119,970 for building projects. Everyday income covered everyday costs, with 12,740 left over by the church's own count. How the rest was paid for isn't published, apart from a 40,000 diocese grant. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 605440,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Program Staff Compensation 343,941; Music Staff Compensation 106,719; Administrative Staff Compensation 130,766; Workers Comp/Payroll Tax 24,014"
+        }
+      ],
+      "note": "Four staff lines added together. Total only. Contract services of 68,867 are left out, because the booklet doesn't say how much of that is people. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 206264,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 8",
+          "accessed": "2026-12-25",
+          "quote": "Operations & Business 206,264"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 9",
+          "accessed": "2026-12-25",
+          "quote": "insurance, electricity, repairs and maintenance, gas, computer/internet"
+        }
+      ],
+      "note": "The church's Operations and Business line. It covers insurance, power, gas and repairs, but also computers and internet, so it is a little wider than the building alone. Building projects are listed separately. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No amount found. A June 18, 2021 church post says speakers, monitors and mounted video cameras were installed, paid for by a grant from the diocese's Thomas Cain Fund, and gives no cost. Searches for an installer's story or other price found nothing."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 119970,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 108, Table IV",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Major Improvements and Capital Expenditures 119,970"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+          "title": "St. James' 2026 Annual Meeting Booklet, page 9",
+          "accessed": "2026-12-25",
+          "quote": "The 2025 Cain Grant provided $40,000 for indoor painting and sidewalk repair"
+        }
+      ],
+      "note": "Spent on building work in 2025. The booklet names a 124,000 sign project that was finished, plus painting and sidewalk repair. The sign project's cost is larger than the year's total, so part of it was probably paid earlier. Planning for new building work is under way, with 91,900 agreed for an architect in 2026. No building campaign goal has been announced. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 11101815,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/205011/2026",
+          "title": "Travis Central Appraisal District, property 205011, 2026 certified values",
+          "accessed": "2026-12-25",
+          "quote": "ST JAMES EPISCOPAL CHURCH; Market $11,101,815; Exemptions EX-XV"
+        }
+      ],
+      "note": "The appraisal district's 2026 market value: land 5,886,807 and buildings 5,215,008, on 9 acres at 1941 Webberville Rd. It is tax exempt. The legal owner is the council of the Diocese of Texas, as is usual for Episcopal churches in the county. The value moves a lot: 15,392,121 in 2025, 10,350,256 in 2024 and 6,816,858 in 2023. The district says its information is public."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District property search, owner PROTESTANT EPISCOPAL, 2026",
+          "accessed": "2026-12-25",
+          "quote": "205011 R PROTESTANT EPISCOPAL CHURCH CO, ST JAMES EPISCOPAL CHURCH"
+        }
+      ],
+      "note": "One piece of land. All 36 accounts under the diocese's owner name were checked, and only this one carries this church's name. A second account, 821938, is for equipment (1,260), not land. Some accounts in the list show no church name, so a parcel elsewhere could be missed."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1137590,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+          "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 108, Table IV",
+          "accessed": "2026-12-25",
+          "quote": "Austin, St. James': Cash 812,970; Investments at market 324,620"
+        },
+        {
+          "type": "church_website",
+          "url": "https://stjamesaustin.org/dear-people-of-st-james-third-quarter-finance-and-stewardship-report/",
+          "title": "Third quarter finance and stewardship report, posted October 30, 2026",
+          "accessed": "2026-12-25",
+          "quote": "Our bank balances total approximately $844,000, including roughly $270,000 in our Rainy-Day Fund"
+        }
+      ],
+      "period": "End of 2025",
+      "note": "Cash of 812,970 plus investments of 324,620 at the end of 2025. Newer, rounded figures from the church's October 2026 report: about 844,000 in the bank, of which about 270,000 is a rainy-day fund, and about 342,000 in the endowment. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://stjamesaustin.org/dear-people-of-st-james-first-quarter-financial-report/",
+          "title": "First Quarter Financial Report, posted May 5, 2023",
+          "accessed": "2026-12-25",
+          "quote": "we have completely paid off our mortgage"
+        },
+        {
+          "type": "church_website",
+          "url": "https://stjamesaustin.org/wp-content/uploads/2026/09/St.-James-Master-Plan-Congregation-Presentation-Projection-Ready_1.pdf",
+          "title": "Master Plan presentation to the congregation, September 2026",
+          "accessed": "2026-12-25",
+          "quote": "Our debt was paid off in 2023"
+        }
+      ],
+      "note": "The church says it paid off its mortgage in 2023 and repeated it in September 2026. About 914,000 was still owed in September 2021. The county's loan records weren't checked, because that site's rules bar AI readers. Republishing terms unclear."
+    }
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,total_job_valuation,description&$where=tcad_id='0212230204'",
+        "title": "City of Austin issued construction permits, open data",
+        "accessed": "2026-12-25",
+        "quote": "2006-000548 BP 1205750"
+      }
+    ],
+    "note": "Values given to the city, not final costs. The city shows the same 1,205,750 on both 2006 permits. It may be one value for both, so it is listed once. The 2007 permits describe modular buildings for a private school on the same land.",
+    "items": [
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2006-000548 BP",
+        "issued": "2006-05-02",
+        "work": "New church building A, 9,554 sq ft",
+        "job_value": 1205750,
+        "main": true
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2006-000552 BP",
+        "issued": "2006-05-02",
+        "work": "New church building B, 2,436 sq ft",
+        "main": true
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134882 BP",
+        "issued": "2007-07-11",
+        "work": "Modular education building A with kitchen, 2,784 sq ft",
+        "job_value": 974158,
+        "main": true
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134884 BP",
+        "issued": "2007-07-11",
+        "work": "Modular building B1, 1,536 sq ft",
+        "job_value": 162359
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134885 BP",
+        "issued": "2007-07-11",
+        "work": "Modular building B2, 1,536 sq ft",
+        "job_value": 162359
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134886 BP",
+        "issued": "2007-07-11",
+        "work": "Modular building B3, 1,536 sq ft",
+        "job_value": 162359
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134888 BP",
+        "issued": "2007-07-11",
+        "work": "Modular building C, 2,303 sq ft",
+        "job_value": 252745
+      },
+      {
+        "address": "1941 Webberville Rd, Austin, TX 78721",
+        "permit": "2007-134887 BP",
+        "issued": "2007-07-11",
+        "work": "Deck with canopy, 5,584 sq ft",
+        "job_value": 71977
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=St James Episcopal&state=TX",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No Form 990 for this church. Matches in other cities are other churches. St James Episcopal School, Austin (EIN 74-2818952) has no filings, and its link to the church isn't confirmed."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/organizations/453860627",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Welcome Table Inc, a related food nonprofit. Its 2025 Schedule R names this church with EIN 74-2177979 and says it received gifts from a related organization, with no amount."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Read by eye: pages 76, 87, 88, 100 and 108. The church's rows add up. Page 76 is assessments, 100 is income, 108 is spending, cash and investments."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://generalconvention.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened: its rules bar AI readers. The diocese's journal has the same church-reported numbers in more detail."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stjamesaustin.org/wp-content/uploads/2026/01/2026-Annual-Meeting-Booklet-1.pdf-Document-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Read by eye: pages 4, 6, 8, 9, 11 and 12. 2025 actual income and spending by line. The expense lines add to 1,061,133."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stjamesaustin.org/dear-people-of-st-james-third-quarter-finance-and-stewardship-report/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Posted October 30, 2026. Bank, rainy-day fund, endowment and 2026 pledges (176 households, 744,894)."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stjamesaustin.org/second-quarter-financial-report-2026/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Posted July 31, 2026. Bank about 805,000, endowment about 324,000."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stjamesaustin.org/dear-people-of-st-james-first-quarter-financial-report/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Posted May 5, 2023. Mortgage paid off. Grants of 20,000 for air conditioning and 111,000 for security that year."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stjamesaustin.org/wp-content/uploads/2026/09/St.-James-Master-Plan-Congregation-Presentation-Projection-Ready_1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "September 2026. Says debt was paid off in 2023. No campaign goal."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stjamesaustin.org/dear-people-of-st-james-audio-accessibility-and-livestreaming/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Posted June 18, 2021. Speakers, monitors and cameras installed with a diocese grant. No cost."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/205011/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Owner, 2026 value, five-year history, exemption and buildings. Opened freely in a real browser."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search (owner PROTESTANT EPISCOPAL, 2026)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "36 accounts for all Episcopal owners in the county. Two carry this church's name: one is land, one is equipment."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Travis County Clerk. Its robots file names Claude's readers and closes the whole site to them. On the to-do list."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,total_job_valuation,description&$where=tcad_id='0212230204'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City of Austin open data, by parcel number. Eight building permits kept. Left out a void 2007 permit, a 1994 demolition, and plumbing, power, heating and driveway permits."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "State list of building projects over 50,000. Matches were St. James in La Grange and other Austin churches."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Searched \"St. James\": no members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch St. James Episcopal Church Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile of this church."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Page opened, not searched. Its notice says using it means agreeing to be monitored, which is a person's choice to make. Nothing else suggests the church owns an aircraft."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: the church's name with Austin and grant, donation, land sale, building, mortgage, campaign",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Only the church's own pages had money figures."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web searches: the church's name with audio, video, livestream, cameras, organ",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No installer's story or price."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. 2025 money figures come from the diocese's yearly journal and the church's own annual meeting booklet, property from the county appraisal district, permits from the city."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "Whether any loan is still recorded against the church's land",
+      "steps": "Search Official Public Records by name: PROTESTANT EPISCOPAL CHURCH, then ST JAMES EPISCOPAL. Look for deeds of trust since 2001 on 1941 Webberville Rd and their releases.",
+      "write_down": "Date, lender and amount of each loan, and the date it was released",
+      "why": "Person only: the county clerk's site rules bar AI readers by name.",
+      "minutes": 15
+    },
+    {
+      "field": "production_tech",
+      "url": "https://stjamesaustin.org/worship-with-us/",
+      "finds": "The sound, lighting, screen and camera equipment in the church",
+      "steps": "On a visit, look around the sanctuary and find the sound desk. Count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, cameras, speakers, stage lights and mixing desks",
+      "why": "Person only: no public cost or equipment list was found.",
+      "minutes": 10
+    }
+  ],
+  "parent_body": {
+    "name": "Episcopal Diocese of Texas",
+    "relation": "Its council holds the title to the church's land. It collects a yearly payment from the church, gave it 80,850 in operating help in 2025, and prints each church's income and spending in its yearly journal.",
+    "figures": [
+      {
+        "label": "Operating income of all its churches together",
+        "value": 110196945,
+        "year": 2025,
+        "covers": "Every congregation in the diocese added up. Not this church.",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://www.epicenter.org/wp-content/uploads/2026/07/177th-Annual-Council-Journal-Volume-II.pdf",
+            "title": "Episcopal Diocese of Texas, 177th Council Journal Volume II, PDF page 87, summary",
+            "accessed": "2026-12-25",
+            "quote": "Total Operating Revenues 110,196,945"
+          }
+        ]
+      }
+    ]
+  },
+  "last_updated": "2026-12-25"
+}

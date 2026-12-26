@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0",
+  "slug": "san-jose-catholic-austin-tx",
+  "church": {
+    "name": "San José Catholic Church",
+    "legal_name": "San Jose Catholic Church Austin Texas",
+    "denomination": "Roman Catholic, Diocese of Austin",
+    "street_address": "2435 Oak Crest Ave, Austin, TX 78704",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.242862,
+      "lng": -97.762259
+    },
+    "website": "https://www.sanjosechurch.org/",
+    "ein": "74-6022469",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Also checked without result: tax filings, the diocese's finance pages, a local foundation's grant list, ECFA and news."
+    },
+    "contributions": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Also checked without result: tax filings, the diocese's finance pages, a local foundation's grant list, ECFA and news. The Austin Community Foundation's 2024 return doesn't list this parish."
+    },
+    "other_income": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Also checked without result: tax filings, the diocese's finance pages, a local foundation's grant list, ECFA and news."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No amount was found elsewhere. A St. Vincent de Paul group is listed at the parish, but such groups are normally separate charities, so its spending wasn't counted."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No split of outside giving was found elsewhere."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No split of outside giving was found elsewhere."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No cost for community programs was found elsewhere."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No split of outside giving was found elsewhere."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. The diocese's finance pages and appeal pages show no amounts by parish."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Also checked without result: tax filings, the diocese's finance pages, a local foundation's grant list, ECFA and news."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Only a total would be recorded here, never one person's pay."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. Also checked without result: tax filings, the diocese's finance pages, a local foundation's grant list, ECFA and news."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No equipment story, job post or permit with sound, screen or camera equipment was found by web search."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. No actual cost was found. A state filing gives an estimate of 685,000 made before the work, for interior renovations of 11,700 sq ft, October 2022 to February 2023. An estimate isn't money spent, so it isn't entered as the figure."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 15953461,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/305705/2026",
+          "title": "Travis Central Appraisal District, property 305705, 2026 certified values, 9.936 acres",
+          "accessed": "2026-12-25",
+          "quote": "SAN JOSE CHURCH; Land 8,656,240; Improvement 6,360,178; Market 15,016,418; Exemptions EX-XV"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/305695/2026",
+          "title": "Travis Central Appraisal District, property 305695, 2026 certified values, 0.3231 acres",
+          "accessed": "2026-12-25",
+          "quote": "SAN JOSE CHURCH; Land 281,480; Improvement 655,563; Market 937,043; Exemptions EX-XV"
+        }
+      ],
+      "note": "The appraisal district's 2026 market values: main campus 15,016,418 + a smaller church building on Juanita St 937,043 = 15,953,461. Both are tax exempt. The 2025 total was 14,927,844. For 2022 to 2024 the district showed land only, with no building value, so those years can't be compared. Tax value is not a sale price. The main campus is also mapped as 800 Herndon Ln. The district says its information is public."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District search, 'San Jose Church', 2026",
+          "accessed": "2026-12-25",
+          "quote": "305695 SAN JOSE CHURCH, JUANITA ST; 305705, SAN JOSE CATHOLIC CHURCH, 800 HERNDON LN"
+        }
+      ],
+      "note": "The campus and a small lot on Juanita St. The 2026 roll lists the campus under a person's name in care of San Jose Church, an older listing. A deed dated June 2, 2026 moved both parcels to San Jose Catholic Church - Austin. Searched by street, parcel number and church name. Land held only under the bishop's or diocese's name without the parish's name could be missed."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://www.sanjosechurch.org/",
+      "note": "Stopped: the parish's own site and bulletins may have it, but its robots file closes the whole site to Claude's readers by name, so an AI can't read it. A person can. The aircraft registry was not searched: its page says that using it means agreeing to monitoring."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.tccsearch.org/",
+      "note": "Not looked up, which is not the same as no debt. Loans would be in Travis County's deed records, but that site's rules turn Claude's readers away by name. The parish's own site is closed to Claude too. The diocese's finance pages list no parish loans."
+    }
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,status_current,total_job_valuation,description,tcad_id,original_address1&$where=tcad_id%20in(%270404040717%27,%270404040706%27)%20AND%20permittype=%27BP%27&$limit=200&$order=issue_date%20DESC",
+        "title": "City of Austin issued construction permits, open data",
+        "accessed": "2026-12-25",
+        "quote": "1987-000605 BP 1100000 New Construction For San Jose Church"
+      }
+    ],
+    "note": "Values given to the city, not final costs. The city marks the 2019 roof permit, the 2000 permit and the 1995 garage permit as expired. Permits for a private school at 2425 Oak Crest Ave on the same land are left out.",
+    "items": [
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1987-000605 BP",
+        "issued": "1987-02-13",
+        "work": "New church building",
+        "job_value": 1100000,
+        "main": true
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1987-000608 BP",
+        "issued": "1987-03-06",
+        "work": "New rectory on the campus",
+        "job_value": 300000,
+        "main": true
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1999-001494 BP",
+        "issued": "1999-08-03",
+        "work": "Parish hall remodel, new restrooms and kitchen",
+        "job_value": 425000,
+        "main": true
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "2019-185506 BP",
+        "issued": "2019-09-16",
+        "work": "New roof on an existing building"
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "2000-014680 BP",
+        "issued": "2000-01-11",
+        "work": "Electrical work to finish an earlier permit"
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1995-014532 BP",
+        "issued": "1995-05-31",
+        "work": "Two-car garage and driveway",
+        "job_value": 9400
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1992-015104 BP",
+        "issued": "1992-08-26",
+        "work": "New roof on the church",
+        "job_value": 9600
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1992-011008 BP",
+        "issued": "1992-03-25",
+        "work": "Concrete shrine",
+        "job_value": 4500
+      },
+      {
+        "address": "2435 Oak Crest Ave, Austin, TX 78704",
+        "permit": "1987-004093 BP",
+        "issued": "1987-02-13",
+        "work": "Rectory foundation (same 300,000 value as the rectory permit)"
+      }
+    ]
+  },
+  "parent_body": {
+    "name": "Roman Catholic Diocese of Austin",
+    "relation": "The parish belongs to this diocese. A 2022 state building filing names the bishop as the property's owner; a June 2026 deed moved the land to the parish's own name. The diocese publishes totals, not figures by parish.",
+    "figures": [
+      {
+        "label": "Encountering Christ campaign, pledged",
+        "value": 106271675,
+        "year": 2025,
+        "covers": "Every parish in the diocese, 2018 to 2025. Not this church.",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://austindiocese.news/historic-encountering-christ-campaign-concludes",
+            "title": "Catholic Spirit, July 1, 2025",
+            "accessed": "2026-12-25",
+            "quote": "$106,271,675 pledged; 81% of pledges fulfilled"
+          }
+        ]
+      },
+      {
+        "label": "Encountering Christ campaign, returned to parishes",
+        "value": 25254441,
+        "year": 2025,
+        "covers": "All parishes together. Not this church.",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://austindiocese.news/historic-encountering-christ-campaign-concludes",
+            "title": "Catholic Spirit, July 1, 2025",
+            "accessed": "2026-12-25",
+            "quote": "$25,254,441 returned to parishes for local projects and ministries"
+          }
+        ]
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "This church is not on the site yet."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=San%20Jose&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "San Jose Catholic Church Austin Texas, EIN 74-6022469. Same-name groups in other Texas cities rejected."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/746022469",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Listed as a church, exempt since March 1946, not required to file. No Form 990 data."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/332067795",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Mission San Jose, Austin. No filings and nothing ties it to this parish. Not used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.sanjosechurch.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Only this file was opened. It disallows ClaudeBot, Claude-Web and anthropic-ai for the whole site under the heading 'Training crawlers', and allows unnamed readers 'use=reference'. Treated as a no, as in earlier runs."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://files.ecatholic.com/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The parish's bulletins sit on this file host and came up in web search. Not opened: they are the closed site's own content at a second address."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://austindiocese.org/finance",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Forms and staff contacts. No financial report and no table by parish. Robots file allows reading."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.austindiocese.org/parish-business-services",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Services for parishes. Its resources page needs a password and was not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://austindiocese.news/historic-encountering-christ-campaign-concludes",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Totals for the whole diocese only. This parish isn't named."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.austindiocese.org/csa-impact",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Yearly appeal page. No list by parish on the page; the embedded reports were not read."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://austindiocese.news/csa",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "2024-25 appeal results for the whole diocese. No amounts by parish."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://issuu.com/dioceseofaustin/docs/newsletter_feb_22_f_web",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Campaign newsletter, diocese totals. This parish isn't named."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Travis County. Searched: Oak Crest; 0404040717; San Jose Catholic; San Jose Church. Two parcels."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/305705/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Main campus, 9.936 acres, religious use, exempt."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/305695/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Lot on Juanita St, 0.3231 acres, 4,411 sq ft building from 1956, religious use, exempt."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Travis County deeds. Not opened: earlier runs read its robots file, which closes the site to Claude's readers by name."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,status_current,total_job_valuation,description,tcad_id,original_address1&$where=tcad_id%20in(%270404040717%27,%270404040706%27)%20AND%20permittype=%27BP%27&$limit=200&$order=issue_date%20DESC",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City of Austin permits for both parcels. None found for the 2022 to 2023 renovation."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023002151",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "San Jose Church Miscellaneous Interior Renovations, estimated cost 685,000, project closed. An estimate, so it fills no figure."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.gcreek.com/projects/san-jose-catholic-church/",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "A builder's page for a church of this name: new floors, windows, lighting and altar area. It gives no city, cost or date, so it isn't tied to this parish."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533219349319483/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Austin Community Foundation, 2024. Searched the list by name and EIN: this parish isn't on it. Grants of 5,000 or less aren't listed."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/263929913",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Catholic Foundation, Diocese of Austin: no returns, so no grant list."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Searched San Jose: three programs in California, not this parish."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch \"San Jose Catholic Church\" Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Web search only."
+    },
+    {
+      "source_type": "news",
+      "query": "San José Catholic Church Austin renovation, campaign, donation, food pantry (English and Spanish searches)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story with money figures for this parish."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not searched: its page says that using it means agreeing to monitoring."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2435+Oak+Crest+Ave%2C+Austin%2C+TX+78704&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map point for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "revenue_total",
+      "url": "https://www.sanjosechurch.org/",
+      "finds": "The parish's income, collections, spending and what it sends the diocese",
+      "steps": "Open the bulletins and look for the yearly financial report (informe financiero), usually printed once a year. If there is none, use the newest bulletin that shows collections for the year so far.",
+      "write_down": "Year; total income; collections; other income; total spending; pay; building costs; diocese assessment; help to the poor; savings; loans",
+      "why": "Person only: the site's robots file closes it to Claude's readers.",
+      "minutes": 15
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://www.sanjosechurch.org/",
+      "finds": "What the 2022 to 2023 church renovation really cost",
+      "steps": "On the church's site, search for renovation or renovación, and check bulletins from early 2023.",
+      "write_down": "Total cost; how it was paid for; any goal or amount raised",
+      "why": "Person only: the church's site closes itself to this AI's readers.",
+      "minutes": 8
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "Loans on the church's land and whether they were paid off",
+      "steps": "Search the names SAN JOSE CATHOLIC CHURCH and SAN JOSE CHURCH, then the diocese. Look for deeds of trust and releases that name Oak Crest or Herndon.",
+      "write_down": "Each deed of trust: date, lender, amount; and the date of any release",
+      "why": "Person only: the county's deed site turns Claude's readers away by name.",
+      "minutes": 12
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.sanjosechurch.org/",
+      "finds": "What sound, screen, lighting and camera equipment the church uses",
+      "steps": "Find the link to a streamed Mass and watch a few minutes. Count the equipment you can see. Don't note anything about people.",
+      "write_down": "Number of camera angles, screens, stage lights and speakers",
+      "why": "Person only: the church's site and video sites close themselves to AI readers.",
+      "minutes": 8
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. 2 of 18 figures: county property value and parcels. The parish's own site turns Claude's readers away by name, and the diocese publishes no figures by parish, so the rest needs a person."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

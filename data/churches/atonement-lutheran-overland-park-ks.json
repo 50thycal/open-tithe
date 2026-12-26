@@ -1,0 +1,636 @@
+{
+  "schema_version": "1.0",
+  "slug": "atonement-lutheran-overland-park-ks",
+  "church": {
+    "name": "Atonement Lutheran Church",
+    "denomination": "Evangelical Lutheran Church in America (ELCA)",
+    "street_address": "9948 Metcalf Ave, Overland Park, KS 66212",
+    "city": "Overland Park",
+    "region": "KS",
+    "country": "US",
+    "location": {
+      "lat": 38.948475,
+      "lng": -94.667676
+    },
+    "website": "https://www.atoneluth.org/",
+    "ein": "48-0773824",
+    "files_form_990": "no",
+    "attendance_estimate": 335
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1518911.09,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Total Income 1,518,911.09"
+        }
+      ],
+      "note": "General fund giving 1,359,126.86 + dedicated giving 129,367.28 + other income 30,416.95. The 2024 total, audited, was 1,392,056.82. The 2025 books were still unaudited when the report was printed, and no audited version is posted. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 1488494.14,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Total General Fund 1,359,126.86; Total Dedicated Funds 129,367.28"
+        }
+      ],
+      "note": "1,359,126.86 + 129,367.28 = 1,488,494.14. Of the dedicated gifts, 121,643.22 was for the building reserve (Campus Sustainment). Gifts to the separate Atonement Lutheran Church Foundation are not included. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 30416.95,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Total Other Income 30,416.95"
+        }
+      ],
+      "note": "Interest 8,382.32, miscellaneous 11,524.63 and building use fees 10,510.00. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 60186,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_ALC-Annual-Meeting_02-01-26.pdf",
+          "title": "Annual meeting minutes (draft), February 1, 2026, page 2",
+          "accessed": "2026-12-25",
+          "quote": "we totaled an amount of over $127,000 (over 9% of total annual giving) that went beyond the walls of Atonement"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Central States Synod 59,100.00; Total Outreach Advisory 36,970.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 39",
+          "accessed": "2026-12-26",
+          "quote": "Lutheran Disaster Response 7,714"
+        }
+      ],
+      "note": "The treasurer's total of over 127,000 counts money sent to the church's own denomination, so this takes that off: 127,000 - 59,100 to the synod (the regional church body) - 7,714 for Lutheran Disaster Response = 60,186. It covers 36,970 from the budget's outreach lines plus dedicated gifts such as Project 1020. The church rounded its total and said 'over', so this is shown as at least. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "No separate missions line. The 2025 report lists local outreach, gifts to Lutheran Disaster Response (7,714 collected) and the synod payment, part of which supports work abroad. Checked the 2025 annual report, 2026 budget, 2026 council minutes and newsletters."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "No total for direct help to people in need. The books show a Good Samaritan Fund with a balance of 176.24 at the end of 2025, but not what it paid out. The church's own 'Benevolence' heading (96,070) means the synod plus outside charities, so it is not used here."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost given for programs the church runs itself, such as food drives and school support. 19,870 of the 2025 outreach spending is listed only as 'Outreach', with no breakdown, and is already inside given back."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 17100,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Hillcrest Housing 5,100; Hollis Renewal Center 2,100; JFS Food Pantry 2,400; M.L.M. JoCo 4,500; MLM Christmas Store 3,000"
+        }
+      ],
+      "note": "The five charities named in the books: 5,100 + 2,100 + 2,400 + 4,500 + 3,000 = 17,100. Already inside given back, so do not add them. At least, because members also gave 9,600 for Project 1020 (page 39), and the books don't show when that was paid on. Republishing terms unclear."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 66814,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 51",
+          "accessed": "2026-12-25",
+          "quote": "Central States Synod 59,100.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 39",
+          "accessed": "2026-12-26",
+          "quote": "Lutheran Disaster Response 7,714"
+        }
+      ],
+      "note": "59,100 paid to the ELCA's Central States Synod + 7,714 that members gave for Lutheran Disaster Response, the ELCA's own relief program. The synod payment was 69,000 in 2024, and the 2026 budget repeats 59,100. The books don't show when the relief gifts were passed on. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1244843.33,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 55",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses 1,524,210.61"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 54",
+          "accessed": "2026-12-26",
+          "quote": "Transfer to Campus Sustainment 150,000.00; Transfer to Dedicated 129,367.28"
+        }
+      ],
+      "note": "The church's own total is 1,524,210.61. That includes 279,367.28 moved into its building reserve and dedicated funds (150,000.00 + 129,367.28), which is saving, not spending, so it is left out: 1,244,843.33. Large repairs paid from the reserve (see building projects) and 217,887.84 of depreciation are outside this total. 2024, audited, counted the same way: 1,379,233.75 - 158,295.00 = 1,220,938.75. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 734007.06,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, statement of financial activity",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "All staff together: salaries, housing, benefits, payroll tax and workers' compensation insurance. The church's payroll total is 743,414.25; this leaves out 9,407.19 paid to a payroll company. Contract musicians (39,300) and other personnel costs (5,627.39) are separate. 2024, counted the same way: 710,788.19. No page number is given, because that page also shows one person's pay. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 252631.48,
+      "year": 2025,
+      "period": "January 1 to December 31, 2025, unaudited",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, statement of financial activity",
+          "accessed": "2026-12-25",
+          "quote": "Total Property Management 181,895.84"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 54",
+          "accessed": "2026-12-25",
+          "quote": "Total Utilities 70,735.64"
+        }
+      ],
+      "note": "181,895.84 + 70,735.64 = 252,631.48. Includes insurance of 35,252.25. Large projects paid from the building reserve are under building projects, not here. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 17953.38,
+      "year": 2026,
+      "period": "Approved April 23, 2026; installed June 2026",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_CouncilMinutes__04-23-26.pdf",
+          "title": "Council minutes, April 23, 2026, page 5",
+          "accessed": "2026-12-25",
+          "quote": "replace the sanctuary soundboard for the total cost of $17,953.38, with $14,500 already being covered by dedicated gifts"
+        },
+        {
+          "type": "church_website",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_CouncilMinutes__06-26-26.pdf",
+          "title": "Council minutes, June 25, 2026, page 4",
+          "accessed": "2026-12-25",
+          "quote": "the new soundboard has been installed"
+        }
+      ],
+      "note": "The new sanctuary sound board only, as approved; the final bill isn't published. No price was found for cameras, screens, lights or speakers. The pipe organ, on the books at a cost of 608,828.03, is not counted. Republishing terms unclear."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 409000,
+      "year": 2025,
+      "period": "Projects the church says it completed in 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 46",
+          "accessed": "2026-12-25",
+          "quote": "brand new fire system - $304,000, a new building automation system - $62,000 and necessary Plumbing and Gas line repair $43,000"
+        }
+      ],
+      "note": "304,000 + 62,000 + 43,000 = 409,000, rounded by the church. Some may have been paid in 2024, since the fire system was under way then. The city permit for the fire alarm part lists 227,847. In 2026 the council approved 368,826 to replace four heating and cooling systems, and had put 354,000 into heating and cooling down payments by the end of July. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "blocked",
+      "note": "Stopped: Johnson County asks a person to certify how its property data will be used, so an AI did not open it. For scale, the church's books list what it paid, not what it is worth: land 250,000, education and office building 1,302,729.99 and sanctuary 6,043,167.40 (2025 annual report, page 49).",
+      "blocked_url": "https://ims.jocogov.org/"
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "note": "Stopped: same county site. City permit records show two parcel numbers for 9948 Metcalf, NF251306-4004 on older permits and NP02750000 0001 from 1999 on. That may be one piece of land renumbered, so it is not a count.",
+      "blocked_url": "https://ims.jocogov.org/"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 469352.85,
+      "year": 2025,
+      "period": "December 31, 2025, unaudited",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 48",
+          "accessed": "2026-12-25",
+          "quote": "checking 113,557.90; money market 355,794.95; total bank accounts 469,352.85"
+        }
+      ],
+      "note": "Cash in the bank, most of it set aside for named purposes. By the end of July 2026 cash was about 792,000, with campaign gifts. Not added: the pipe organ (608,828.03 at cost), furniture and equipment (1,086,789.66 at cost), and the separate church foundation, which reported 256,156 at the end of 2025. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2026,
+      "period": "End of July 2026, reported August 27, 2026",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_CouncilMinutes__08-27-26.pdf",
+          "title": "Council minutes, August 27, 2026, page 5",
+          "accessed": "2026-12-25",
+          "quote": "The MIF construction loan is available; we have access to up to $1.5 million for a period of 2 years. The balance remains at $0."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+          "title": "2025 Annual Report, page 48",
+          "accessed": "2026-12-25",
+          "quote": "Total Liabilities 384,746.95"
+        }
+      ],
+      "note": "Nothing borrowed at last report. The December 31, 2025 balance sheet lists no loan either; its liabilities are prepaid giving and money set aside. The church paid off its mortgage in 2024. In April 2026 it finished setting up a loan of up to 1,500,000 from the ELCA's Mission Investment Fund for building work, and had not drawn on it. Minutes after August 2026 aren't posted, so check again. Republishing terms unclear."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Prepare for the Bite",
+      "goal": 2000000,
+      "period": "Three years, from April 2026",
+      "parts": [
+        {
+          "label": "Heating and air conditioning",
+          "goal": 1075000,
+          "purpose": "Replace old systems, the sanctuary's first"
+        },
+        {
+          "label": "Building reserve",
+          "goal": 500000,
+          "purpose": "Save for later roof, kitchen, bathroom and organ repairs"
+        },
+        {
+          "label": "Asphalt and concrete",
+          "goal": 350000,
+          "purpose": "Repair the parking lot, sidewalks and stairs"
+        },
+        {
+          "label": "Welcoming newcomers",
+          "goal": 75000,
+          "purpose": "Lobby, cafe, signs, and sanctuary sound and video"
+        }
+      ],
+      "raised": {
+        "status": "self_reported",
+        "value": 569153.5,
+        "year": 2026,
+        "period": "As of July 30, 2026",
+        "sources": [
+          {
+            "type": "church_website",
+            "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_CouncilMinutes__07-30-26.pdf",
+            "title": "Council minutes, July 30, 2026, page 3",
+            "accessed": "2026-12-25",
+            "quote": "Actual as of time of meeting (July 30) is $569,153.50 (we've collected 28% of pledges)"
+          },
+          {
+            "type": "church_website",
+            "url": "https://storage1.snappages.site/6NRD3B/assets/files/2026_CouncilMinutes__08-27-26.pdf",
+            "title": "Council minutes, August 27, 2026, page 5",
+            "accessed": "2026-12-25",
+            "quote": "Pledges as of time of meeting are $2,033,219.67, and we've collected 30% of pledges."
+          }
+        ],
+        "note": "Cash received. Promised gifts stood at 2,033,219.67 on August 27, 2026, above the goal. Republishing terms unclear."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://storage1.snappages.site/6NRD3B/assets/files/ALC_Vision_Campaign_Guide-WEB-OPTIMIZED--1.pdf",
+          "title": "2026 capital campaign guide, pages 6, 8 and 9",
+          "accessed": "2026-12-25",
+          "quote": "Our goal is to raise $2,000,000."
+        }
+      ]
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://energov.opkansas.org/energov_prod/selfservice#/search?m=1&fm=2&ps=50&pn=1&em=true&st=9948%20METCALF",
+        "title": "City of Overland Park ePLACE, permit search for 9948 Metcalf",
+        "accessed": "2026-12-25",
+        "quote": "84 records"
+      }
+    ],
+    "note": "Values declared to the city, not final costs. Search the address in ePLACE to open each one. Left out: a phone company's antenna permits on the building, signs, banners, events and small electrical permits with no value. No 2026 heating and cooling permit was listed.",
+    "items": [
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1997-03496",
+        "issued": "1997-09-12",
+        "work": "New building, 34,193 sq ft (likely the 1999 sanctuary)",
+        "job_value": 4500000,
+        "main": true
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1988-04600",
+        "issued": "1988-12-21",
+        "work": "New building, 13,378 sq ft (likely education and offices)",
+        "job_value": 900000,
+        "main": true
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1997-02526",
+        "issued": "1997-07-18",
+        "work": "Miscellaneous structure",
+        "job_value": 339000
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD-M-2024-02398",
+        "issued": "2025-01-08",
+        "work": "New fire alarm and voice evacuation system",
+        "job_value": 227847
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1997-01197",
+        "issued": "1997-05-16",
+        "work": "Demolition",
+        "job_value": 129000
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1993-00225",
+        "issued": "1993-02-04",
+        "work": "Addition and remodel",
+        "job_value": 80000
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1998-00834",
+        "issued": "1998-03-25",
+        "work": "Addition and remodel",
+        "job_value": 60000
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD1988-03880",
+        "issued": "1988-10-24",
+        "work": "Miscellaneous structure",
+        "job_value": 27000
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD2004-00668",
+        "issued": "2004-03-18",
+        "work": "Six-foot cedar fence",
+        "job_value": 12645
+      },
+      {
+        "address": "9948 Metcalf Ave, Overland Park, KS 66212",
+        "permit": "BLD-M-2025-00803",
+        "issued": "2025-05-13",
+        "work": "Outside gas line replacement",
+        "job_value": 10000
+      }
+    ]
+  },
+  "manual_lookups": [
+    {
+      "field": "property_value",
+      "url": "https://ims.jocogov.org/",
+      "finds": "The county's value of the church, and how many parcels it owns",
+      "steps": "Read the county's terms and go on only if you agree. Search 9948 Metcalf. Open the church's parcel, then check nearby parcels for the same owner.",
+      "write_down": "For each parcel: number, owner, appraised value and year",
+      "why": "Person only: the county asks you to certify how you'll use the data. Fills two empty figures.",
+      "minutes": 5
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.atoneluth.org/councilminutes",
+      "finds": "Whether the church has drawn on its building loan since August 2026",
+      "steps": "Open the newest 2026 council minutes and read the Treasurer's Report. Look for 'MIF' or 'loan'.",
+      "write_down": "Loan balance and the month it refers to",
+      "why": "Browser AI or person: September and later minutes weren't posted on December 25, 2026.",
+      "minutes": 3
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 listed; this church is not on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.atoneluth.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Pages may be read. The file closes /assets/, /data/ and /tours/ on this address to every reader, search engines included. The reports sit on the host's storage address, which posts no robots file. No reuse terms, only a copyright line."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Full 2025 statements, pages 45 to 60. The money pages are pictures, so they were read by eye in a browser. 2025 is unaudited, 2024 audited."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://storage2.snappages.site/6NRD3B/assets/files/2024-Atonement-Lutheran-Church-Annual-Re-10.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Confirms the mortgage was paid off in 2024. Older than the 2025 report, so not used for figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.atoneluth.org/councilminutes",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Council minutes from 2023 to August 2026. Read March to August 2026, church money totals only. September on not posted."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://storage1.snappages.site/6NRD3B/assets/files/2025-ALC-Annual-Report-2026-01-19-FINAL-53.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2026 budget, pages 56 to 60: income and spending 1,459,345. Actual 2025 figures used instead."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.atoneluth.org/thebite",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Three-year campaign, goal 2,000,000 in four parts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Church newsletters on myemail.constantcontact.com, May to December 2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "June 11 issue: 1,966,535.89 promised by June 4. The August minutes have a later total."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://storage1.snappages.site/6NRD3B/assets/files/Property-Improvement-Update-2026-07-16-w-64.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Lists 2026 building work with no prices."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=atonement+lutheran&state=KS",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only the separate Atonement Lutheran Church Foundation, EIN 43-2111045, which files no Form 990. The church files none, normal for a church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025, line 170: 61,700 to this church (address matches; gives EIN 48-0773824). Part of giving, so a cross-check only."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: Atonement",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch: Atonement Lutheran Church, Overland Park",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "ELCA website and Central States Synod: figures by congregation",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No public money figures for single congregations found."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://ims.jocogov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The county asks a person to certify how the data is used. Left for a person."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://energov.opkansas.org/energov_prod/selfservice#/search?m=1&fm=2&ps=50&pn=1&em=true&st=9948%20METCALF",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "84 city records, 37 of them permits. Worked in a normal browser with no sign-in."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "FAA registry, name: ATONEMENT LUTHERAN",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No aircraft."
+    },
+    {
+      "source_type": "news",
+      "query": "Atonement Lutheran Overland Park: budget, loan, campaign, building",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No local news on its finances."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Atonement Lutheran Overland Park: sound, video, lighting installer",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No installer's page with a price."
+    },
+    {
+      "source_type": "other",
+      "query": "Same-name check",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Left out Atonement Lutheran files from St. Cloud, MN and other states. Every church file used here names Overland Park or is linked from this church's site."
+    }
+  ],
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. 13 of 18 figures, nearly all from the church's own 2025 annual report and 2026 council minutes. County property value needs a person."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: money moved into savings is out of spending, the payroll company is out of staff pay, and Lutheran Disaster Response counts as sent to the denomination. Rechecked in the church's report."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

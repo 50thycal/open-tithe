@@ -1,0 +1,537 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-congregational-new-milford-ct",
+  "church": {
+    "name": "First Congregational Church of New Milford",
+    "legal_name": "First Congregational Church Inc",
+    "denomination": "United Church of Christ",
+    "street_address": "36 Main Street, New Milford, CT 06776",
+    "city": "New Milford",
+    "region": "CT",
+    "country": "US",
+    "location": {
+      "lat": 41.579134,
+      "lng": -73.411364
+    },
+    "website": "https://nmchurch.org/",
+    "ein": "06-0772008",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 289697,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "Total Income: 2025 Actual $376,831"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "The church made withdrawals from the Endowment, Investment and SJ Johnson Funds to support the General Fund"
+        }
+      ],
+      "note": "The church's own total is 376,831. Taken out: 87,134 drawn from its own invested funds (endowment 40,474, parsonage fund 17,510, scholarship fund 12,000, and three smaller funds 17,150). Includes 34,004 for steeple repair, more than usual. Shown as 'at least' because the funds also earned 281,356, and the report doesn't split interest and dividends from growth. Republishing terms unclear.",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 219422,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "Pledge & Collection Income $175,887; Outreach Donations $4,412; Scholarship Donations $1,968; Steeple Donations $34,004; Emergency Alert System Donations $1,085; Book of Remembrance Donations $2,066"
+        }
+      ],
+      "note": "Pledges and collections 175,887 + steeple 34,004 + outreach 4,412 + memorial book 2,066 + scholarships 1,968 + alert system 1,085 = 219,422. The steeple line seems to include 10,000 that T-Mobile, which rents space in the steeple, paid toward cleaning it. That is worked out from the steeple fund's year-end balance; the report doesn't say it. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 70274,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "Use of Building $62,087; Fundraisers $1,705; CE Fundraisers $4,532; Vacation Bible School $1,950"
+        }
+      ],
+      "note": "Use of the building 62,087 + church school fundraisers 4,532 + vacation Bible school 1,950 + other fundraisers 1,705 = 70,274. Rent includes T-Mobile's lease of space in the steeple. Leaves out 87,134 drawn from the church's own funds. Shown as 'at least' because interest and dividends on those funds aren't given separately from growth. Republishing terms unclear.",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 17041,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Outreach Ministry: Food Bank $1,522; OGHS $690; Baby Bundles $1,591; Scholarships $13,900; Miscellaneous $28"
+        }
+      ],
+      "note": "The church's outreach lines: scholarships 13,900 + baby supplies 1,591 + food bank 1,522 + other 28 = 17,041. Its fifth outreach line, 690 for a national church offering, is under Sent to denomination. 12,000 of the scholarships came from the church's own scholarship fund. Shown as 'at least' because 500 for the town's Christmas gift fund is mentioned but not listed, and donated goods have no value given. Republishing terms unclear.",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "No money to missionaries, mission agencies or mission trips is listed. The one mission offering, One Great Hour of Sharing (690), is a national offering of the United Church of Christ, so it is under Sent to denomination. The 2023, 2024 and 2025 annual reports were checked."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 13900,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Scholarships $13,900"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Checks issued to students: $13,900.00"
+        }
+      ],
+      "note": "College scholarships paid to 14 local high school seniors. The church says family need is one of the things it weighs, along with grades and community service, so not all of this is help for people in need. No other direct aid is listed: the church's benevolence fund paid out nothing in 2025. Same money as part of Given back (total). Republishing terms unclear."
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 1591,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Baby Bundles $1,591"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 17",
+          "accessed": "2026-12-26",
+          "quote": "We distributed over 200 packages of diapers to 25 Baby Bundles families."
+        }
+      ],
+      "note": "Baby Bundles, a free monthly handout of diapers and baby clothes. Shown as 'at least' because donated diapers and clothes aren't given a value, and the church also hosted homeless guests in winter with no cost given. Same money as part of Given back (total). Republishing terms unclear.",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 1522,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Food Bank $1,522"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Proceeds supported five children through the town Santa Fund ($500)"
+        }
+      ],
+      "note": "To the New Milford food bank. Shown as 'at least' because 500 for the town's Santa Fund is mentioned in the text and isn't on its own line in the accounts. Same money as part of Given back (total). Republishing terms unclear.",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 690,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "OGHS $690"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "We had a successful One Great Hour of Sharing collection, and raised $665."
+        }
+      ],
+      "note": "One Great Hour of Sharing, a yearly offering of the United Church of Christ that pays for relief work. The accounts show 690; the text says 665. Shown as 'at least' because no dues or mission support to the denomination are listed, and the church's detailed line-by-line budget isn't published. Republishing terms unclear.",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 377530,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Total Expense: 2025 Actual $377,530"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "For the first time, the Finance Team tracked all income and expenses this year, including money for the Book of Remembrance and Scholarships."
+        }
+      ],
+      "note": "The church's own total. Includes 20,218 spent on the steeple; 357,312 without it. The year ended 699 short after 87,134 was drawn from the church's own funds. The 2026 budget is 353,132. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "estimated",
+      "value": 154248,
+      "low": 121283,
+      "high": 187213,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "method": "No pay-only total is published. Four budget lines hold the pay of the staff the church names: pastor, music, Christian education and office. High: all four in full = 187,213. Low: only the two that look like nearly all pay = 121,283, with nothing counted from the two lines that clearly mix pay with other costs. The value is the midpoint, 154,248.",
+      "note": "A range, because the church's budget lines mix pay with supplies and other costs. A lower year than usual, because the church changed pastors. Any cleaning or building staff would be under upkeep; the report doesn't say. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 146245,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Insurance $37,268; Maintenance & Repairs $55,219; Utilities $53,758"
+        }
+      ],
+      "note": "Insurance 37,268 + maintenance and repairs 55,219 + utilities 53,758 = 146,245. The insurance line may also cover things other than the building. Steeple work, 20,218, is under Building projects. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No price or value is published for sound, video or lighting gear. The church streams its services and spends 1,140 a year on audio and video, which looks like a running cost. The 2023, 2024 and 2025 annual reports, the church's website and a web search for an installer's story were checked."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 20218,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 29",
+          "accessed": "2026-12-26",
+          "quote": "Steeple Expenses $20,218"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 27",
+          "accessed": "2026-12-26",
+          "quote": "T- Mobile, graciously reimbursed us for the entire amount of the steeple cleaning."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "In October, the church received $10,000 from T-Mobile to help cover the cost of steeple cleanup."
+        }
+      ],
+      "note": "Cleaning the steeple, screening its openings and first repairs. T-Mobile, which rents space there, paid 10,000 toward the cleaning. The full steeple repair is still ahead, with no cost published. Not included: 2,700 for a new door. Earlier work with no final cost published: roof beam repairs, for which the church set out to raise more than 500,000, and a new lift in 2023. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2673700,
+      "year": 2025,
+      "period": "Town revaluation of October 1, 2025, the current values",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/Parcel.aspx?pid=6352",
+          "title": "Town of New Milford assessor's database, 36 Main St",
+          "accessed": "2026-12-26",
+          "quote": "Appraisal: 2025, Building $2,202,500, Outbuildings $164,400, Land $306,800, Total $2,673,700"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/Parcel.aspx?pid=106733",
+          "title": "Town of New Milford assessor's database, 36 Main St #CELLTWR",
+          "accessed": "2026-12-26",
+          "quote": "Appraisal: 2025, Outbuildings $172,400, Land $0, Total $172,400"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/",
+          "title": "Town of New Milford assessor's database, start page",
+          "accessed": "2026-12-26",
+          "quote": "The 2025 Revaluation will establish market value estimates for all properties as of October 1, 2025."
+        }
+      ],
+      "note": "The church, its parish house and 0.8 acres. The town keeps a second record at the same address, 172,400, for T-Mobile's cell site in the steeple. It isn't added, because the main record already lists a cell tower and adding it could count it twice. With it, the total would be 2,846,100. The town's page labels a lower number, 1,871,590, 'Total Market Value'; that is the 70% used for tax. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "period": "As listed on December 26, 2026",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/Search.aspx",
+          "title": "Town of New Milford assessor's database, owner search",
+          "accessed": "2026-12-26",
+          "quote": "36 MAIN ST, FIRST CONGREGATIONAL CHURCH, PID 6352; 36 MAIN ST #CELLTWR, FIRST CONGREGATIONAL CHURCH, PID 106733"
+        }
+      ],
+      "note": "One piece of land. The town lists it twice, the second time with no land, for the cell site in the steeple. A third match belongs to a different church, in Kent. The church no longer owns a parsonage under this name. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 2323704.42,
+      "year": 2025,
+      "period": "December 31, 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+          "title": "First Congregational Church, New Milford, 2025 Annual Report, page 34",
+          "accessed": "2026-12-26",
+          "quote": "Total Bank Accounts $32,818.50; Total Vanguard Accounts $2,290,885.92; Total Assets $2,323,704.42"
+        }
+      ],
+      "note": "Invested funds 2,290,885.92 + bank accounts 32,818.50. The largest are the endowment (1,102,959.63) and the parsonage fund (469,382.78). Most are limited to set purposes. The church's total doesn't count its buildings. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://recordhub.cottsystems.com/",
+      "note": "Not settled, though nothing points to a loan. The church's list of what it owed on December 31, 2025 holds only 10,484.82 of unpaid bills, for fuel, water, supplies and upkeep. The 2023, 2024 and 2025 annual reports mention no loan or mortgage, but none says the church has no debt. The town's land records would show a mortgage; that site's rules turn away all automated readers, so they weren't searched."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "30 churches listed. This one isn't among them."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=060772008",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "First Congregational Church Inc, New Milford CT, tax-exempt. No Form 990 on file. A search by name and city found nothing."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org (yearly statistics by church)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: an earlier run in this batch read the site's robots file, which names Claude's reader and closes the site. Not opened. A person can."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Searched 'Congregational': two members, neither this church."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch \"First Congregational Church\" \"New Milford\"",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers except the site's admin pages."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Confirms 36 Main Street, New Milford. Footer says all rights reserved; nothing about reuse."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://nmchurch.org/wp-content/uploads/2026/04/2025-Annual-Report.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Main source, 44 pages. Pages 13, 16 to 19 and 27 to 37 read by eye; the rest through a page reader."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://nmchurch.org/wp-content/uploads/2025/03/2024-Report-corrected.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Used to compare years, through a page reader. No loan, equipment price or denomination dues."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://nmchurch.org/wp-content/uploads/2024/02/2023-AnnualReport-rev.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Same checks. Mentions a new lift paid for by gifts and a grant, with no total."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/wp-content/uploads/2023/12/2023-Spring-Meeting-Minutes_2023-05-21.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Lift project details. No total cost and no loan."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://nmchurch.org/wp-content/uploads/2023/12/2024SummaryBudget.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The same broad lines as the annual report. No split of pay."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/wp-content/uploads/2025/11/November-23-2025-Fall-Meeting-Agenda.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No amounts. The minutes are in the 2025 annual report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/raisetheroof/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Undated campaign page: more than 500,000 needed for the roof beam, more than 300,000 given so far. No final cost."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://nmchurch.org/?s=loan",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Site searches for 'loan' and 'annual report' found no other money pages."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.vgsi.com/newmilfordct/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Owner search 'CONGREGATIONAL': the church, its cell site record, and a church in Kent. No sign-in or terms to accept. Copyright line only."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://recordhub.cottsystems.com/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: 'User-agent: * Disallow: /'. The site's front page also loaded, in the same step as this file. No search was run and no records were read."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: the church's name with steeple, roof, loan, grant, donation",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "A 2019 News-Times story on the sagging roof came up in results. Not opened, and no figure used from it."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: the church's name with sound system, livestream, cameras",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No installer's story."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Town of New Milford building permits",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Not searched. Building spending comes from the church's own report."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (36 Main St, New Milford, CT 06776)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match, used for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://recordhub.cottsystems.com/",
+      "finds": "Whether the church has a mortgage on its property",
+      "steps": "Tap View Search Sites and choose New Milford, CT. Search by owner name: FIRST CONGREGATIONAL CHURCH. Look for mortgages and releases. Skip anything for a church in Kent. Stop if it asks for payment.",
+      "write_down": "Each mortgage: date, lender, amount; and the date of any release. Or 'none found'",
+      "why": "Person only: the site's rules turn away automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "denominational_giving",
+      "url": "https://www.ucc.org/what-we-do/justice-local-church-ministries/cardd/statistics-and-reports/",
+      "finds": "What the church sent to its denomination each year",
+      "steps": "Under 11 Year History Reports, open Southern New England. Search the file for NEW MILFORD and read the newest year.",
+      "write_down": "Year; gifts to the denomination; pledges and offerings; total spending",
+      "why": "Person only: the site's rules close it to Claude's reader.",
+      "minutes": 8
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. Money figures come from the church's 2025 annual report; property from the town's records. 15 of 18 figures found, one of them an estimate (staff pay). Missing: missions, equipment value and debt."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

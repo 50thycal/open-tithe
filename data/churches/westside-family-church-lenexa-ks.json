@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "slug": "westside-family-church-lenexa-ks",
+  "church": {
+    "name": "Westside Family Church",
+    "legal_name": "Westside Family Church, Inc.",
+    "denomination": "Listed by others as Southern Baptist; not stated on its website",
+    "street_address": "8500 Woodsonia Dr, Lenexa, KS 66227",
+    "city": "Lenexa",
+    "region": "KS",
+    "country": "US",
+    "location": {
+      "lat": 38.973732,
+      "lng": -94.848701
+    },
+    "website": "https://www.westsidefamily.church/",
+    "ein": "48-0849830",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "no_public_source",
+      "note": "Whole church, Lenexa and Speedway. The church publishes no income figure. Its giving page lists a planned yearly budget and a yearly outside CPA audit, but posts neither. It files no Form 990, which is normal for a church."
+    },
+    "contributions": {
+      "status": "sourced",
+      "value": 79256,
+      "year": 2025,
+      "minimum": true,
+      "period": "2025, grants from one community foundation only",
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+          "title": "Greater Kansas City Community Foundation, Form 990 for 2025, Schedule I, line 2558",
+          "accessed": "2026-12-25",
+          "quote": "WESTSIDE FAMILY CHURCH 8500 WOODSONIA DRIVE LENEXA, KS 66227 48-0849830 501(C)(3) 79,256 RELIGION"
+        }
+      ],
+      "note": "A small part of giving, not the total. Grants like this are mostly members' own gifts through donor funds. The Signatry (Servant Foundation) separately lists 8,700 for its year ending March 2025. It isn't added, because the years differ. Gifts through the National Christian Foundation, which the church uses for stock gifts, couldn't be checked: its grant list is too long to load. The church publishes no giving total."
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "No figure is published. The church charges for counseling, with fees set by each client's income (Johnson County Post, June 2023), and runs an online store. Neither has a published total."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "No current total. Outreach Magazine wrote in 2014 that the church 'spends nearly $1 million a year in aid to various causes around the world'. That is over 10 years old, so it is not used as a figure. The website names ten community partners and work in several countries, with no amounts."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The global impact page gives no amounts. A 2014 magazine figure of nearly 1 million a year is over 10 years old and only in the note on the total given back."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The giving page says helping people in need is a priority, and a 2024 article lists benevolence among the care ministries. No amount is published."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published. The counseling team held 5,468 sessions in 2023 (Church Executive, April 2024), and clients pay income-based fees."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The website names ten partner organizations in the Kansas City area. No amounts are given."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "Third parties list the church as Southern Baptist; its own website names no denomination. No per-church giving report from the Kansas-Nebraska convention was found online."
+    },
+    "expenses_total": {
+      "status": "no_public_source",
+      "note": "The church publishes no spending figure. Its giving page mentions a yearly budget and an outside audit, but posts neither."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "No pay total is published. The church had more than 90 staff in 2024 (Church Executive). No estimate was made from that."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "No upkeep, utility or loan payment figure is published for either campus. Checked the giving page, the campus pages and news stories."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. Trade stories from December 2024 and March 2025 describe a new L-Acoustics sound system and a large projection screen at Lenexa, without prices or a full count of speakers, so no estimate was made."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://aca-prod.accela.com/LENEXA/Default.aspx",
+      "note": "No cost was found for the 20,000 square foot Westside Family Care Center at Lenexa, which the architect said in June 2026 would open in fall 2026. Stopped: the city's permit portal answers AI browsers with 'Sorry, you have been blocked'. A permit's job value is an approval, not the final cost."
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://ims.jocogov.org/locationservices/",
+      "note": "No total yet, because the main Lenexa campus isn't in it. Johnson County asks each visitor to certify how its property data is used, so a person has to look that up. A total without the main campus would be far too low. Found so far: the Speedway campus in Kansas City, Kansas, 11.6 acres with an 11,588 square foot building, valued at 1,956,060 by Wyandotte County for 2026."
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "blocked_url": "https://ims.jocogov.org/locationservices/",
+      "note": "No count yet, because the main Lenexa campus is in Johnson County, where a person has to look it up. Found so far: one parcel in Wyandotte County, the Speedway campus. The Leavenworth church is not included: it calls itself a mission church that runs on its own."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "note": "No savings, investment or vehicle figure is published. The federal aircraft registry was not searched: its page says that using it means consenting to monitoring and disclosure, so it is left to a person."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.jocogov.org/department/treasury-taxation-and-vehicles/register-deeds/johnson-county-register-deeds-document-library",
+      "note": "Not looked up, which doesn't mean there is no debt. A 2024 article says the church arranged financing for its Care Center with Thrivent Church Financing, with no amount given. Johnson County's mortgage records need an account."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 churches listed. This church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Westside%20Family&state=KS",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One match: Westside Family Church, Lenexa, EIN 48-0849830. Registered, no Form 990 on file. No related school or foundation came up."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025: 79,256, with matching EIN and address."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202600439349302250/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The Signatry (Servant Foundation), year ending March 2025: 8,700, with matching EIN and address."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202643139349306239/IRS990ScheduleI",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "National Christian Foundation 2025. The grant list is too long: the browser timed out twice."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Kansas-Nebraska Convention of Southern Baptists: per-church giving or statistics (web search, and kncsb.org only)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The convention's site describes its yearly church survey, but no per-church results turned up."
+    },
+    {
+      "source_type": "other",
+      "query": "https://kuscholarworks.ku.edu/entities/publication/1d5b2fb6-d822-4552-96a0-f03be218c8b6",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "University of Kansas oral history record: began in 1976 as Quivira Rd. Baptist Church, renamed in the mid-1990s, Southern Baptist affiliated. No money figures."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://appr.wycokck.org/ (owner: WESTSIDE FAMILY CHURCH)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel, the Speedway campus. Robots file allows these pages. Worked in a browser with no sign-in."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://ims.jocogov.org/locationservices/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened. Johnson County asks visitors to agree to terms and certify how they'll use the data (known from the sources directory). The main campus is there."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "Johnson County Register of Deeds document library",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened. Needs an account (known from an earlier run). A new county site with free accounts is due about January 4, 2027."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.westsidefamily.church/give",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Says it has a yearly budget and a yearly outside CPA audit. No figures posted. The page states no terms on reuse."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.westsidefamily.church/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Ordinary pages are open to all readers, AI named and treated the same."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Westside pages: who we are, locations, Lenexa, Speedway, community partners, global impact, care, jobs, messages",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Two campuses, Lenexa and Speedway, plus online. Ten partner groups named. No money figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unshakeable.church and its Squarespace address",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The site for the church's 2022 to 2024 giving campaign has lapsed. The name is for sale, and the old address says 'Website Expired' and bars all automated readers. No totals taken from it."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.westsidefamily.church/wfc-messages/unshakeable-reach",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Says a campaign pledge means a household's total giving over two years, so campaign totals would include regular offerings. No amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.westsideleavenworth.com/unshakeable",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Westside Leavenworth posts its own campaign figures. It is a separate mission church, so they are not used here."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (Westside)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found. Profile 21536, which a search had linked to this church, is Grace Church of Overland Park."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch, Westside Family Church (web search)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "news",
+      "query": "https://churchexecutive.com/archives/love-fortify-support",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "April 2, 2024. Care Center plans, Thrivent financing with no amount, 90+ staff, 5,000 combined weekly attendance as stated there. Its notice bars reproducing content without consent."
+    },
+    {
+      "source_type": "news",
+      "query": "https://johnsoncountypost.com/?p=203213",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "June 2, 2023. City approval of the Care Center's preliminary plan, income-based counseling fees. No cost."
+    },
+    {
+      "source_type": "news",
+      "query": "https://outreachmagazine.com/ideas/church-profiles/5576-a-heart-for-kids-westside-family-church.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2014 profile. 'Nearly $1 million a year in aid'. Too old for a field."
+    },
+    {
+      "source_type": "news",
+      "query": "Westside Family Church Lenexa: budget, loan, debt, lawsuit, audit, donation (web searches)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No other story about the church's money."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://aca-prod.accela.com/LENEXA/Default.aspx",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: 'Sorry, you have been blocked.' A company site that copies Lenexa permits came up in search and was not used."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.lenexa.com/ council packet, October 17, 2023, and planning agenda, October 2, 2023",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Care Center final plan and plat approved by the planning commission. No cost or valuation."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.mantelteter.com/blog/2026/6/1/westside-family-church-care-center-construction-update",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Architect's update, June 1, 2026: 20,000 square feet, two floors, opening planned for fall 2026. No cost."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://excelconstructors.com/projects/westside-family-church/ and https://churchproduction.com/churchdesign/cover-stories/video-spotlight-westside-family-church",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Earlier buildings at Lenexa, finished in 2006 and 2015. Sizes only, no costs."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.prosoundweb.com/l-acoustics-helps-transform-worship-experience-at-westside-family-church-in-kansas/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "December 2024. Sound system and screen described, without prices or speaker counts."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Page opened, search not run. Its notice says use means consent to monitoring and disclosure. Left to a person."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/ (8500 Woodsonia Dr, Lenexa)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Census match for the main campus address, used for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "finds": "Whether the church owns an aircraft",
+      "steps": "Read the notice and go on only if you're fine with it. Type WESTSIDE FAMILY CHURCH as the name and tap Submit. Count only results in Lenexa, KS.",
+      "write_down": "None found, or each aircraft's number, model and year",
+      "why": "Person only: the page says that using it means you agree to monitoring.",
+      "minutes": 2
+    },
+    {
+      "field": "property_value",
+      "url": "https://ims.jocogov.org/locationservices/",
+      "finds": "The county's value of the main Lenexa campus, and how many parcels it is",
+      "steps": "Read the county's terms and accept them only if you agree. Search 8500 Woodsonia Dr, then 8600 Woodsonia Dr, in Lenexa. Then check next-door parcels for the same owner.",
+      "write_down": "For each parcel: property ID, owner name, appraised value and year",
+      "why": "Person only: the county asks you to certify how you'll use the data. This is the biggest missing piece.",
+      "minutes": 6
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://aca-prod.accela.com/LENEXA/Default.aspx",
+      "finds": "The declared value of the Care Center and earlier building work",
+      "steps": "Open the permit search. Look up 8600 Woodsonia, then 8500 Woodsonia. Open each building permit.",
+      "write_down": "Permit number, date issued, work and job value. Skip people's names.",
+      "why": "Person only: the site blocks AI browsers.",
+      "minutes": 8
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.jocogov.org/department/treasury-taxation-and-vehicles/register-deeds/johnson-county-register-deeds-document-library",
+      "finds": "The church's building loans and whether they were paid off",
+      "steps": "Wait for the new county site, due about January 4, 2027. Open a free account, search the name Westside Family Church, and look for mortgages and their releases.",
+      "write_down": "For each mortgage: date, lender, amount, and the date of any release",
+      "why": "Person only: the records need an account in your own name.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. The church publishes no money totals. Found one foundation's grants to it and the county value of its smaller campus. The main campus value, permits and loans need a person."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "Took down the property value and parcel count, which covered only the small Speedway campus. Both now wait for the main Lenexa campus."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+lib/generated/
+public/agent.md
+public/sources.md
+public/fields.json
+public/schema/

@@ -1,0 +1,25 @@
+name: Correction
+description: A figure, source or detail on a church profile is wrong.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: church
+    attributes:
+      label: Church profile link
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Which figure or detail
+      placeholder: e.g. Property value
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and what's right
+      description: Include a public source link for the correct figure.
+    validations:
+      required: true

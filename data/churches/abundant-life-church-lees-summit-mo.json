@@ -1,0 +1,1103 @@
+{
+  "schema_version": "1.0",
+  "slug": "abundant-life-church-lees-summit-mo",
+  "church": {
+    "name": "Abundant Life Church - Lee's Summit",
+    "legal_name": "Abundant Life Baptist Church of Lee's Summit Missouri",
+    "denomination": "Southern Baptist Convention / Missouri Baptist Convention",
+    "street_address": "304 SW Persels Rd",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.896252,
+      "lng": -94.3776726
+    },
+    "website": "https://abundant-life.com/",
+    "ein": "43-1730709",
+    "files_form_990": "no",
+    "attendance_estimate": 6774
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 22555723,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=268",
+          "title": "Annual Church Profile definitions, printed p. 262",
+          "accessed": "2026-12-23",
+          "quote": "Total Receipts - Total amount of all money received by the congregation."
+        }
+      ],
+      "note": "The church reported this to its state convention, which printed it in its 2025 annual. It covers the whole congregation, with no campus breakdown and no fiscal dates.",
+      "period": "From the Missouri Baptist Convention 2025 annual (the church's own Annual Church Profile); the period covered is not stated"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 22555723,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://www.growyourgiving.org/wp-content/uploads/2026/11/990-GKCCF-2025.pdf#page=43",
+          "title": "Greater Kansas City Community Foundation 2025 Form 990, Schedule I, Part II, PDF p. 43",
+          "accessed": "2026-12-23",
+          "quote": "(15) ABUNDANT LIFE BAPTIST CHURCH 304 SW PERSELS ROAD, LEE'S SUMMIT, 43-1730709 501(C)(3) 53,024"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://www.greaterhorizons.org/wp-content/uploads/2026/11/990-GH-2025.pdf#page=43",
+          "title": "Greater Horizons 2025 Form 990, Schedule I, Part II, PDF p. 43, printed p. 44",
+          "accessed": "2026-12-23",
+          "quote": "(33) ABUNDANT LIFE BAPTIST CHURCH 304 SW PERSELS ROAD, LEE'S SUMMIT, 43-1730709 501(C)(3) 35,740"
+        }
+      ],
+      "note": "Church-reported undesignated gifts, the same figure as total receipts, so designated gifts may be missing: shown as a minimum. Two community foundation returns show $53,024 + $35,740 in grants to this EIN for 2025; they may already be inside receipts, so they are not added.",
+      "minimum": true,
+      "period": "From the Missouri Baptist Convention 2025 annual (the church's own Annual Church Profile); the period covered is not stated"
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "The convention reports equal total and undesignated receipts without a distinct other-income line. Counseling rates and rental availability do not establish annual receipts. The church published no breakdown. No zero inferred.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=268",
+          "title": "Annual Church Profile definitions, printed p. 262",
+          "accessed": "2026-12-23",
+          "quote": "Total Receipts - Total amount of all money received by the congregation."
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/resources/abundant-life-counseling-center/",
+          "title": "Counseling fees and locations",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/resources/rental/",
+          "title": "Facility rentals",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "No combined figure found. The convention's annual gives no mission or benevolence line for this church, and the church publishes no breakdown of its outreach spending."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church describes missions and lists individual trip prices. Neither those prices nor the campaign allocations establish annual church-funded missions spending. The convention payment is recorded separately.",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/get-involved/outreach/missions-live-sent/",
+          "title": "Live Sent outreach and mission trip details",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=29",
+          "title": "A-Life midpoint guide, Where does the A-Life giving go?",
+          "accessed": "2026-12-23",
+          "quote": "At Abundant Life, all financial gifts go into what we call the “One Fund.”"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        }
+      ]
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The church reports pantry and holiday assistance. Neither its guides nor the partner listing or public aid coverage provides a dollar total for direct assistance to households.",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=20",
+          "title": "A-Life midpoint guide, Food Pantry Wins, printed p. 39",
+          "accessed": "2026-12-23",
+          "quote": "the Bags By the Bumper program brought in 55,917 pounds of food to our Lee’s Summit Campus Food Pantry."
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/get-involved/outreach/food-pantry/",
+          "title": "Food pantry services",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "Harvesters confirms the pantry. The church reports 55,917 pounds of donated food received at Lee’s Summit. The published service counts and donations do not establish how much the church paid to run its programs.",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=20",
+          "title": "A-Life midpoint guide, Food Pantry Wins, printed p. 39",
+          "accessed": "2026-12-23",
+          "quote": "the Bags By the Bumper program brought in 55,917 pounds of food to our Lee’s Summit Campus Food Pantry."
+        },
+        {
+          "type": "other",
+          "url": "https://www.harvesters.org/location/abundant-life-baptist-church",
+          "title": "Harvesters agency listing for Abundant Life Baptist Church",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The church’s campaign guide, Love Our City, partner listings and local coverage describe partnerships without specifying annual cash grants to local charities.",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/get-involved/outreach/loveourcity/",
+          "title": "Love Our City partner service projects",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=29",
+          "title": "A-Life midpoint guide, Where does the A-Life giving go?",
+          "accessed": "2026-12-23",
+          "quote": "At Abundant Life, all financial gifts go into what we call the “One Fund.”"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "sourced",
+      "value": 35000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/general/annual-giving-report-2024.pdf",
+          "title": "Missouri Baptist Convention annual giving report 2024, West Central region row for Abundant Life, Lee's Summit",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        }
+      ],
+      "note": "The convention's own record of money received in 2024: $30,000 Cooperative Program, $0 Missouri Missions Offering, $5,000 designated. The 2025 annual lists the same $30,000 Cooperative Program figure. Not counted as giving back to the community."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.ecfa.org/find-a-member/member-search?GetData=True",
+      "note": "The church’s publications, convention tables, tax lookup and MinistryWatch comparison did not give total spending. The ECFA member search requires a form to check for any public financial profile.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/give/",
+          "title": "How the church receives gifts",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "No aggregate pay and benefits line in church publications or convention figures. The EIN lookup showed no Form 990 containing a compensation table.",
+      "sources": [
+        {
+          "type": "propublica",
+          "url": "https://opentithe.vercel.app/api/lookup/990?ein=431730709",
+          "title": "OpenTithe lookup of ProPublica filing data",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        }
+      ]
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "No annual occupancy, rent, maintenance or utilities figure in the church’s publications, convention report or available filing data. Property values and construction descriptions cannot measure annual upkeep.",
+      "sources": [
+        {
+          "type": "propublica",
+          "url": "https://opentithe.vercel.app/api/lookup/990?ein=431730709",
+          "title": "Form 990 availability for the church",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298",
+          "title": "Missouri Baptist Convention 2025 Annual, West Central Region, printed p. 292, PDF p. 298",
+          "accessed": "2026-12-23",
+          "quote": "Abundant Life, Lees Summit C 8,630 8,484 462 999 6,774 2,015 1,672 $22,555,723 $22,555,723 $30,000.00"
+        }
+      ]
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://studyres.com/doc/7952125/idibri---abundant-life",
+      "note": "The builder confirms equipment types without prices or quantities. The design case study and technical job listing were inaccessible. No suitable church photos supported an equipment estimate.",
+      "sources": [
+        {
+          "type": "integrator_case_study",
+          "url": "https://www.pearceconstruction.com/projects/abundant-life-lees-summit/",
+          "title": "Pearce Construction, Abundant Life Lee’s Summit",
+          "accessed": "2026-12-23",
+          "quote": "including massive LED walls, projectors, screens, and speaker assemblies."
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/who-we-are/careers/",
+          "title": "Church careers page",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Permit/Locator",
+      "note": "The builder documents construction but gives no final cost. The city's permit lists confirm the main buildings (2002 church, 2006 addition, 2009 youth building, 2014 auditorium and education building, 2018 food pantry) but no job values were reached. A campaign goal isn't spending.",
+      "sources": [
+        {
+          "type": "integrator_case_study",
+          "url": "https://www.pearceconstruction.com/projects/abundant-life-lees-summit/",
+          "title": "Pearce Construction, Abundant Life Lee’s Summit",
+          "accessed": "2026-12-23",
+          "quote": "including massive LED walls, projectors, screens, and speaker assemblies."
+        },
+        {
+          "type": "building_permit",
+          "url": "https://maps.cityofls.net/arcgis/rest/services/Development_Public/MapServer/29?f=pjson",
+          "title": "Lee’s Summit development map, permit layer fields",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 49438500,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+LIKE+%27%25ABUNDANT%25LIFE%25BAPTIST%25%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2Csitus_city&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri, Ascend_GisInfo. Market value and tax year for each matching Baptist church parcel",
+          "accessed": "2026-12-23",
+          "quote": "\"owner_info\":\"ABUNDANT LIFE BAPTIST CHURCH OF LS MO\",\"tax_year\":\"2024\",\"Market_Value_Total\":46708700"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28situs_address%29+LIKE+%27304%25PERSELS%25%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2CAssessed_Value_Total%2CTaxable_Value_Total&returnGeometry=false&f=json",
+          "title": "Jackson County, 304 SW Persels address check",
+          "accessed": "2026-12-23",
+          "quote": "\"parcel_number\":\"61-440-09-46-00-0-00-000\""
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+%3D+%27ABUNDANT+LIFE+BAPTIST+CHURCH%27+AND+situs_city+%3D+%27KANSAS+CITY%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2Csitus_address&returnGeometry=false&f=json",
+          "title": "Jackson County, Kansas City Baptist Church owner and situs cross-check",
+          "accessed": "2026-12-23",
+          "quote": "\"situs_address\":\"1822 CHERRY ST\""
+        }
+      ],
+      "note": "Jackson County market values for tax year 2024. Lee’s Summit ($46,708,700 + $327,500 + $67,450 + $68,770 + $68,770 + $155,410) plus Independence ($156,200 + $393,800 + $132,500 + $87,500) and Kansas City ($1,271,900). This minimum excludes any additional holdings in other counties or later acquisitions. The Johnson County, KS parcel at 13400 W 119th St is the church's, but its appraised value and tax year weren't reached, so it isn't in this total.",
+      "year": 2024,
+      "minimum": true
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 12,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+LIKE+%27%25ABUNDANT%25LIFE%25BAPTIST%25%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2Csitus_city&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri, Ascend_GisInfo. Market value and tax year for each matching Baptist church parcel",
+          "accessed": "2026-12-23",
+          "quote": "\"owner_info\":\"ABUNDANT LIFE BAPTIST CHURCH OF LS MO\",\"tax_year\":\"2024\",\"Market_Value_Total\":46708700"
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/resources/abundant-life-counseling-center/",
+          "title": "Church counseling locations confirm the Kansas City situs",
+          "accessed": "2026-12-23",
+          "quote": "1822 Cherry St. Kansas City, MO 64108"
+        },
+        {
+          "type": "church_website",
+          "url": "https://abundant-life.com/locations/",
+          "title": "Abundant Life campus directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://maps.jocogov.org/IMS/",
+          "title": "Johnson County, KS online map, owner search: parcel NP62500000 0001 at 13400 W 119th St, Overland Park",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "note": "Eleven 2024 Jackson County parcels (six in Lee's Summit, four in Independence, one in Kansas City) plus one Johnson County, KS parcel at 13400 W 119th St, Overland Park: 24.46 acres, built 1998, a place of worship, owned by the church. A different church with a similar name was left out. Blue Springs ownership and Clay County are unconfirmed.",
+      "year": 2024,
+      "minimum": true
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "note": "The church’s public materials and tax lookup supplied no balance sheet. The FAA owner lookup could not be completed. Cash, investments and other assets remain unquantified.",
+      "sources": [
+        {
+          "type": "propublica",
+          "url": "https://opentithe.vercel.app/api/lookup/990?ein=431730709",
+          "title": "Church EIN filing lookup",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Not looked up yet, which doesn't mean there is no debt. The county deed site lists loans on church land, but its rules for automated readers (its robots file) turn them away. A person can search it free. No balance is published elsewhere."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "The A-Life",
+      "goal": 64000000,
+      "period": "April 2025 – April 2027",
+      "parts": [
+        {
+          "label": "Church Life",
+          "goal": 30000000,
+          "purpose": "Church ministries, discipleship and programs for children, students and adults."
+        },
+        {
+          "label": "Eternal Life",
+          "goal": 21000000,
+          "purpose": "New campuses, church planting, outreach and leadership development."
+        },
+        {
+          "label": "Compassionate Life",
+          "goal": 13000000,
+          "purpose": "Community partnerships and support for people in need."
+        }
+      ],
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/",
+          "title": "A-Life goals and initiatives",
+          "accessed": "2026-12-23",
+          "quote": "Secondary Goal - $64 Million"
+        },
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2025/02/A-Life-Discipleship-Guide-ONLINE.pdf#page=53",
+          "title": "Original A-Life guide, commitment card and allocation goals, p. 53",
+          "accessed": "2026-12-23",
+          "quote": "April 2025 – April 2027"
+        },
+        {
+          "type": "church_website",
+          "url": "https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=21",
+          "title": "Midpoint guide, printed p. 41. Commitments and expectations do not establish cash received.",
+          "accessed": "2026-12-23",
+          "quote": "$59 million in commitments and expected giving"
+        }
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/protocol, /sources, /sources.md, /fields, /fields.json, /schema/church-report.schema.json, /api/churches. PDF reading test at https://www.irs.gov/pub/irs-pdf/f990.pdf",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Direct public pages and PDF readable. Directory listed three demos in FL, TX and IL. No Missouri record under any name. No forms, submissions, archive saves or contact."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Abundant%20Life%20Church&state=MO and https://opentithe.vercel.app/api/lookup/990?q=Abundant%20Life%20Baptist%20Church&state=MO",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The name lookup lists Abundant Life Baptist Church in Lees Summit, Missouri, under EIN 43-1730709. The separate EIN lookup checks for returns."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Abundant%20Life%20Church&state=MO",
+      "result": "not_applicable",
+      "date": "2026-12-23",
+      "note": "Excluded Abundant Life Apostolic Church in Kansas City, Abundant Life Family Church in Farmington and Abundant Life In Christ Missionary Baptist Church Inc in Charleston. Different entities and EINs."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://abundant-life.com/locations/lees-summit/ and https://abundant-life.com/give/ plus https://livingproof.co/ (redirects to https://abundant-life.com/)",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "304 SW Persels Rd is the meeting site. Giving instructions use Abundant Life Baptist Church of Lee’s Summit Missouri and mail to 414 SW Persels Rd, the Candid address. The Missouri operating certificate index also links the Baptist name to 304 SW Persels Rd at https://equipmentinspection.dps.mo.gov/PublicListing/OperatingCertificates?Page=6611"
+    },
+    {
+      "source_type": "other",
+      "query": "https://nominatim.openstreetmap.org/search?q=304%20SW%20Persels%20Rd%2C%20Lee%27s%20Summit%2C%20MO%2064081&format=json",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "OpenStreetMap locates the meeting address in Jackson County, Missouri, at latitude 38.8962520 and longitude -94.3776726. The point marks the street address."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=431730709",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Registration found. Both filing lists were empty. The report records no Form 990 on file, a common result for a church."
+    },
+    {
+      "source_type": "candid",
+      "query": "https://www.guidestar.org/profile/43-1730709",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "GuideStar matches the name, mailing address and EIN and confirms the church is exempt from annual filing. No figures appear on the public profile. The optional financial section requires a subscription. Only public content was used."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/431730709",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "Direct profile returned HTTP 403. Used the public OpenTithe EIN lookup of ProPublica data above."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://apps.irs.gov/app/eos/",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "IRS Tax Exempt Organization Search returned HTTP 403. No search form was submitted."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://bsd.sos.mo.gov/",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "Missouri entity search returned HTTP 403. Formal suffixes and prior names could not be independently checked there."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Abundant%20Life&state=MO and https://opentithe.vercel.app/api/lookup/990?ein=861156258 plus the full giving-account name, Abundant Life Foundation, School, Preschool and Counseling via the Missouri name helper. Also searched for a Lee’s Summit school, foundation, ministries and ranch connection.",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "The full-name and related-entity searches yielded no linked filer. Abundant Life Ranch has a different EIN and no verified affiliation. The Canadian charity registry does not apply to a Missouri church."
+    },
+    {
+      "source_type": "other",
+      "query": "\"43-1730709\" \"Schedule I\", Greater Kansas City Community Foundation and other area foundations, Greater Horizons, donor-advised grants and https://funders.opengrants.io/recipients/431730709, https://www.growyourgiving.org/about-us/ and https://www.greaterhorizons.org/about-us/",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The grant index supplied leads only. The foundations’ schedules may overlap the church’s reported receipts and cover different periods."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://www.growyourgiving.org/wp-content/uploads/2026/11/990-GKCCF-2025.pdf#page=43 and https://www.greaterhorizons.org/wp-content/uploads/2026/11/990-GH-2025.pdf#page=43",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "2025 Schedule I, Part II, cash grants. Greater Kansas City Community Foundation, row 15, and Greater Horizons, row 33. Both identify 304 SW Persels and the church EIN. The two grants are a partial cross-check only."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://www.growyourgiving.org/wp-content/uploads/2025/12/990-GKCCF-2024.pdf#page=45",
+      "result": "not_applicable",
+      "date": "2026-12-23",
+      "note": "The 2024 foundation return also matches, but it is a prior period. Excluded the next row, a different Overland Park organization with another EIN."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://abundant-life.com/locations/ and https://abundant-life.com/give/",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The listed campuses are Lee’s Summit, Blue Springs, Crossroads, Independence, Johnson County and Northland. The church also lists online and Church House. Northland meets at Liberty Middle School. Campus use alone does not establish ownership. The Lee’s Summit page gives ZIP code 64081."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://publicaccess.jacksongov.org/, https://jcgis.jacksongov.org/parcelviewer, https://jcgis.jacksongov.org/propertyinfo/ and https://app.regrid.com/",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "County assessment page announced maintenance. Parcel Viewer, Property Information and Regrid require interactive searches. Used the county’s public ArcGIS table instead. It supplied a historical snapshot."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services → ParcelViewer → ParcelsAscendRelate/MapServer, layers 1 and 2. https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+LIKE+%27%25ABUNDANT%25LIFE%25BAPTIST%25%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2Csitus_city&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Queried owner_info for ABUNDANT and LIFE, then BAPTIST. Abbreviated ABUND, LIF, BAPT, CH, SUM and LS variants returned the same Baptist parcels. Wildcards also cover trustee and corporate suffixes. Cross-checked 304 and 414 SW Persels, Cherry Street, 112 W 23rd and Blue Springs highway variants."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+LIKE+%27%25ABUNDANT%25LIFE%25%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2CAssessed_Value_Total%2CTaxable_Value_Total&returnGeometry=false&f=json",
+      "result": "not_applicable",
+      "date": "2026-12-23",
+      "note": "Excluded parcels held by Abundant Life Apostolic Church and An Abundant Life LLC. Neither matched the Lee’s Summit church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://maps.jocogov.org/IMS/ and https://collector.claycountymo.gov/",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "Johnson County, KS online map and Clay County, MO business/address search require interactive input. Did not submit forms or treat use of either site as title."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. An earlier search there was made before that rule was noticed; its results are taken down and nothing from it is used here. On the to-do list."
+    },
+    {
+      "source_type": "church_website",
+      "query": "site:abundant-life.com and site:livingproof.co with annual report, financial, budget, stewardship, audit, nonprofit financial statements, business meeting, state of the church, ministry report, campaigns and filetype:pdf. Read /give/, /who-we-are/, /resources/financial-stewardship/, /get-involved/outreach/ and /twenty-five/.",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "No public annual spending statement, budget, audit, balance sheet or annual allocation percentages found. Stewardship covers personal finance. The outreach link redirected home. The anniversary account describes debt early in the church’s history."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://alife.livingproof.co/ and its /resources/ and /get-involved/ pages for church-life, eternal-life and compassionate-life. https://alife.livingproof.co/wp-content/uploads/2025/02/A-Life-Discipleship-Guide-ONLINE.pdf#page=53 and https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=21",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The A-Life commitment card lists overall and component goals and the dates. The midpoint update describes expected giving and commitments without stating how much cash the church received. The pooled giving policy is at https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=29."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Southern Baptist affiliation, Annual Church Profile, church statistics and financial definitions. https://churches.sbc.net/church/abundant-life-baptist-church-3/, https://mobaptist.org/church-finder/, https://mobaptist.org/acp/ and https://mobaptist.org/documents-affiliation/annual-reports-and-statistics/",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The SBC lists Abundant Life Baptist Church in Lees Summit with abundant-life.com. The SBC listing and Missouri Baptist Convention statistics support this affiliation despite a different classification in a third-party directory. The latest annual listed was 2025."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=298 West Central Region, printed page 292. Definitions at https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=268 and survey year at https://media.mobaptist.org/public/annual-meeting/2025/2025-annual-report-digital.pdf#page=272",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The 2025 Annual Church Profile lists 6,774 Sunday morning attendees, total and undesignated receipts, and Cooperative Program giving for Abundant Life, Lees Summit. It gives no separate missions or expense total and does not specify the congregation’s exact fiscal dates."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://media.mobaptist.org/public/executive-office/annuals/2024.pdf#page=330, https://media.mobaptist.org/public/general/annual-giving-report-2024.pdf#page=39, https://blueriver-kansascity.org/wp-content/uploads/2024/12/2024-Annual-Report.pdf",
+      "result": "not_applicable",
+      "date": "2026-12-23",
+      "note": "Prior-year MBC annual, 2024 giving report and Blue River–Kansas City association report checked for context. Earlier giving categories were not carried into 2025."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://mobaptist.org/cp/gr/ and https://media.mobaptist.org/public/general/generosityreport-2025-digital.pdf plus searches for 2025 congregation giving reports and association tables.",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "The 2025 Generosity Report gives broader totals. No supplementary 2025 breakdown for this church was located."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://ecfa.org/members and https://www.ecfa.org/find-a-member/member-search?GetData=True plus site:ecfa.org searches for Abundant Life Baptist Church, Lee’s Summit and Persels.",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "The directory shortcut returned 404. The replacement is an interactive member search. No church profile surfaced in the indexed results, and membership remains unconfirmed."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "https://ministrywatch.com/ and https://db.ministrywatch.com/compare.php searched for Abundant Life, Lees Summit and Lee’s Summit.",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "The ministry comparison table loaded directly despite a search-engine restriction. Only a differently named academy matched the name fragment. No matching church financial profile."
+    },
+    {
+      "source_type": "news",
+      "query": "Abundant Life Baptist Church + Lee’s Summit or Lees Summit + building, campus, campaign, debt, loan, refinancing, bond, lawsuit, audit, donation, food pantry and missions. https://www.kshb.com/news/coronavirus/jackson-county-settles-covid-19-lawsuit-with-abundant-life-baptist-church-in-lees-summit",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "KSHB reported a historical settlement covering legal fees. It does not establish operating income for this period. Construction and pantry coverage led to the contractor and food-bank listings below."
+    },
+    {
+      "source_type": "news",
+      "query": "Abundant Life church, Kansas City or Lees Summit, loan, refinancing, bond offering, aircraft, debt outstanding, audit, campus purchase, donor, partner, sponsor and charity grants.",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "No current balance, bond statement, aircraft value, audited expense total or verified annual cash grant to a local charity found. A Kansas City project listing without a reliable price or proven title link was excluded."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://abundant-life.com/get-involved/outreach/missions-live-sent/, https://abundant-life.com/get-involved/outreach/loveourcity/, https://abundant-life.com/get-involved/outreach/food-pantry/, https://abundant-life.com/resources/abundant-life-counseling-center/ and https://abundant-life.com/resources/rental/",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Trip pages give participant costs. Service and rental pages describe programs and fees without annual receipts or expenses. The counseling page confirms the Kansas City parcel on Cherry Street as a church site."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.harvesters.org/location/abundant-life-baptist-church and https://alife.livingproof.co/wp-content/uploads/2026/02/A-Life-Discipleship-Guide-01272026-FINAL.pdf#page=20 plus Harvesters, school assistance and partner/donor searches.",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Harvesters lists the pantry. The church reports service counts and food donated to the pantry. Those are not purchases, costs or a measured volume of food distributed at a known cost. No annual program cost or direct-aid dollars found."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/, https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Permit/Locator, https://cityofls.net/ds/doing-business/maps-plans/current-development-activities-map and https://cityofls.maps.arcgis.com/apps/webappviewer/index.html?id=0fc2d0f97e45416cad948d7fcfeb9604",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "CityView Permit Search presented a CAPTCHA. The city development map needed a supported interactive browser. No form submitted. Tried the city’s public permit layer below."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://maps.cityofls.net/arcgis/rest/services/Development_Public/MapServer/29/query?where=UPPER%28Location%29+LIKE+%27304%25PERSELS%25%27+OR+UPPER%28Location%29+LIKE+%27414%25PERSELS%25%27+OR+UPPER%28Location%29+LIKE+%271300%25JEFFERSON%25%27&outFields=PermitNumber%2CPermitType%2CStatus%2Cdateissued%2CLocation&returnGeometry=false&f=json",
+      "result": "not_found",
+      "date": "2026-12-23",
+      "note": "City Development_Public MapServer layer 29 returned no rows for 304 or 414 SW Persels and 1300 SW Jefferson and has no valuation field. Indexed BuildZoom references to the auditorium, food pantry and street work show fees or incomplete costs. No project spending could be confirmed."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.pearceconstruction.com/projects/abundant-life-lees-summit/ plus searches for Abundant Life Lees Summit, Pearce, Mantel Teter, Idibri, Wacky World, Church Production, LED walls, stage lighting, audio, video, broadcast, cost and installation.",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Pearce identifies LED walls, projectors, screens and speaker assemblies without prices or a sufficiently detailed inventory. No usable church-published, people-free equipment inventory or costed installation found."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://studyres.com/doc/7952125/idibri---abundant-life",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "A search transcript mentions an unlabeled amount. Direct access returned 403, so its scope and whether it reflects a budget or actual cost could not be verified. Excluded it."
+    },
+    {
+      "source_type": "job_posting",
+      "query": "https://abundant-life.com/who-we-are/careers/, https://recruiting.paylocity.com/recruiting/jobs/All/8c1a43ec-2ff9-4906-8878-a92e29ce26bd/Abundant-Life-Baptist-Church-of-Lees-Summit and https://www.mediabistro.com/jobs/3539401042-broadcast-audio-engineer",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "The church links to a Paylocity page titled Abundant Life Baptist Church of Lee’s Summit. Paylocity reported an unsupported browser. The broadcast job returned 410. Its indexed excerpt mentions budgeting duties without figures."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/AircraftInquiry and https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-23",
+      "note": "The direct registry pages returned 403. A web index shows the owner-name inquiry form. No form submitted. Aircraft ownership remains unverified."
+    },
+    {
+      "source_type": "other",
+      "query": "Kansas City counseling site, Crossroads and Blue Springs owner and construction checks. https://abundant-life.com/resources/abundant-life-counseling-center/ and https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=UPPER%28owner_info%29+%3D+%27ABUNDANT+LIFE+BAPTIST+CHURCH%27+AND+situs_city+%3D+%27KANSAS+CITY%27&outFields=parcel_number%2Cowner_info%2Ctax_year%2CMarket_Value_Total%2Csitus_address&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "The church confirms the Kansas City parcel address on its counseling page. That parcel’s owner uses the shorter Baptist church name. The Blue Springs address check added no parcel to the historical owner results."
+    },
+    {
+      "source_type": "other",
+      "query": "Other Abundant Life campaign, foundation, campus and name matches. Affiliation cross-check at https://app.deafchurchwhere.com/a17VN000064upsSYAQ/abundant-life-church/about against SBC and MBC records.",
+      "result": "not_applicable",
+      "date": "2026-12-23",
+      "note": "Excluded campaign and foundation results for other organizations. The cited third-party directory describes the church as nondenominational. The denominational records identify the same Lee’s Summit church as Southern Baptist."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Permit/Locator",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "The site's security service refused the browser."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://maps.jocogov.org/IMS/ and https://ims.jocogov.org/locationservices/ for 13400 W 119th St, Overland Park",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "Both open with a terms agreement that a person has to accept. Not accepted."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://taxbill.jocogov.org/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "The county tax bill site shows a robot check. Not attempted."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://devservices.cityofls.net/ (sends to the same CityView portal)",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "Refused by the portal's security service."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://maps.jocogov.org/IMS/ owner search Abundant Life",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Read in a person's browser after the map's terms. One church parcel at 13400 W 119th St. Appraised value behind a second terms page, not reached. A different similarly named church excluded."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Property for 304 and 414 SW Persels Rd",
+      "result": "found",
+      "date": "2026-12-23",
+      "note": "Read in a person's browser. Permit lists with dates and work; no job values in the lists, detail pages not opened."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Loans recorded on the church's land",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search party names beginning with ABUNDANT LIFE. Look for deeds of trust, and for a release of each one.",
+      "write_down": "For each loan: date, lender, amount, and whether a release was recorded",
+      "minutes": 10,
+      "why": "Person only: the site's rules turn automated readers away. It is free and needs no account."
+    },
+    {
+      "field": "property_value",
+      "url": "https://maps.jocogov.org/IMS/",
+      "steps": "Search owner: Abundant Life Baptist Church. Open parcel NP62500000 0001 (13400 W 119th St). The appraised value and tax year sit behind a second terms page; note them if you agree to it.",
+      "why": "The county map and land records pages ask each visitor to agree to terms, and the tax bill site shows a robot check."
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Permit/Locator",
+      "steps": "Search 304 and 414 SW Persels Rd. Open the main building permits (2002, 2006, 2009, 2014, 2018) and note any job value on the detail page.",
+      "why": "Person only: the city's permit site shows a check that only a person should pass.",
+      "finds": "The job values of the church's building permits"
+    },
+    {
+      "field": "property_parcels",
+      "url": "https://collector.claycountymo.gov/",
+      "steps": "Search by business name: Abundant Life Baptist Church. Note any parcel owned by the church, with its value and tax year.",
+      "why": "Person only: the search has terms to read first.",
+      "finds": "Whether the church owns land in Clay County"
+    },
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "steps": "Search name: Abundant Life Baptist Church. Note any aircraft registered to it.",
+      "why": "Person only: the page asks each visitor to agree to its terms.",
+      "finds": "Whether the church owns an aircraft"
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "OpenAI Codex (GPT-6)",
+      "protocol_version": "1.3",
+      "kind": "research",
+      "date": "2026-12-23",
+      "summary": "Documented convention receipts, Cooperative Program giving, foundation grants and Jackson County property. Campaign targets are separate from receipts. No contact or submission."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.4",
+      "kind": "correction",
+      "date": "2026-12-24",
+      "summary": "Relabeled under protocol 1.4: convention-reported income marked as the church's own report, years and periods added. Figures checked at source."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude (browser session on a maintainer's computer)",
+      "protocol_version": "1.4",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Added the Johnson County, KS parcel and the Lee's Summit permit lists, read from the public sites on Dec 23, 2026. Appraised value and job values not reached."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "correction",
+      "date": "2026-12-25",
+      "summary": "Took down the loan details, because they came from a county site whose rules turn automated readers away. Debt is open again and on the to-do list."
+    }
+  ],
+  "last_updated": "2026-12-25",
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://cityview2.iharriscomputer.com/LeesSummitMOPortal/Property",
+        "title": "Lee's Summit CityView property search, 304 and 414 SW Persels Rd, permit lists with Date Issued",
+        "accessed": "2026-12-23"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://devservices.cityofls.net/Permit/GetFile/346550",
+        "title": "City of Lee's Summit permit PRCOM20180098 (new commercial, 3,136 sq ft, issued March 21, 2018)",
+        "accessed": "2026-12-24",
+        "quote": "Valuation: $625,000.00"
+      }
+    ],
+    "note": "Read from the city's public permit lists on Dec 23, 2026. One job value was reached: the 2018 food pantry permit file states $625,000 (it lists 1300 SW Jefferson St). Others weren't reached. Excise-tax, utility and street entries not the church's, and a 2003 house addition from before the church's use, were left out.",
+    "items": [
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "PRPWRW20252591",
+        "issued": "2025-08-04",
+        "work": "Replace most of the driveway approach"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "PRDEM20163128",
+        "issued": "2016-12-06",
+        "work": "Demolish a single-story brick church building"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "PRCOM20162187",
+        "issued": "2016-08-29",
+        "work": "Walkway between two modular buildings"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "PRSGN20151651",
+        "issued": null,
+        "work": "Sign"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "EN2008-032",
+        "issued": "2008-03-26",
+        "work": "Parking lot expansion"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0600165",
+        "issued": "2006-03-23",
+        "work": "Building addition",
+        "main": true
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0502151",
+        "issued": "2005-11-28",
+        "work": "Move sanitary sewer for the addition"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0501922",
+        "issued": "2005-11-21",
+        "work": "Foundation and underslab for the addition"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0402193",
+        "issued": "2004-12-08",
+        "work": "Modular classroom"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0402192",
+        "issued": "2004-12-08",
+        "work": "Modular classroom"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "S03-146",
+        "issued": "2003-07-14",
+        "work": "Sign"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0202128",
+        "issued": "2002-12-04",
+        "work": "Demolish a wood-frame house"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0201101",
+        "issued": "2002-10-25",
+        "work": "New church building",
+        "main": true
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0201740",
+        "issued": "2002-10-08",
+        "work": "Structural steel for the new building"
+      },
+      {
+        "address": "414 SW Persels Rd",
+        "permit": "B0201125",
+        "issued": "2002-07-10",
+        "work": "Foundation and underslab for the new building"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20262991",
+        "issued": "2026-09-22",
+        "work": "Parking lot expansion"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20181260",
+        "issued": "2018-04-25",
+        "work": "Temporary power for the food pantry"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRSITE20180515",
+        "issued": "2018-03-29",
+        "work": "Full site development"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20180098",
+        "issued": "2018-03-21",
+        "work": "New food pantry building",
+        "main": true,
+        "job_value": 625000
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRDEM20142846",
+        "issued": "2014-10-09",
+        "work": "Demolish a house"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20141316",
+        "issued": "2014-09-25",
+        "work": "3-inch water meter"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20141214",
+        "issued": "2014-08-28",
+        "work": "New auditorium and education building",
+        "main": true
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20141816",
+        "issued": "2014-07-07",
+        "work": "Foundation for the auditorium building"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20141728",
+        "issued": "2014-06-25",
+        "work": "Temporary construction power"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20141265",
+        "issued": "2014-05-19",
+        "work": "Roof drainage and sewer cleanouts"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRPWFC20140307",
+        "issued": "2014-04-11",
+        "work": "Public street improvements"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRCOM20140507",
+        "issued": "2014-04-03",
+        "work": "Underground electrical for a future parking lot"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "PRPWLD20140147",
+        "issued": null,
+        "work": "Land disturbance"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B1000336",
+        "issued": "2010-04-14",
+        "work": "Lawn irrigation"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "S09-224",
+        "issued": "2009-12-09",
+        "work": "Sign"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0900369",
+        "issued": "2009-05-04",
+        "work": "Temporary power"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0800716",
+        "issued": "2009-01-02",
+        "work": "New youth ministry building",
+        "main": true
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "EN2008-092",
+        "issued": "2008-12-03",
+        "work": "Public works for the youth center"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "EN2009-065",
+        "issued": null,
+        "work": "Public works and land disturbance for the youth building"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "EN2008-062",
+        "issued": null,
+        "work": "Public works and land disturbance for the youth building"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "EN2008-004",
+        "issued": null,
+        "work": "Public works and land disturbance for the youth building"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0800881",
+        "issued": "2008-06-19",
+        "work": "Temporary power"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0800839",
+        "issued": "2008-06-16",
+        "work": "Foundation only"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0700732",
+        "issued": "2007-04-12",
+        "work": "Demolish a house"
+      },
+      {
+        "address": "304 SW Persels Rd",
+        "permit": "B0201679",
+        "issued": "2002-09-24",
+        "work": "Demolish a detached garage"
+      }
+    ]
+  }
+}

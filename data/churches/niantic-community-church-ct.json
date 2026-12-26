@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "slug": "niantic-community-church-ct",
+  "church": {
+    "name": "Niantic Community Church",
+    "legal_name": "Niantic Community Church, Inc.",
+    "denomination": "United Church of Christ and United Methodist Church (federated)",
+    "street_address": "170 Pennsylvania Ave",
+    "city": "Niantic",
+    "region": "CT",
+    "country": "US",
+    "location": {
+      "lat": 41.331189,
+      "lng": -72.195946
+    },
+    "website": "https://www.nianticcommunitychurch.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 523093.93,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 40",
+          "accessed": "2026-12-25",
+          "quote": "Total Income 524,538.01"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 44",
+          "accessed": "2026-12-25",
+          "quote": "current monthly disbursement (i.e., payment to NCC) is $120.34"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "MLK scholarship amount collected: $16,747.44"
+        }
+      ],
+      "note": "Operating budget only. The church's own total is 524,538.01. This leaves out 1,444.08 drawn from its own invested funds. Also left out, because the report gives no full total: gifts for set purposes, such as 16,747.44 collected for a scholarship and 3,515 in special offerings. The church's own figures, with no audit for 2025. Republishing terms unclear.",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 480866.88,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 40",
+          "accessed": "2026-12-25",
+          "quote": "Pledges '25 - As Needed 453,337.52; Pledges '24 - As Needed 7,940.00; Loose Offerings 19,589.36"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Pledges for 2025 (453,337.52), late pledges for 2024 (7,940) and loose offerings (19,589.36). Gifts for set purposes are left out because the report gives no full total for them: it names 16,747.44 for a scholarship and 3,515 in special offerings. Fundraising events (22,001.61) are under other income. Republishing terms unclear.",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 42227.05,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 40",
+          "accessed": "2026-12-25",
+          "quote": "Childcare Ctr Reimb. 12,000.00; Interest 6,500.44; Fundraising Activities 22,001.61; Use Of Building 1,725.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 38",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Fundraising events 22,001.61 (a bazaar, summer suppers and rummage sales), 12,000 paid by the church's children's center toward shared costs, interest 6,500.44 and use of the building 1,725. The center closed in April 2025. Left out: 1,444.08 drawn from the church's own invested funds. Operating budget only. Republishing terms unclear.",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 18913.18,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Hunger and Homeless - $1,869; Blanket Sunday $466; Tools for Hope $530; OAR/LGBTQ+ $650"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25",
+          "quote": "Hunger Programs 969.18; United Action 500.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 24",
+          "accessed": "2026-12-25",
+          "quote": "combined funds to award a $25,000 scholarship"
+        }
+      ],
+      "note": "Added up from the parts below: missions 996, direct aid 13,500, meal programs 969.18 and grants 3,448. At least this much, because some giving has no price: monthly meals cooked by volunteers, 335 pounds of coffee, 120 Christmas gifts and other goods. Most of it was collected in special offerings, outside the operating budget. The 8,000 sent to its two denominations is separate. Republishing terms unclear.",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 996,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "May - Blanket Sunday, Church World Services $466; June - Tools for Hope, Church World Services $530"
+        }
+      ],
+      "note": "Two special offerings for Church World Service: 466 for blankets and 530 for tools. A youth work trip in July 2025 isn't included because the report gives no cost. Republishing terms unclear.",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 13500,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 22",
+          "accessed": "2026-12-25",
+          "quote": "NCC collected 120 gifts plus $1,000 in gift cards for gas and food"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 43",
+          "accessed": "2026-12-25",
+          "quote": "MLK Fund: Amount $4,574.98; Invested Amount $16,697.00; Interest $377.98"
+        },
+        {
+          "type": "church_website",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/69b06303af988e7a78145108/1773167363326/MARCH+TIDINGS+2026+final+.pdf",
+          "title": "Niantic Community Church newsletter, March 2026",
+          "accessed": "2026-12-25",
+          "quote": "The goal amount covers half the cost of a full scholarship that we share with Mystic Congregational Church."
+        }
+      ],
+      "note": "A college scholarship 12,500 + gift cards for gas and food that members gave to two families at Christmas, 1,000. The scholarship is this church's half of 25,000 shared with another church. The report doesn't print the 12,500: it is what left the scholarship savings account in 2025, and a 2026 newsletter gives the same amount. The report also mentions meals for families and small education grants, with no clear total for either. Republishing terms unclear.",
+      "minimum": true
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 969.18,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25",
+          "quote": "Hunger Programs 969.18"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "meals for 100-150 people at DINE ... on the fourth Saturday of each month"
+        }
+      ],
+      "note": "What the church paid for its hunger programs. Volunteers cook each month for 100 to 150 people at a community meal center and 50 to 75 at a homeless center in New London. Many cooks pay for the food themselves, so the real cost is higher. Republishing terms unclear.",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 3448,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "NLHHC, DINE, Care & Share - $1,869 ($623 to each)"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Hunger and Homeless - $1,869; Blanket Sunday $466; Tools for Hope $530; OAR/LGBTQ+ $650"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25",
+          "quote": "Hunger Programs 969.18; United Action 500.00"
+        }
+      ],
+      "note": "1,869 split between three local hunger and homeless groups, 650 to two inclusion groups, 500 to United Action and 429 to an arts center. The church's half of a scholarship, 12,500, is under Direct aid. Republishing terms unclear.",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 8000,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 40",
+          "accessed": "2026-12-25",
+          "quote": "Total Denominational Responsibility 8,000.00"
+        }
+      ],
+      "note": "4,000 each to the United Church of Christ and the United Methodist Church. The church belongs to both. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 520308.71,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 39",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses: 520,308.71"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 44",
+          "accessed": "2026-12-25",
+          "quote": "Funds were used to purchase a scanner, replace two computers and cover a portion of the cost of the flooring replacement."
+        }
+      ],
+      "note": "Operating budget only. Left out: about 18,466 taken from invested funds for two computers, a scanner and part of a new floor, plus the scholarship and special offerings passed on to others. The children's center kept separate accounts until it closed in April 2025. Republishing terms unclear.",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 357342.29,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 40",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "All staff together: payroll, payroll taxes, the pastor's pay, insurance and pensions, added up from the totals in the church's budget table. Travel, training and substitute musicians (650) are left out. A church house that goes with the job isn't counted, because no value is given. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 108400.39,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 42",
+          "accessed": "2026-12-25",
+          "quote": "Insurance 27,843.33; Maintenance Committee 15,268.18; Maintenance Service 35,700.91; Sexton Supplies 3,885.27"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25",
+          "quote": "Total Utilities 25,702.70"
+        }
+      ],
+      "note": "Maintenance 50,969.09, insurance 27,843.33, utilities 25,702.70 and cleaning supplies 3,885.27. Utilities include 9,828.83 paid on the solar panels and the running costs of a church house. The insurance line may cover more than buildings. Telephone (5,595.60) is left out. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 4500,
+      "year": 2026,
+      "period": "Approved May 2026",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/6a3bf969c7062b141f0d6ddc/1782315369808/5.19.2026+Niantic+Community+Church+Governing+Board+Meeting+Minutes.pdf",
+          "title": "Governing board minutes, May 19, 2026, page 3",
+          "accessed": "2026-12-25",
+          "quote": "The total cost would be $4500."
+        },
+        {
+          "type": "church_website",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/6af23769887cf41b9382868b/1794258793350/9.15.2026+Governing+Board+Meeting+Minutes.pdf",
+          "title": "Governing board minutes, September 15, 2026",
+          "accessed": "2026-12-25",
+          "quote": "Tech team has been doing a lot of work with the new streaming system."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/618417c2f3a6a87890bc679b/1636046788045/2020-NCC-Annual-Report.pdf",
+          "title": "Niantic Community Church, 2020 annual report, page 30",
+          "accessed": "2026-12-25",
+          "quote": "Disbursements - audio/visual equipment ($4,374.48)"
+        }
+      ],
+      "note": "The price of new livestream equipment the board approved in May 2026. By September the new streaming system was in place. This is only part of what the church owns: it also paid 4,374.48 for audio and video equipment in 2020, and nothing is published on its sound system or lights. Republishing terms unclear.",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 17738.76,
+      "year": 2020,
+      "period": "Calendar year 2020",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/618417c2f3a6a87890bc679b/1636046788045/2020-NCC-Annual-Report.pdf",
+          "title": "Niantic Community Church, 2020 annual report, page 34",
+          "accessed": "2026-12-25",
+          "quote": "Fellowship Room Remodel 9,738.76"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/618417c2f3a6a87890bc679b/1636046788045/2020-NCC-Annual-Report.pdf",
+          "title": "Niantic Community Church, 2020 annual report, page 20",
+          "accessed": "2026-12-25",
+          "quote": "We met our commitment to provide $8,000 for the creation of an access pathway to the garden."
+        },
+        {
+          "type": "church_website",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/6af231ee6a53854d8caaa51c/1794257390781/10.24.2026+Quarterly+Congregational+Meeting+(DRAFT).pdf",
+          "title": "Congregational meeting draft minutes, October 2026",
+          "accessed": "2026-12-25",
+          "quote": "made a motion to remove the $20,000 and amend the motion"
+        }
+      ],
+      "note": "From 2020, the newest projects with a published price: 9,738.76 to remodel a fellowship room and 8,000 toward an access path to its memorial garden. The church replaced floors in 2025 but gives no price. In October 2026 a congregational meeting approved repairs to a leaking flat roof. It dropped a proposed limit of 20,000, and no final cost is published yet. Republishing terms unclear.",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 3413900,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/eastlymect/Parcel.aspx?pid=3910",
+          "title": "Town of East Lyme property record, 170 Pennsylvania Ave: 2026 appraisal $2,537,700",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/eastlymect/Parcel.aspx?pid=5259",
+          "title": "Town of East Lyme property record, burial ground: 2026 appraisal $427,800",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/eastlymect/Parcel.aspx?pid=5258",
+          "title": "Town of East Lyme property record, burial ground: 2026 appraisal $13,700",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "The town's 2026 appraised value of six parcels: the church 2,537,700, an old burial ground in two parcels 441,500, and three others 434,700, including 1 residential parcel. Two of the six, worth 414,100, are titled to Methodist trustees, in care of this church. Without those two, the total is 2,999,800. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 6,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/eastlymect/Search.aspx",
+          "title": "Town of East Lyme property search, by owner name",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "The church, an old burial ground in two parcels, and three others, including 1 residential parcel. Four are in the church's own name and two are titled to Methodist trustees, in care of this church. Details of the residential parcel are left out for privacy. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 959724.35,
+      "year": 2025,
+      "period": "As of December 31, 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 43",
+          "accessed": "2026-12-25",
+          "quote": "Cash Balance $126,093.15; Money Market Balance $119,971.54; Investments Total $182,896.11"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 44",
+          "accessed": "2026-12-25",
+          "quote": "Ending Market Value 12/31/2025: $406,000.47; $36,733.53; $88,029.55"
+        }
+      ],
+      "note": "Cash and money market 246,064.69, savings certificates 182,896.11 and three invested funds 530,763.55. Of the cash, 136,402.61 is set aside for named purposes, including 42,673.08 left from the closed children's center. Some of the certificates are also for set purposes. Buildings aren't included. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "note": "What is still owed isn't in any page an AI may read. The church is paying for solar panels over 20 years, from November 2015. It paid 9,828.83 in 2025. Its reports call this a loan in one place and a lease in another, and give no balance. In July 2026 the finance team was discussing paying it off early. No mortgage is mentioned. A 2023 church profile and a local news story may say more, but both sites close to AI readers.",
+      "blocked_url": "https://opportunities.ucc.org/CustomerFTP/5993/Attachments/Niantic%20Church%20Profile%2012-2023.pdf",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+          "title": "Niantic Community Church, 2025 annual report, page 41",
+          "accessed": "2026-12-25",
+          "quote": "C-PACE (Power Purchase Plan) 9,828.83"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/618417c2f3a6a87890bc679b/1636046788045/2020-NCC-Annual-Report.pdf",
+          "title": "Niantic Community Church, 2020 annual report",
+          "accessed": "2026-12-25",
+          "quote": "it is a 20-year loan and we have about 17 years remaining"
+        },
+        {
+          "type": "church_website",
+          "url": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/6aba7b901319e0512f8aa63c/1790606224577/7.21.2026+Niantic+Community+Church+Governing+Board+meeting+minutes.pdf",
+          "title": "Governing board minutes, July 21, 2026",
+          "accessed": "2026-12-25",
+          "quote": "A current discussion is occurring regarding paying off the solar panels early."
+        }
+      ]
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=niantic community church&state=CT",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No filer by this name. A search for 'niantic' in Connecticut lists Niantic Baptist Church, a different church."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nianticcommunitychurch.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address and denominations confirmed. Its robots file names Claude's reader but gives it the same rules as everyone: pages and files are open, site search is closed. No terms page seen."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/698ce0803a91ad38d106a22c/1770840192213/Annual+Report+2025+FINAL+1.30.26.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "58 pages, calendar year 2025. Money pages 39 to 44 read by eye. The savings certificates on page 43 are a picture that text readers miss. The file host has no robots file."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/618417c2f3a6a87890bc679b/1636046788045/2020-NCC-Annual-Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The only older report found online. Solar panels, 2020 projects and audio/video spending."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nianticcommunitychurch.org/governance-2024-1-1",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2026 board and congregation minutes, January to October. August and October board minutes are listed with no link."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nianticcommunitychurch.org/governance-2024-1",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The 2025 minutes page still shows in web search but has been taken down."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://static1.squarespace.com/static/615dd5b66ea913604f68b095/t/69b06303af988e7a78145108/1773167363326/MARCH+TIDINGS+2026+final+.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "March 2026 newsletter: the church's half of the shared scholarship."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org/what-we-do/justice-local-church-ministries/cardd/statistics-and-reports/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: earlier runs found that ucc.org's robots file bars Claude's reader. Not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://opportunities.ucc.org/CustomerFTP/5993/Attachments/Niantic%20Church%20Profile%2012-2023.pdf",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: a 43-page church profile from December 2023 on another United Church of Christ address, left alone because the main site bars Claude's reader."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.neumc.org/churchdetail/555584",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the New England Methodist conference's robots rules turned the reader away. Not opened."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "web search: Niantic Community Church ECFA member",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: Niantic Community Church MinistryWatch",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.vgsi.com/eastlymect/Search.aspx",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Town records. Searched by owner under the church's name (four parcels) and its Methodist predecessor (two parcels, in care of this church). A search for 'Congregational' found none. No robots file, no terms to accept, copyright line only."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "East Lyme town land records",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "A web search found no online address for the town's land records. The town clerk's office is at 108 Pennsylvania Ave."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "Connecticut Green Bank: web searches and its 2024 fourth-quarter report",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The state program behind the solar panels. Its site is open to readers, but no page found names this church."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.theday.com/?p=125162",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: a local story on the solar panels. The newspaper's robots file bars Claude's reader. Not opened."
+    },
+    {
+      "source_type": "news",
+      "query": "web search: Niantic Community Church building, donation, roof, child care",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No open story gives a money figure for the church."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "East Lyme building permits",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not searched: permits give estimates, not what was spent."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report. 2025 figures come from the church's annual report, streaming equipment from its 2026 board minutes, building projects from its 2020 report, and property from town records. Income and spending cover the operating budget only. Not found: what is still owed on the solar panels."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://opportunities.ucc.org/CustomerFTP/5993/Attachments/Niantic%20Church%20Profile%2012-2023.pdf",
+      "finds": "Whether the church had any loans at the end of 2023",
+      "steps": "Open the PDF and search it for loan, mortgage, debt and solar. Take only the church's money totals.",
+      "write_down": "Each loan: what it is for, the balance and the date. Or the line that says there is none",
+      "why": "Person only: the denomination's website bars Claude's reader.",
+      "minutes": 6
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.theday.com/?p=125162",
+      "finds": "What the solar panels cost and how much was financed",
+      "steps": "Open the story and look for the project cost, the amount financed and the number of years.",
+      "write_down": "Cost, amount financed, years, and the story's date",
+      "why": "Person only: the newspaper bars Claude's reader.",
+      "minutes": 4
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://www.nianticcommunitychurch.org/governance-2024-1-1",
+      "finds": "What the roof repair cost, once it is done",
+      "steps": "Open the newest board minutes or the 2026 annual report (due early 2027). Search for roof, stairs and flooring.",
+      "write_down": "Each project, the amount, and whether it is an estimate or money spent",
+      "why": "Browser AI or person: no final price was published by December 2026.",
+      "minutes": 6
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

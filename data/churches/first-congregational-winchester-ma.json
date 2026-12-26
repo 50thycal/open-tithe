@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-congregational-winchester-ma",
+  "church": {
+    "name": "First Congregational Church in Winchester",
+    "legal_name": "First Congregational Church",
+    "denomination": "United Church of Christ (Southern New England Conference)",
+    "street_address": "21 Church Street, Winchester, MA 01890",
+    "city": "Winchester",
+    "region": "MA",
+    "country": "US",
+    "location": {
+      "lat": 42.452218,
+      "lng": -71.138518
+    },
+    "website": "https://fcc-winchester.com/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1204629,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 34",
+          "accessed": "2026-12-25",
+          "quote": "Income totals 1,065,906; General Endowment Transfer 138,000; Jenks Endowment Transfer 78,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 37 and 38",
+          "accessed": "2026-12-25",
+          "quote": "2025 Investment Income 179,490; 16,608; Gifts and Fund Additions 195,211"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 39",
+          "accessed": "2026-12-25",
+          "quote": "Total Gifts Received $111,864; Memo: Total 2nd Congr'l Gift $100,000"
+        }
+      ],
+      "note": "Gifts 870,189 + other income 334,440. The church's own total, 1,065,906, covers only its operating budget and counts 216,000 drawn from its endowment; that draw is left out here, and gifts and income to its other funds are added. An unusual year: 100,000 came from the Second Congregational Church in Winchester when it closed (1,104,629 without it). Left out: 790,336 of investment gains, moves between the church's own funds, and 7,676 of housing loan repayments that pass through the accounts. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 870189,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 34",
+          "accessed": "2026-12-25",
+          "quote": "Pledge Receipts $693,168; Back Pledges 4,618; Cash Collections 6,667; Unrestricted Gifts 5,000; Non-Pledged Gifts 17,670"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 39",
+          "accessed": "2026-12-25",
+          "quote": "$2,000; $13,864 Total Saving/Spending Funds Gifts & Receipts; $98,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 38",
+          "accessed": "2026-12-25",
+          "quote": "Funds Received: Christmas and Easter Offerings 19,132; Directed Gifts & Just Peace Offering 6,606; Mission Trip Support Fund 3,464"
+        }
+      ],
+      "note": "Operating gifts 727,123 + gifts to special funds 113,864 + offerings collected for others 29,202 = 870,189. Includes 100,000 from the Second Congregational Church in Winchester, given when it closed. The mission trip money (3,464) may include payments by travellers; the report doesn't say. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 334440,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 34",
+          "accessed": "2026-12-25",
+          "quote": "Rental Income 119,996; Interest / Miscellaneous 2,786"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 37",
+          "accessed": "2026-12-25",
+          "quote": "Investment Income 179,490; In 2025 $7,655 revenue sharing received; Reno Garden Endowment Fund 7,905"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 38",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL SSFs and RESERVES: Add 2025 Investment Income 16,608"
+        }
+      ],
+      "note": "Rent 119,996 + investment interest and dividends 196,098 (179,490 + 16,608) + memorial garden fees 7,905 + cell antenna income 7,655 + interest and other 2,786 = 334,440. Leaves out 790,336 of investment gains and the 216,000 drawn from the endowment. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 88298,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 40",
+          "accessed": "2026-12-25",
+          "quote": "Grand Totals (127,973); UCC Denominational Support Total (44,559); Pastor's & Deacons' Fund (3,220)"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 16",
+          "accessed": "2026-12-25",
+          "quote": "We made disbursements of $8,104"
+        }
+      ],
+      "note": "The church's outreach total, 127,973, less 44,559 sent to its denomination = 83,414. That total counts 3,220 for the Pastor & Deacons Fund, of which 3,000 was only a move to the deacons' bank account. The deacons report 8,104 actually paid out, so that figure is used: 83,414 - 3,220 + 8,104 = 88,298. Made up of grants and offerings 76,152, direct aid 8,104, mission trip 3,762 and outreach supplies 280. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 3762,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 40",
+          "accessed": "2026-12-25",
+          "quote": "December 2025 Deposit for June 2026 Pine Ridge Mission Trip (3,762)"
+        }
+      ],
+      "note": "A deposit for a June 2026 mission trip, the only mission spending listed for 2025. The trip fund took in 3,464 that year, and the report doesn't say how much of that travellers paid. 9,157 collected at Christmas 2025 for a mission partner was paid out in 2026, so it isn't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 8104,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 16",
+          "accessed": "2026-12-25",
+          "quote": "We made disbursements of $8,104"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 39",
+          "accessed": "2026-12-25",
+          "quote": "(3,000) Xfer to Deacons' WinchSavingsBank Account; (220) Stop&Shop Gift Cards & Cash for those in need"
+        }
+      ],
+      "note": "Paid from the Pastor & Deacons Fund for emergency and short-term housing, overdue taxes and groceries. The fund's opening balance, receipts and closing balance agree with 8,104. The four purposes listed add up to 8,004, 100 less. The treasurer's table shows 3,220 because it counts 3,000 when it moved to the deacons' bank account, not when it was spent. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published for free community programs. The nearest lines don't fit: Ripley Chapel Programs (8,990) is mainly a concert series with tickets at $20, the Justice Ministry (787) mixes repair cafes for townspeople with advocacy, and the Health Ministry (626) covers healing services, a talk and the lobby defibrillator. The church's Ripley Chapel page was checked too."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 76152,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 40",
+          "accessed": "2026-12-25",
+          "quote": "Outreach Ministry Grants (46,000); Special Offerings (27,222); Directed Gifts-Offering Plate (2,930)"
+        }
+      ],
+      "note": "46,000 in grants to 22 groups, most of them 2,100 each + 27,222 in special offerings to four charities + 2,930 in directed gifts = 76,152. Includes the Christmas 2024 offering (14,242), which was paid out in 2025. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 44559,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 40",
+          "accessed": "2026-12-25",
+          "quote": "UCC Denominational Support Total (44,559); Southern New England Conference, UCC - Proportional Giving (40,500); Metropolitan Boston Association (1,800)"
+        }
+      ],
+      "note": "To the United Church of Christ: 40,500 to its Southern New England Conference, 1,800 to the Metropolitan Boston Association and 2,259 from a bequest fund. The church counts this inside its own outreach total. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1127606,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 36",
+          "accessed": "2026-12-25",
+          "quote": "EXPENSES TOTAL 1,073,419; Capital Reserve 40,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 34",
+          "accessed": "2026-12-25",
+          "quote": "Sabbatical Reserve transfer 10,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 38 and 39",
+          "accessed": "2026-12-25",
+          "quote": "GRAND TOTAL SSFs & RESERVES EXPENDITURES 2025 (63,130); Total Pass-Through Funds Disbursed (43,849)"
+        }
+      ],
+      "note": "Operating budget 1,073,419 less 50,000 moved to reserves = 1,023,419. Plus 68,014 from special funds (63,130, with the deacons' aid at the 8,104 actually paid instead of 3,220) and 36,173 of offerings and trust money passed on (43,849 less 7,676 of housing loan repayments). Total 1,127,606. The church's own total, 1,073,419, covers the operating budget only. Without 29,441 of building projects it is 1,098,165. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 649680,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 34",
+          "accessed": "2026-12-25",
+          "quote": "Total Clergy - Salary & Benefits 352,107; Church FICA 19,016; Workmen's Comp Insurance 2,073"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 35 and 36",
+          "accessed": "2026-12-25",
+          "quote": "2025 Actual: Personnel $712,378"
+        }
+      ],
+      "note": "Clergy pay, housing and benefits 352,107 + other staff pay and benefits 276,484 + payroll tax 19,016 + workers' compensation 2,073 = 649,680. The church's own Personnel total is 712,378. It also holds 10,000 moved to a sabbatical reserve, a cleaning company (13,400), musicians, livestream and nursery contractors (31,788), and travel, training and other costs (7,509), all left out here. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 193926,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 36",
+          "accessed": "2026-12-25",
+          "quote": "Total Facilities Accounts 220,526; Capital Reserve 40,000; Insurance 59,593; Fuel 31,368; Interior Maintenance 44,638; Independent Cleaning 13,400"
+        }
+      ],
+      "note": "Facilities accounts 220,526 less 40,000 moved to the capital reserve, plus a cleaning company 13,400 = 193,926. Covers repairs, insurance, fuel, power, water, grounds and snow. Pay for the church's own building staff (78,107) is in Staff pay. The church's total with that staff and the reserve is 312,034. Repairs paid from special funds are in Building projects. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 20688,
+      "year": 2021,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2022/05/May-15-2022-Our-182nd-Annual-Meeting.pdf",
+          "title": "Annual report for the 182nd annual meeting (May 2022), page 38",
+          "accessed": "2026-12-25",
+          "quote": "(10,688) Live Stream Equipment-Productive Media Inc; (10,000) Live Stream Equipment-Productive Media Inc"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 39",
+          "accessed": "2026-12-25",
+          "quote": "(8,700) Audio/Visual Console Cabinetry Ripley Chapel"
+        }
+      ],
+      "note": "Livestream equipment bought in 2021: 10,688 + 10,000. The newest equipment purchase with a published price, not the value of everything the church has. Not included: cabinetry for the chapel's audio/visual console (8,700, 2025), a sanctuary sound system (about 50,000, planned in 2017, final cost not found) and the chapel's 2019 audio and video system (cost not published). Running the livestream cost 14,150 in 2025. Republishing terms unclear.",
+      "period": "Calendar year 2021",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 29441,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 39",
+          "accessed": "2026-12-25",
+          "quote": "Memo: Facilities Expenditures Total: (29,441); New fence for Nursery School Playground Safety (13,693), (10,493)"
+        }
+      ],
+      "note": "Paid from special funds: a new playground fence 24,186 (13,693 + 10,493), emergency lighting 3,978 and light fixtures 1,277. A quiet year. Bigger earlier projects in the church's reports include its Ripley Chapel renovation (509,780, 2019), steeple (541,073 reported for the 2020 project) and new exterior doors (98,187, of which a federal security grant paid 76,800). The 2025 report lists large electrical work and other repairs still to be decided on. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 19024000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://winchester.patriotproperties.com/Summary.asp?AccountNumber=7458&Card=1",
+          "title": "Town of Winchester, property 9 116 0, 21 Church St",
+          "accessed": "2026-12-25",
+          "quote": "Year 2026; Building value 17,144,100; Extra features value 1,300; Land value 1,878,600; Total value 19,024,000"
+        }
+      ],
+      "note": "The town assessor's value for fiscal year 2026: building 17,144,100, land 1,878,600, extras 1,300. In Massachusetts towns, not counties, assess property. The owner is First Congregational Church at 21 Church St, about 1.5 acres. A church's assessed value is not a sale price. In 2024 the church's treasurer mentioned a 16 million valuation. The site says the data is copyright of the town. Republishing terms unclear.",
+      "period": "Fiscal year 2026"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://winchester.patriotproperties.com/Summary.asp?AccountNumber=7458&Card=1",
+          "title": "Town of Winchester, property 9 116 0, 21 Church St",
+          "accessed": "2026-12-25",
+          "quote": "Location 21 CHURCH ST; Owner FIRST CONGREGATIONAL CHURCH"
+        }
+      ],
+      "note": "Searched the town's list for owners starting FIRST CONG and CONGREGATIONAL, and looked through land the town classes as church use. One parcel. No parsonage: the church pays its clergy a housing allowance. Other towns were not searched. Republishing terms unclear.",
+      "period": "Fiscal year 2026"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 6734824,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 37",
+          "accessed": "2026-12-25",
+          "quote": "6,182,369 Total Endowed; 552,456 Total SSFs; 6,734,824 Total Invested"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+          "title": "Annual report for the 186th annual meeting (May 2026), page 33",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL $6,624,644.52; The difference ... is due to a mortgage that the church holds"
+        }
+      ],
+      "note": "Everything the church calls invested at December 31, 2025: endowment 6,182,369 + savings and reserves 552,456. It includes a mortgage loan owed TO the church, about 110,000; the rest is in investment funds. Up from 5,808,149 a year earlier, mostly from market gains. Not included: 9,826 of offerings waiting to be passed on and 1,936 in the deacons' bank account. No checking account balance is published. Republishing terms unclear.",
+      "period": "At December 31, 2025",
+      "minimum": true
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.masslandrecords.com/",
+      "note": "Not settled. No loan from an outside lender appears in the annual reports read, but none says the church is debt-free, and they have no balance sheet. Two items look like debt and aren't: the mortgage in the reports is owed to the church, and a 27,000 loan from 2019 is, in the church's words, a loan \"to ourselves\" from its own Kendall fund (18,000 was put back into that fund in 2025). A 93,802 pandemic loan from 2020 was forgiven. The state's land records would show any mortgage on the building, but the state's website terms prohibit scraping or crawling by any means, so they weren't searched."
+    }
+  },
+  "parent_body": {
+    "name": "United Church of Christ",
+    "relation": "The church's denomination. The congregation keeps its own books and owns its building. The denomination's own statistics by church are closed to AI readers."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "30 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First+Congregational+Winchester&state=MA",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No match. The church may be covered by its denomination's group registration."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Winchester+Congregational&state=MA",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Only match is a different congregation in Arlington."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=042103773",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "A look-alike from a web search: First Congregational Church in Norwood, not Winchester."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org/what-we-do/justice-local-church-ministries/cardd/statistics-and-reports/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site's robots file names ClaudeBot and closes the whole site to it (group added November 6, 2026). This list page was read before that file; no figures were taken. Its 11-year conference reports are said to list every church."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains Congregational)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Two members, neither this church."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch \"First Congregational Church\" Winchester Massachusetts",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Open to all readers except the admin area. No reuse terms seen on the pages read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/believe/church-business/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Public page, no sign-in, with the annual reports from 2009 to 2026. Address 21 Church Street confirmed on the site."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2026/05/FCCW-Annual-Report-2026.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025 figures. Money pages 16 and 32 to 40 read by eye."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2025/05/May-04-2025-Our-185th-Annual-Meeting-3.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024 figures and the 2025 budget. Pages 37 and 55 read by eye; the rest as text."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2024/05/Annual-Report-2024-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2023 figures: doors project and grant. Read as text."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2023/05/FCCW-Annual-Report-2023.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2022 figures. Page 37 explains the 27,000 loan as one to ourselves."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2022/05/May-15-2022-Our-182nd-Annual-Meeting.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2021 figures. Page 38 lists the livestream equipment."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2021/05/FCCW-Annual-Report-2021-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2020 figures: steeple project and pandemic loan. Read as text."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2021/05/FCCW-Annual-Report-2020-v.2.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2019 figures: Ripley Chapel cost 509,780.11. No price for its audio/video system. Second half read, as text."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fcc-winchester.com/wp-content/uploads/2019/05/Annual-Report-2019.pdf and redAnnual-Report-2018.pdf",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Looked for the sanctuary sound system's final cost. The 2018 report's money tables gave no text. Second half of each read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/latest-news/leadership-team-october-update/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "September 2017: about 50K planned for a sanctuary sound system."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/ripleychapel/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Concert tickets are $20 for adults and $5 for students, so not a free program."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/latest-news/fccw-financial-news/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "December 2020: pandemic loan of 93,802 approved for forgiveness."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fcc-winchester.com/latest-news/pledging-frequently-asked-questions/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Shares of the 2026 budget only, no totals. No statement about debt."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://winchester.patriotproperties.com/ (owner FIRST CONG)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel, 21 Church St, 19,024,000. No robots file and no terms to accept. Footer: Data (c) Winchester, MA."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://winchester.patriotproperties.com/SearchResults.asp?SearchLUC=906&SearchLUCDescription=CHURCH",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Land classed as church use: only the one parcel for this church among those shown. Owner starting CONGREGATIONAL: none."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.masslandrecords.com/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the terms linked from the site prohibit scraping or crawling, \"whether by automated means or manually\". Only the home page was opened."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: \"First Congregational Church\" Winchester Massachusetts with donation, building, loan, renovation, grant, steeple, security grant",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing about this church's money. Results were other towns' churches."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (21 Church St, Winchester, MA 01890)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address matched."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.masslandrecords.com/",
+      "finds": "Any mortgage on the church building, and whether it was paid off",
+      "steps": "Pick South Middlesex and tap GO. Search by name for FIRST CONGREGATIONAL CHURCH, limited to the town of Winchester, from 2000 to today. Other towns have churches with the same name, so check each document says Winchester.",
+      "write_down": "Each mortgage: date, lender, amount, and the date of any discharge. If there are none, write none found.",
+      "why": "Person only: the state's website terms prohibit scraping or crawling.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Money figures are the church's own 2025 year-end accounts, read page by page; property from the town assessor. Debt is left for a person."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

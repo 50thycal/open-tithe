@@ -1,0 +1,562 @@
+{
+  "schema_version": "1.0",
+  "slug": "visitation-catholic-kansas-city-mo",
+  "church": {
+    "name": "Visitation Catholic Church",
+    "legal_name": "Visitation Parish",
+    "denomination": "Roman Catholic, Diocese of Kansas City-St. Joseph",
+    "street_address": "5141 Main St, Kansas City, MO 64112",
+    "city": "Kansas City",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 39.033403,
+      "lng": -94.587319
+    },
+    "website": "https://www.visitation.org/",
+    "ein": "44-0642461",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 5724975,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Total Income 5,704,812; Capital Project Income 7,595; 12,568"
+        }
+      ],
+      "note": "Parish and Visitation School together: they share one set of books. Operating income 5,704,812 + capital project income 20,163 = 5,724,975. The year before, operating income was 5,376,410. Newer partial figures: operating income was 5,891,681 for July 2025 to April 2026 and 2,165,896 for July to October 2026 (parish bulletins). No newer full-year report is posted online. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 4390321,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Contribution Income 4,370,158; Capital Project Income 7,595; 12,568"
+        }
+      ],
+      "note": "Contribution income 4,370,158 + capital project gifts 20,163 = 4,390,321. School fundraisers are counted in Other income, as the parish lists them apart. As a cross-check, the Greater Kansas City Community Foundation's 2025 tax return lists 3,851,315 paid to this parish; that covers a different period, can include building campaign gifts and is not added. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 1334654,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Tuition and Fee 587,878; School Fundraising 570,983; Other 175,793"
+        }
+      ],
+      "note": "Mostly school money: tuition and fees 587,878 + school fundraising 570,983 + other 175,793 = 1,334,654. With gifts of 4,390,321 this adds up to the total income shown. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 191475,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Contribution to the Poor 191,475"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 5 (PDF page 7)",
+          "accessed": "2026-12-25",
+          "quote": "our Social Concerns Team apportioned $191,476 in funding in the following ways"
+        }
+      ],
+      "note": "The parish's own line for money given to people and groups in need. Its outreach pages (printed pages 5 to 7) list every part, and the parts add up to 191,476. The diocesan assessment of 344,018 is shown separately and is not in this total. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 38295,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 6 (PDF page 8)",
+          "accessed": "2026-12-25",
+          "quote": "$38,295.16"
+        }
+      ],
+      "note": "Support for a sister parish abroad: its early childhood program, 38,295.16. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 11995,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 5 (PDF page 7)",
+          "accessed": "2026-12-25",
+          "quote": "Visitation provided $11,994.80 of emergency aid to families or individuals living within or near our parish boundaries."
+        }
+      ],
+      "note": "Emergency help given directly at Visitation, 11,994.80. Another 56,400 of emergency aid went through 17 other parishes and agencies and is counted under Grants to other groups. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The 2023-24 annual report describes service projects and a community garden, but gives a cost for none of them except 41 dollars for the garden. That is already in Given back (total). Checked the annual report, the social concerns pages and the 2026 bulletins."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 137400,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 5 (PDF page 7)",
+          "accessed": "2026-12-25",
+          "quote": "Our Emergency Assistance Fund provided $56,400 to 17 parishes and agencies"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 6 (PDF page 8)",
+          "accessed": "2026-12-25",
+          "quote": "$34,000 (34 grants of $1,000 each) were awarded"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 7 (PDF page 9)",
+          "accessed": "2026-12-25",
+          "quote": "gifts to support immediate needs: Total $17,000.00"
+        }
+      ],
+      "note": "Four lines in the outreach pages (printed pages 5 to 7): emergency aid through 17 parishes and agencies 56,400 + parish ministry supplements 30,000 + community grants 34,000 (34 grants of 1,000) + gifts to agencies for immediate needs 17,000 = 137,400. Same money as part of Given back (total). The remaining 3,786 of that total is a Habitat reserve, dues, supplies and the garden. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 344018,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Diocesan Tithe 344,018"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 10 (PDF page 12)",
+          "accessed": "2026-12-25",
+          "quote": "$344,018"
+        }
+      ],
+      "note": "The yearly assessment the parish pays to the Diocese of Kansas City-St. Joseph. The report also mentions a separate diocesan school assessment without its amount for this year. For 2024-25 the parish budgeted 746,231 for everything it owes the diocese, a wider total. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 5752114,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses 5,633,771; Capital Project Expense 118,343; Total Net Loss (27,139)"
+        }
+      ],
+      "note": "Parish and school together: operating expenses 5,633,771 + capital project expense 118,343 = 5,752,114. That is 27,139 more than total income, which matches the report's own result. The school is the largest part, at 3,466,985. The year before, operating expenses were 5,405,789. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 3850603,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 12 (PDF page 14)",
+          "accessed": "2026-12-25",
+          "quote": "Total parish salaries and benefits account for 63.7% of all budgeted expenses at $3,850,603"
+        }
+      ],
+      "note": "A budget for 2024-25, not actual spending: the report gives no staff total for the finished year. School staff 3,037,165 + church staff 813,439, benefits included. Republishing terms unclear.",
+      "period": "Budget for July 1, 2024 to June 30, 2025",
+      "planned": true
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 935228,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 11 (PDF page 13)",
+          "accessed": "2026-12-25",
+          "quote": "Facilities 472,776"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 9 (PDF page 11)",
+          "accessed": "2026-12-25",
+          "quote": "462,452"
+        }
+      ],
+      "note": "Church buildings 472,776 + school building 462,452 = 935,228. Includes custodians' pay, utilities, repairs and security, so part of it is also staff pay. Leaves out property insurance, which the parish counts under administration, and 118,343 of capital projects. Republishing terms unclear.",
+      "period": "Parish fiscal year July 1, 2023 to June 30, 2024"
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.youtube.com/user/visitationtv",
+      "note": "Stopped: one weekend Mass is livestreamed on YouTube, whose terms bar automated readers. The parish's site and reports name no sound, lighting, screen or camera equipment and give no cost. No installer case study, job post or news story about it was found."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 6029622,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.visitation.org/uploads/Bulletin%20-%2011-29-2026%20w%20ads.pdf",
+          "title": "Parish bulletin, November 29, 2026, page 9 (budget summary, July to October 2026)",
+          "accessed": "2026-12-25",
+          "quote": "Extraordinary Expense 6,029,622; primarily reflecting school construction and renovation costs"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.visitation.org/uploads/20260614B.pdf",
+          "title": "Parish bulletin, June 14, 2026, page 3",
+          "accessed": "2026-12-25",
+          "quote": "And we recently crossed the $12 million threshold for our campaign."
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.visitation.org/uploads/Shared%20VISion%20-%20Visitation%20Campaign%20Case%20Statement.pdf",
+          "title": "Shared VISion campaign case statement, page 4 (2023)",
+          "accessed": "2026-12-25",
+          "quote": "Total for Phases I & II $16,928,000"
+        }
+      ],
+      "note": "Four months of work on the school, so the full cost is higher. The parish says this line is mainly construction, not only construction. The Shared VISion campaign pays for it and passed 12 million by June 2026; the bulletin doesn't say if that counts pledges. No current goal is published. A 2023 plan priced the renovation at 7,450,000 and a later new building at 9,478,000. In 2023-24, capital projects cost 118,343. Republishing terms unclear.",
+      "period": "July 1 to October 31, 2026",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 5228200,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=parcel_number+LIKE+%2730-8%25%27+AND+%28owner_info+LIKE+%27%25CATHOLIC%25%27+OR+owner_info+LIKE+%27%25DIOCESE%25%27+OR+owner_info+LIKE+%27%25BISHOP%25%27%29&outFields=owner_info,address_compl,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri parcel map data, market value, tax year 2024",
+          "accessed": "2026-12-25",
+          "quote": "Market_Value_Total 1924200; 191200; 361300; 1998700; 752800"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 13 (PDF page 15)",
+          "accessed": "2026-12-25",
+          "quote": "six-plex 770,000"
+        }
+      ],
+      "note": "Church 1,924,200 + two parking lots 191,200 and 361,300 + school 1,998,700 + six-unit apartment building 752,800 = 5,228,200. The county lists the diocese or its real estate trust as owner of all five. The apartments are taxed; the rest is exempt. They count here because the parish's own report lists them among its buildings. Tax value is not a sale price: the parish insures its buildings for 32,463,000. Another diocesan church property nearby is left out.",
+      "period": "Tax year 2024"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 5,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=parcel_number+LIKE+%2730-8%25%27+AND+%28owner_info+LIKE+%27%25CATHOLIC%25%27+OR+owner_info+LIKE+%27%25DIOCESE%25%27+OR+owner_info+LIKE+%27%25BISHOP%25%27%29&outFields=owner_info,address_compl,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri parcel map data, tax year 2024",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Church, two parking lots, school and a six-unit apartment building. Title is held by the diocese or its real estate trust. A search for owners named Visitation found none.",
+      "period": "Tax year 2024"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 2415484,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.visitation.org/uploads/2023.pdf",
+          "title": "Visitation Parish annual report 2023-24, printed page 10 (PDF page 12)",
+          "accessed": "2026-12-25",
+          "quote": "bring the fund balance to $2,415,484"
+        }
+      ],
+      "note": "Only the parish's Capital Improvement Fund, held at the Greater Kansas City Community Foundation. Cash and any deposits with the diocese are not in the report, so the full amount is higher. Since then 500,000 has been moved out to pay for heating and cooling work (bulletin of November 29, 2026). Republishing terms unclear.",
+      "period": "As of June 30, 2024",
+      "minimum": true
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "note": "Stopped: the diocese's newest financial report, which lists parish loans, sits on a site whose robots rules bar automated readers. No amount is published by the parish. Its website says it paid off its debt in 2013. On October 4, 2026 the bulletin said: \"We will soon have to borrow from the diocese to pay construction bills, but only for the short term.\" So this is not a zero."
+    }
+  },
+  "parent_body": {
+    "name": "Diocese of Kansas City-St. Joseph",
+    "relation": "The parish belongs to this diocese. The diocese or its real estate trust holds title to the land, the parish pays it a yearly assessment, and it publishes a yearly report with a row for each parish."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "This church is not on the site yet."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Visitation&state=MO",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "8 results, none is this parish. A separate St. Vincent de Paul Society at Visitation files postcards only."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=440642461",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The parish's EIN has no record in this lookup."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Allows readers everywhere except the admin area. No terms page seen."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.visitation.org/uploads/2023.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2023-24 annual report, the newest one online. PDF pages 7 to 15 read on screen. Covers the parish and its school."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/bulletin",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2026 bulletins. Some carry year-to-date budget tables. No full-year 2024-25 or 2025-26 totals in those opened; several issues (November 8 and 15, December 6, 13, 20 and 27) were not read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/uploads/20260531B.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "July 2025 to April 2026: operating income 5,891,681, operating expense 5,223,986, extraordinary income 6,313,754, mainly the campaign."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/uploads/Bulletin%20-%2011-29-2026%20w%20ads.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "July to October 2026: operating income 2,165,896, operating expense 2,115,033, extraordinary expense 6,029,622."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/uploads/Bulletin%20-%2010-4-2026%20w%20ads.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Plan to borrow from the diocese for a short time. No amount."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/uploads/Shared%20VISion%20-%20Visitation%20Campaign%20Case%20Statement.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2023 plan with costs for two phases. No campaign goal."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitation.org/about/parish-finance-and-administration",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Says the parish paid off its debt in 2013."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.visitationschoolkc.org/sharedvision.html",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The school site's campaign page refused automated reading. Stopped."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://kcsjcatholic.org/wp-content/uploads/2022-Central-Financing-Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Has a row for this parish for 2021-22. The site's robots file bars several AI training readers, Claude's among them, and allows reference use. The report was opened before that file was read. No figure here rests on it."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Diocese's 2024-25 report. The host's robots rules bar automated readers, so it was not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=parcel_number+LIKE+%2730-8%25%27+AND+%28owner_info+LIKE+%27%25CATHOLIC%25%27+OR+owner_info+LIKE+%27%25DIOCESE%25%27+OR+owner_info+LIKE+%27%25BISHOP%25%27%29&outFields=owner_info,address_compl,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Tax year 2024. Five parcels belong to this parish's campus. No mortgage company listed."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The deed site's rules bar automated readers. Not opened."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation, 2025: Visitation Parish 3,851,315 (gives the EIN 44-0642461), the school 573,020 and 10,900. Used as a cross-check only."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No member named Visitation."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Visitation Catholic Kansas City MinistryWatch",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No aircraft registered to a name with Visitation."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.kcmo.gov/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The city's permits page answered Access Denied. Stopped."
+    },
+    {
+      "source_type": "news",
+      "query": "Visitation Catholic Church Kansas City school renovation campaign",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No news story with money figures."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5141+Main+St%2C+Kansas+City%2C+MO+64112&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map point for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e4ddb113-1b8d-42cd-9e79-92b9b3d51f78",
+      "finds": "The parish's loans and deposits with the diocese, plus newer income and spending (2024-25)",
+      "steps": "Open the diocese's 2024-25 Central Financing Report. Find the table of parishes and the row for Visitation, Kansas City. Then find the list of parish loans and look for the same name.",
+      "write_down": "Year; contributions; other income; total income; total expense; deposits; loan balance, or that it isn't on the loan list",
+      "why": "Person only: the site hosting the report bars automated readers.",
+      "minutes": 8
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://www.visitation.org/bulletin",
+      "finds": "A newer full year for most figures here",
+      "steps": "The 2025-26 annual report was mailed to parishioners and isn't online. If you already have a copy, use its income and expense page. Please don't contact the parish for one.",
+      "write_down": "Year; every line of income and expense; salaries and benefits; fund balances; any loan",
+      "why": "Person only: the newest report went out by mail.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/user/visitationtv",
+      "finds": "What sound, lighting, screen and camera equipment the church uses",
+      "steps": "Watch a few minutes of one livestreamed Mass. Count what you can see of the equipment. Don't note anything about people.",
+      "write_down": "Number of camera angles, screens, stage lights and speakers",
+      "why": "Person only: YouTube's terms bar automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Any recorded loan on the campus land",
+      "steps": "Search recorded documents by name for the diocese (Diocese of Kansas City-St. Joseph, and its Real Estate Trust). Look for a deed of trust from 2026 that names 5134 Baltimore or 5141 Main.",
+      "write_down": "Date; lender; amount; address. A loan inside the diocese may not be recorded at all",
+      "why": "Person only: the county's deed site bars automated readers.",
+      "minutes": 15
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://www.visitationschoolkc.org/sharedvision.html",
+      "finds": "The campaign's goal and the cost of the school renovation",
+      "steps": "Open the page and look for a goal, a total raised or a project cost. Open its linked files too.",
+      "write_down": "Goal; amount raised and its date; project cost",
+      "why": "Person only: the page refuses automated readers.",
+      "minutes": 4
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Most figures come from the parish's own 2023-24 annual report and cover the parish and its school together. Property from the county. Construction spending from a November 2026 bulletin."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

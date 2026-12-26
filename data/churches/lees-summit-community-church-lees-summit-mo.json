@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "slug": "lees-summit-community-church-lees-summit-mo",
+  "church": {
+    "name": "Lee's Summit Community Church",
+    "legal_name": "Lees Summit Community Church",
+    "denomination": "Non-denominational",
+    "street_address": "1440 SW Jefferson St, Lee's Summit, MO 64081",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": { "lat": 38.894143, "lng": -94.378725 },
+    "website": "https://www.lscckc.org/",
+    "ein": "74-2562271",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2017,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1975192,
+      "minimum": true,
+      "year": 2017,
+      "period": "Fiscal year 2016/2017, giving counted through July 31, 2017; the report does not say whether that is the full fiscal year",
+      "note": "No total-income figure is published. Giving alone is a known minimum for total income (other income such as Sunday cafe sales is not reported). Same dollars as contributions; not added to it. From an August 27, 2017 Vision Night report (the 'Administrative Pastor's report') found on the church's site. The planned budget for that year was $2,160,209 (a plan, not income).",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/51645dd1e4b09befa7e8d804/t/59a5b87af9a61e09c1e78dc9/1504032892227/Vision_Report_Luke.pdf",
+          "title": "LSCC Vision Night report, August 27, 2017",
+          "accessed": "2026-12-24",
+          "quote": "Giving as of July 31, 2017 = $1,975,192"
+        }
+      ]
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 1975192,
+      "minimum": true,
+      "year": 2017,
+      "period": "Fiscal year 2016/2017, giving through July 31, 2017; the report does not say whether that is the full fiscal year",
+      "note": "Church-published figure from its 2017 Vision Night report. Marked 'at least' because the report gives giving 'as of' a date and does not confirm it is the full year. This is the most recent published figure found; nothing newer is on the church's site.",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/51645dd1e4b09befa7e8d804/t/59a5b87af9a61e09c1e78dc9/1504032892227/Vision_Report_Luke.pdf",
+          "title": "LSCC Vision Night report, August 27, 2017",
+          "accessed": "2026-12-24",
+          "quote": "Giving as of July 31, 2017 = $1,975,192"
+        }
+      ]
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "The church sells hot breakfast at its Sunday cafe (what-to-expect page), so some other income exists, but no figure is published. Checked: Give, About, Story, Community, What to Expect pages, the 2017 Vision Night report, ProPublica (no Form 990). The church has no school (the 'elementary' page is a kids ministry)."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "No missions or outreach dollar figure or percentage is published. Checked: Give, Ministry Partners, International Missions, Serve Partnerships, Honduras and Community pages, and the 2017 Vision Night report. The site names local partner charities and schools, 3 missionary units in 2+ regions, and sponsors a transitional-housing apartment, but gives no amounts. A 2018 Christmas offering for a partner's clinic raised $56,500 (see campaigns); that is one offering, not a yearly total, so it is not entered here. Non-denominational: no denominational report exists."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "No missions budget published. International Missions and Honduras pages list partners and counts only (3 missionary units; more than 25 short-term teams to Honduras since 2010) but no annual dollars."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The Give page says giving supports crisis assistance and disaster relief, but no amount is published."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "Free Thanksgiving meals, VBS, school supplies and backpacks, and a free continental breakfast are mentioned on the Give, Community and What to Expect pages; no costs or volumes are published."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "Ministry Partners page names six local organizations and three schools, with no amounts. No Form 990 Schedule I exists for the church."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church describes itself as non-denominational and names no network, so no denominational giving report exists. Checked About, Story and Beliefs-linked pages."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1936316,
+      "minimum": true,
+      "year": 2017,
+      "period": "Fiscal year 2016/2017, expenses through July 31, 2017; the report does not say whether that is the full fiscal year",
+      "note": "Church-published figure from its 2017 Vision Night report. The same report says giving exceeded expenses by $38,876, the 2016/17 budget was $2,160,209, and the 2017/18 budget was set at $2,280,165 (budgets are plans, not spending).",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://static1.squarespace.com/static/51645dd1e4b09befa7e8d804/t/59a5b87af9a61e09c1e78dc9/1504032892227/Vision_Report_Luke.pdf",
+          "title": "LSCC Vision Night report, August 27, 2017",
+          "accessed": "2026-12-24",
+          "quote": "Expenses as of July 31, 2017 = $1,936,316"
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "No personnel line is published. The 2017 Vision Night report gives only totals; the Jobs page lists two part-time salaried roles with no pay. No Form 990 (church is not required to file)."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "No facilities or operations line is published on the church's site or in the 2017 Vision Night report. No Form 990."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "note": "No integrator case study, news story or technical job post names this church (searched; results were for The Summit Church, a different congregation). Sanctuary and stage photos on the church's site and its livestreamed messages could support a photo estimate, but text-only browsing cannot view images. On the to-do list.",
+      "blocked_url": "https://www.lscckc.org/messages"
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "note": "City of Lee's Summit permit portal (CityView) is person-only (bot block). Permit documents found by web search were all for other churches (The Summit Church, Eagle Creek Church); none for 1440 SW Jefferson. The Story page says the church bought its building but gives no date or price. On the to-do list.",
+      "blocked_url": "https://cityview2.iharriscomputer.com/leessummitmoportal/"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 4905000,
+      "year": 2024,
+      "note": "Jackson County market value for tax year 2024 (same in 2023; $3,924,000 in 2020-2022). Assessed value $1,569,600; taxable $0 (exemption E09 Religious); land use CHURCH. One parcel, 61-910-02-18-00-0-00-000, at the church's address. Owner-name searches 'SUMMIT COMMUNITY', 'LEES SUMMIT COMM' and 'LSCC' and an address search for 1440 SW Jefferson found no other parcels. Cass County (south Lee's Summit) was not searched; the church's address is in Jackson County.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25SUMMIT+COMMUNITY%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer query by owner name",
+          "accessed": "2026-12-24",
+          "quote": "owner_info: LEES SUMMIT COMMUNITY CHURCH; situs_address: 1440 SW JEFFERSON ST; tax_year: 2024; Market_Value_Total: 4905000; Taxable_Value_Total: 0"
+        }
+      ]
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "note": "One parcel found in Jackson County under the church's name (no residential parcel). Searches: owner 'SUMMIT COMMUNITY', 'LEES SUMMIT COMM', 'LSCC'; address '1440 SW JEFF'.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25LEES+SUMMIT+COMM%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer query by owner name",
+          "accessed": "2026-12-24",
+          "quote": "1 feature: parcel_number 61-910-02-18-00-0-00-000, owner_info LEES SUMMIT COMMUNITY CHURCH"
+        }
+      ]
+    },
+    "other_assets": {
+      "status": "blocked",
+      "note": "No balance sheet is published and there is no Form 990 Part X. The Give page says the church accepts stocks, bonds and other assets but gives no holdings. The FAA aircraft registry name search is a form (person-only); not tried. On the to-do list.",
+      "blocked_url": "https://registry.faa.gov/AircraftInquiry"
+    },
+    "debt_total": {
+      "status": "blocked",
+      "note": "No debt figure is published. The county parcel record shows no mortgage company (mtgco_name blank), which suggests no escrowed mortgage but does not prove there is no loan. Jackson County Recorder of Deeds online index is person-only (name search with dates). On the to-do list.",
+      "blocked_url": "https://aumentumweb.jacksongov.org/"
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Honduras clinic building, 2018 Christmas offering",
+      "goal": 25000,
+      "period": "Christmas 2018 offering",
+      "parts": [
+        { "label": "Clinic building (phase one of three)", "goal": 25000, "purpose": "Clinic building for the church's Honduras mission partner" }
+      ],
+      "raised": {
+        "status": "self_reported",
+        "value": 56500,
+        "year": 2018,
+        "note": "Church-published amount raised for the offering. One offering, not a yearly giving total.",
+        "sources": [
+          {
+            "type": "church_website",
+            "url": "https://lscckc.squarespace.com/honduras",
+            "title": "LSCC & Honduras",
+            "accessed": "2026-12-24",
+            "quote": "Our goal was $25,000, but we raised $56,500!"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://lscckc.squarespace.com/honduras",
+          "title": "LSCC & Honduras",
+          "accessed": "2026-12-24",
+          "quote": "Our goal was $25,000, but we raised $56,500!"
+        }
+      ]
+    }
+  ],
+  "search_log": [
+    { "source_type": "other", "query": "https://opentithe.vercel.app/api/churches", "result": "not_found", "date": "2026-12-24", "note": "Site lists 4 churches (1 real, 3 demo). Lee's Summit Community Church is not on it under any name." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=Lee%27s%20Summit%20Community%20Church&state=MO", "result": "found", "date": "2026-12-24", "note": "One match: Lees Summit Community Church, EIN 74-2562271, Lees Summit MO, NTEE X21. No filings." },
+    { "source_type": "propublica", "query": "https://projects.propublica.org/nonprofits/organizations/742562271", "result": "not_found", "date": "2026-12-24", "note": "Registered 501(c)(3); 'Tax exemption issued: May 2024'; no Form 990 data because the IRS designates it a church. files_form_990 = no." },
+    { "source_type": "irs_form_990", "query": "https://apps.irs.gov/app/eos/", "result": "blocked", "date": "2026-12-24", "note": "Search form needs JavaScript. Not needed: ProPublica already confirms registration and no returns." },
+    { "source_type": "other", "query": "web search: \"74-2562271\" (community foundation Schedule I grants to the church's EIN)", "result": "not_found", "date": "2026-12-24", "note": "No grant lines naming this EIN found." },
+    { "source_type": "state_filing", "query": "https://bsd.sos.mo.gov/", "result": "blocked", "date": "2026-12-24", "note": "Missouri business portal shows no search form to a text reader. Legal name taken from IRS/ProPublica record instead." },
+    { "source_type": "church_website", "query": "https://www.lscckc.org/ (home, about-us, story, give, ministry-partners, international-missions, community, jobs)", "result": "found", "date": "2026-12-24", "note": "Address, non-denominational, founded 1988, partner names and outreach types. No budget, missions dollars or annual report on these pages." },
+    { "source_type": "church_website", "query": "https://lscckc.squarespace.com (older site: home, honduras, serve-partnerships, elementary)", "result": "found", "date": "2026-12-24", "note": "2018 Christmas offering for a Honduras clinic: goal $25,000, raised $56,500. No yearly figures. 'Elementary' is a kids ministry, not a school." },
+    { "source_type": "church_annual_report", "query": "web search: site:lscckc.org give OR missions OR outreach OR \"annual report\" OR budget", "result": "found", "date": "2026-12-24", "note": "Found the August 27, 2017 Vision Night report PDF with FY2016/17 giving, expenses and budgets." },
+    { "source_type": "church_annual_report", "query": "web search: \"Lee's Summit Community Church\" OR \"LSCC\" Lee's Summit filetype:pdf budget giving; \"LSCC\" \"Vision Night\" OR \"vision report\"", "result": "not_found", "date": "2026-12-24", "note": "No newer vision report, annual report or budget found. Other PDFs returned belonged to other churches." },
+    { "source_type": "denomination_report", "query": "Denomination step (protocol 2.3)", "result": "not_applicable", "date": "2026-12-24", "note": "Church describes itself as non-denominational; no network named." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25SUMMIT+COMMUNITY%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "1 parcel, 1440 SW Jefferson St, market value $4,905,000 (2024), exempt E09 Religious." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25LEES+SUMMIT+COMM%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "Same single parcel." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25LSCC%25%27&outFields=*&f=json", "result": "not_found", "date": "2026-12-24", "note": "No parcels under the abbreviation." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27%251440+SW+JEFF%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "Only the church's own parcel at its address. A broader 'SW JEFFERSON' street query was too long to read in full; the part read showed no other parcel owned by this church." },
+    { "source_type": "county_recorder", "query": "https://aumentumweb.jacksongov.org/", "result": "blocked", "date": "2026-12-24", "note": "Person-only name-search form. Not tried; on the to-do list for debt_total." },
+    { "source_type": "building_permit", "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/", "result": "blocked", "date": "2026-12-24", "note": "Person-only (bot block). Not tried; on the to-do list for capital_projects." },
+    { "source_type": "building_permit", "query": "web search: \"Lee's Summit Community Church\" building OR campus OR expansion OR loan OR donation OR lawsuit (devservices.cityofls.net files 211005, 131239, 538647, 824261)", "result": "not_applicable", "date": "2026-12-24", "note": "All four permit files opened were for other churches (The Summit Church at NW Chipman Rd; Eagle Creek Church at SW Market St). Rejected as look-alikes." },
+    { "source_type": "building_permit", "query": "web search: \"1440 SW Jefferson\" Lee's Summit", "result": "not_found", "date": "2026-12-24", "note": "Only real-estate listings for nearby addresses." },
+    { "source_type": "integrator_case_study", "query": "web search: \"Lee's Summit Community Church\" (LED wall OR lighting OR audio OR AV OR install OR renovation OR construction)", "result": "not_found", "date": "2026-12-24", "note": "Results were about The Summit Church (different congregation) or generic installer pages." },
+    { "source_type": "job_posting", "query": "https://www.lscckc.org/jobs", "result": "not_found", "date": "2026-12-24", "note": "Two part-time roles (worship, kids); no equipment or pay named." },
+    { "source_type": "ecfa", "query": "https://ecfa.org/members", "result": "blocked", "date": "2026-12-24", "note": "Person-only search form. A web search for the church with ECFA found no membership mention." },
+    { "source_type": "ministrywatch", "query": "https://ministrywatch.com/?s=Lee%27s+Summit+Community+Church", "result": "blocked", "date": "2026-12-24", "note": "Site refuses automated readers (robots). A web search 'ministrywatch OR ecfa \"Lee's Summit Community Church\"' found no profile; MinistryWatch rarely covers local churches." },
+    { "source_type": "news", "query": "web search: \"Lee's Summit Community Church\" news Lee's Summit Journal OR KCTV OR \"Kansas City Star\"", "result": "not_found", "date": "2026-12-24", "note": "No news about this church's money or property. A KCTV5 Thanksgiving-meals story (Nov 2026) was about Embark Community Church, a different church; rejected." },
+    { "source_type": "news", "query": "https://files.stablerack.com/WebFiles/82407/Newsletter12-08-20.pdf", "result": "not_applicable", "date": "2026-12-24", "note": "Another church's newsletter (Lake Lotawana Community UMC); rejected." },
+    { "source_type": "faa_registry", "query": "https://registry.faa.gov/AircraftInquiry", "result": "blocked", "date": "2026-12-24", "note": "Person-only name search. Not tried; on the to-do list." },
+    { "source_type": "other", "query": "https://www.usachurches.org/church/leessummitcommunitychurch.htm", "result": "found", "date": "2026-12-24", "note": "Coordinates 38.894143, -94.378725 for 1440 SW Jefferson St; confirms non-denominational, founded 1988, not multi-site. OpenStreetMap Nominatim refused the automated request." },
+    { "source_type": "photo_observation", "query": "https://www.lscckc.org/messages", "result": "blocked", "date": "2026-12-24", "note": "Text-only browsing cannot view sanctuary photos or livestream video for the photo method. On the to-do list." }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "The church's building loans and whether they were paid off",
+      "steps": "Search by name: LEES SUMMIT COMMUNITY CHURCH (also try LEE'S SUMMIT COMMUNITY). Set From 1988, To today. Tap Search. Open any Deed of Trust and any Release.",
+      "why": "Person only: the county's deed site turns automated readers away.",
+      "write_down": "Each deed of trust: date, lender type (bank, credit union, other), amount; and the date of any release",
+      "minutes": 10
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "finds": "Building permits for the church's own building, with any stated job value",
+      "steps": "Open permit search by address. Type 1440 SW JEFFERSON. Tap Search. Open each permit listed.",
+      "why": "Person only: the city's permit site blocks AI browsers.",
+      "write_down": "Each permit: number, date issued, type of work, job valuation if shown",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.lscckc.org/messages",
+      "finds": "What sound, lighting, screen and camera gear is in the sanctuary",
+      "steps": "Open a recent message video. Pause on a wide shot of the stage. Count what you see.",
+      "why": "Person only: counting equipment takes a person's eye.",
+      "write_down": "Number of screens or projectors, stage lights, cameras, speakers and mixing desks, and the date of the video",
+      "minutes": 10
+    },
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/AircraftInquiry",
+      "finds": "Whether the church owns any aircraft",
+      "steps": "Tap Name. Type LEES SUMMIT COMMUNITY CHURCH. Tap Search.",
+      "why": "Person only: the page asks each visitor to agree to its terms.",
+      "write_down": "Any aircraft listed: N-number and model, or 'none'",
+      "minutes": 3
+    }
+  ],
+  "church_response": { "status": "none" },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude (claude-opus-5-5), text-only browsing",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "First research run. No Form 990 (church). Church-published 2017 Vision Night figures for giving and expenses (at least); one Jackson County parcel worth $4.905M (2024). No missions, staff or facilities figures published. Debt, permits, stage gear and aircraft left on the to-do list."
+    }
+  ],
+  "last_updated": "2026-12-24"
+}

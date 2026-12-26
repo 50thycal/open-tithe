@@ -1,0 +1,677 @@
+{
+  "schema_version": "1.0",
+  "slug": "austin-stone-austin-tx",
+  "church": {
+    "name": "The Austin Stone Community Church",
+    "legal_name": "The Austin Stone Community Church",
+    "denomination": "No denomination named; closest to Reformed Baptist, it says",
+    "street_address": "500 E St Johns Ave, Austin, TX 78752",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.334072,
+      "lng": -97.706669
+    },
+    "website": "https://austinstone.org/",
+    "ein": "38-3659291",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 39006283,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Total revenues 29,268,744; Contributions with donor restrictions 9,737,539"
+        }
+      ],
+      "note": "Money received in the year, all six congregations together: 29,268,744 without restrictions + 9,737,539 given for set purposes, mostly the ABLE building campaign = 39,006,283. The year before it was 44,645,503, when more campaign money came in. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 36568171,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Tithes and offerings 26,830,632; Contributions with donor restrictions 9,737,539"
+        }
+      ],
+      "note": "26,830,632 in tithes and offerings + 9,737,539 given for set purposes = 36,568,171. The restricted part is mostly the ABLE building campaign. The year before: 26,219,462 + 15,730,970 = 41,950,432. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 2438112,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Program revenue 1,011,632; Counseling center 710,758; Facility rental 481,908; Interest 198,224; Other 35,590"
+        }
+      ],
+      "note": "Program revenue 1,011,632 + counseling center fees 710,758 + facility rental 481,908 + interest 198,224 + other 35,590 = 2,438,112. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 1142657,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Individual support 969,627; Organizational support 173,030"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Individual support primarily represents the funds to support our goers, but also includes support for local mercy ministry and national church planters"
+        }
+      ],
+      "note": "Money passed on to people and groups: 969,627 for missionaries, church planters and people in need + 173,030 for organizations = 1,142,657. At least, because the audit also counts 3,177,336 of global and local mission program costs, which mix these gifts with the church's own staff and overhead and can't be split. The year before, the same two lines came to 1,353,003. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.flipsnack.com/forthenations/2024-ftn-annual-report/full-view.html",
+      "note": "The church's mission arm publishes a yearly report with this figure, but it sits on Flipsnack, whose terms don't allow automated reading or republishing. A person can open it. The church's audit shows 905,185 spent from the For the Nations Fund in the year to July 2026, but not how much of that went to missionaries, so it isn't entered."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 113162,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 14",
+          "accessed": "2026-12-25",
+          "quote": "Mercy Fund 113,162"
+        }
+      ],
+      "note": "Spent from the Mercy Fund, which only holds gifts given for it. Any help paid from general offerings isn't shown separately. The audit counts local mercy help inside individual support, so this is part of Given back, not on top of it. The year before it was 190,907. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026",
+      "minimum": true
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published for free community programs. The audit has a counseling center that cost 1,173,262 and took in 710,758 in fees, and a local mission program of 1,357,878 that isn't split between gifts, staff and services, so neither is used here. The St. John campus also houses nonprofits; no value is given for that space."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 173030,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Organizational support 173,030"
+        }
+      ],
+      "note": "The audit's organizational support line. It doesn't say which groups are paid, so some may be mission agencies or new churches. It is part of Given back, not on top of it. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The audit has no line for money sent to a denomination, and the church's site names none it belongs to. Its ministry overview says only that it is closest to the Reformed Baptist tradition. A news headline links it to the Southern Baptist Convention, but no list of gifts by church was found."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 31967950,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Total expenses 31,967,950"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Impairment loss 8,075,478"
+        }
+      ],
+      "note": "Includes 3,562,040 of depreciation, which is a cost on paper. Leaves out an 8,075,478 paper loss, listed separately in the audit, for the old West building being mostly taken down in its renovation. New building work isn't in this figure. The year before: 32,912,964. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 15836215,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 16",
+          "accessed": "2026-12-25",
+          "quote": "The Church paid salaries and related payroll benefits and taxes ... $15,836,215 and $15,175,880"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Compensation 12,932,919; Benefits 2,903,296"
+        }
+      ],
+      "note": "All staff together, counseling center included: pay 12,932,919 + benefits 2,903,296 = 15,836,215, the total the audit states. It also mentions 494,190 paid into staff retirement plans and doesn't say whether that is inside the total. Contract workers (1,332,930) are left out. The year before: 15,175,880. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 4350997,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Facility expense 2,972,368; Insurance 461,734; Interest 916,895"
+        }
+      ],
+      "note": "Facility expense 2,972,368 + insurance 461,734 + loan interest 916,895 = 4,350,997. The insurance may cover more than buildings. Leaves out depreciation and 1,034,162 of loan repayments. Republishing terms unclear.",
+      "period": "Church fiscal year August 1, 2025 to July 31, 2026"
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. Trade articles from February 2021 describe the Northwest campus system, one of six: d&b loudspeakers and subwoofers, a DiGiCo mixing desk, laser projection on a 24-foot screen and a broadcast sound setup, with no prices. The audit lists 4,927,182 of equipment at cost, but that covers every kind of equipment."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 16809717,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 12",
+          "accessed": "2026-12-25",
+          "quote": "Construction in progress 16,809,717 (2026); 3,464,991 (2025)"
+        },
+        {
+          "type": "building_permit",
+          "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,original_address1,total_job_valuation,status_current,description&$where=permittype=%27BP%27%20AND%20(upper(original_address1)%20like%20%27916%20S%20CAPITAL%20OF%20TEXAS%25%27%20OR%20upper(original_address1)%20like%20%27500%20E%20ST%20JOHNS%20AVE%25%27)&$order=issue_date%20DESC",
+          "title": "City of Austin issued construction permits, 2025-065759 BP",
+          "accessed": "2026-12-25",
+          "quote": "total_job_valuation 13000000; Addition and Remodel to Existing Metal Fabricated Building"
+        },
+        {
+          "type": "state_filing",
+          "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025013476",
+          "title": "Texas TDLR project filing TABS2025013476, West Campus Renovation & Addition",
+          "accessed": "2026-12-25",
+          "quote": "Estimated cost $13,500,000"
+        }
+      ],
+      "note": "Spent so far on building work not yet finished at July 31, 2026, up from 3,464,991 a year earlier. It includes 116,438 of loan interest. The audit names the West campus renovation but doesn't list which projects are in the figure. The church plans to open the new West worship space on January 10, 2027. Earlier state filings estimated 14,000,000 for the South campus (2022 to 2023) and 2,300,000 for a North campus addition (2022); those are estimates, not costs. Republishing terms unclear.",
+      "period": "Total so far at July 31, 2026"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 58437328,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/841539/2026",
+          "title": "Travis Central Appraisal District, property 841539, 500 E St Johns Ave",
+          "accessed": "2026-12-25",
+          "quote": "AUSTIN STONE COMM CHURCH; Market $21,291,916"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/906219/2026",
+          "title": "Travis Central Appraisal District, property 906219, 11726 Manchaca Rd",
+          "accessed": "2026-12-25",
+          "quote": "Market $16,870,264"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R344164",
+          "title": "Williamson Central Appraisal District, R344164, 1150 McNeil Rd",
+          "accessed": "2026-12-25",
+          "quote": "6,051,141"
+        }
+      ],
+      "note": "2026 market values, all tax exempt. Travis County: 500 E St Johns Ave 21,291,916; 11726 Manchaca Rd 16,870,264; 916 S Capital of Texas Hwy (property 808728) 9,238,227; Ranch Road 620 (property 498142) 4,589,046. Williamson County: 1150 McNeil Rd 6,051,141; 1220 McNeil Rd (R522878) 222,930; 1109 Gutierrez Cove (R077690) 173,804. Total 58,437,328. At least, because the Ranch Road 620 value is land only: the county lists no value for the Northwest building there. The audit uses a different measure, cost less wear: 76,363,804. Williamson's republishing terms unclear.",
+      "minimum": true
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 7,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/498142/2026",
+          "title": "Travis Central Appraisal District, property 498142, N Ranch Rd 620, 21.07 acres",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/808728/2026",
+          "title": "Travis Central Appraisal District, property 808728, 916 S Capital of Texas Hwy",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R077690",
+          "title": "Williamson Central Appraisal District, R077690, 1109 Gutierrez Cove",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Four in Travis County and three in Williamson County. Searched by owner name in both and by campus address in Travis, which shortens one owner to AUSTIN STONE COMM CHURCH. The Downtown congregation meets in a high school. The office at 104 E Highland Mall Blvd did not come up under the church's name. Other counties were not searched."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 9675752,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 3",
+          "accessed": "2026-12-25",
+          "quote": "Cash and cash equivalents 7,671,450; Accounts receivable 1,108,471; Prepaid expenses and other assets 516,219"
+        }
+      ],
+      "note": "Cash 7,671,450 + money owed to the church 1,108,471 + prepaid costs and other 516,219 + money staff owe the church 379,612 (202,113 due soon and 177,499 later) = 9,675,752. Leaves out land, buildings and equipment (76,363,804 after wear) and the value of leases (6,345,760). The audit lists no aircraft or endowment. Republishing terms unclear.",
+      "period": "At July 31, 2026"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 27086374,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 12",
+          "accessed": "2026-12-25",
+          "quote": "Note payable 22,800,527"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+          "title": "Audited financial statements, years ended July 31, 2026 and 2025, page 13",
+          "accessed": "2026-12-25",
+          "quote": "Line of credit 4,285,847"
+        }
+      ],
+      "note": "Bank loan 22,800,527 + line of credit 4,285,847 = 27,086,374. The loan was 27,000,000 to start and ends in March 2032, at a fixed 3.87% through a swap. The church can draw up to 15,000,000 on the line of credit, which ends in March 2027. Future rent under leases (8,649,948) isn't counted. Republishing terms unclear.",
+      "period": "At July 31, 2026"
+    }
+  },
+  "campaigns": [
+    {
+      "name": "ABLE",
+      "goal": 50000000,
+      "period": "Launched January 2025; end date not stated",
+      "raised": {
+        "status": "missing",
+        "note": "The church states pledges (46.4 million), not money received. The audits show the campaign fund spent 14,990,206 in the year to July 2025 and 8,866,580 in the year to July 2026."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://austinstone.org/able",
+          "title": "ABLE campaign page",
+          "accessed": "2026-12-25",
+          "quote": "$46.4 million pledged towards a $50 million goal"
+        }
+      ]
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,original_address1,total_job_valuation,status_current,description&$where=permittype=%27BP%27%20AND%20(upper(original_address1)%20like%20%27916%20S%20CAPITAL%20OF%20TEXAS%25%27%20OR%20upper(original_address1)%20like%20%27500%20E%20ST%20JOHNS%20AVE%25%27)&$order=issue_date%20DESC",
+        "title": "City of Austin issued construction permits, open data",
+        "accessed": "2026-12-25",
+        "quote": "2025-065759 BP; 13000000"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,original_address1,total_job_valuation,status_current,description&$where=permittype=%27BP%27%20AND%20upper(original_address1)%20like%20%279001%20N%20%25620%25%27&$order=issue_date%20DESC",
+        "title": "City of Austin issued construction permits, 9001 N FM 620",
+        "accessed": "2026-12-25",
+        "quote": "2021-060015 BP; Interior remodel to existing religious assembly"
+      }
+    ],
+    "note": "Values given to the city, not final costs. Who owned the two sites in 2010, 2013 and 2018 wasn't checked. Left out: 2018 permits turning the West offices into church space and many small St. John office remodels, none with a value; permits from earlier owners. City of Austin only, so no North campus. None came up for the South campus.",
+    "items": [
+      {
+        "address": "916 S Capital of Texas Hwy, Austin, TX 78746",
+        "permit": "2025-065759 BP",
+        "issued": "2025-05-28",
+        "work": "West campus: addition with new auditorium and classrooms, remodel",
+        "job_value": 13000000,
+        "main": true
+      },
+      {
+        "address": "9001 N FM 620, Austin, TX 78726",
+        "permit": "2021-060015 BP",
+        "issued": "2021-05-04",
+        "work": "Northwest campus: interior remodel"
+      },
+      {
+        "address": "500 E St Johns Ave, Austin, TX 78752",
+        "permit": "2013-086847 BP",
+        "issued": "2013-09-27",
+        "work": "St. John campus: addition and interior remodel",
+        "job_value": 2700000,
+        "main": true
+      },
+      {
+        "address": "500 E St Johns Ave, Austin, TX 78752",
+        "permit": "2010-011870 BP",
+        "issued": "2010-02-16",
+        "work": "St. John campus: remodel and addition, retirement housing to church",
+        "job_value": 3500000,
+        "main": true
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Austin+Stone+Community+Church&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One match, EIN 38-3659291. No Form 990 on file, normal for a church."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinstone.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only /stream/ is off limits. No reuse terms seen on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinstone.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Six congregations: Downtown, North, Northwest, South, St. John, West. Office: 104 E Highland Mall Blvd, Suite 110. One set of books covers all six."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6b130729404009daa625c02a_Financial%20Statements%20073126.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Audit for the year to July 31, 2026, clean opinion, linked from the Give page. Source of most figures."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://cdn.prod.website-files.com/60ec2af571038318963f25b5/6920ba7c4bb63873370020a8_Financial%20Statements%20073125.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Audit for the year to July 31, 2025. Used to compare years."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.flipsnack.com/forthenations/2024-ftn-annual-report/full-view.html",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Mission arm's 2024 report. Not used: Flipsnack's terms don't allow automated reading or republishing."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinstone.org/able",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "ABLE campaign: 46.4 million pledged toward 50 million. Money received is not stated."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.flipsnack.com/87BC6977C6F/mission-ready-buildings-guide/full-view.html",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Mission-ready Buildings Guide. Not used, for the same reason."
+    },
+    {
+      "source_type": "church_website",
+      "query": "austinstone.org budget, business meeting, minutes, giving to a denomination",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No budget or minutes found beyond the audits."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search: Austin Stone Community Church; AUSTIN STONE; 500 E ST JOHNS AVE; 9001 N RANCH RD 620",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Four parcels. The St. John campus came up only by address and by the shorter name, since the county shortens the owner. First page of the broad name search read."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/498142/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "21.07 acres, land only, 4,589,046."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/808728/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "West campus, 9,238,227."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/906219/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "South campus, 16,870,264."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/841539/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "St. John campus, 21,291,916."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/: Austin Stone Community Church",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Three parcels in Round Rock."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R344164",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "North campus, 6,051,141."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R077690",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Open-space half acre, 173,804."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R522878",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Condo land unit, 222,930."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,original_address1,total_job_valuation,status_current,description&$where=permittype=%27BP%27%20AND%20(upper(original_address1)%20like%20%27916%20S%20CAPITAL%20OF%20TEXAS%25%27%20OR%20upper(original_address1)%20like%20%27500%20E%20ST%20JOHNS%20AVE%25%27)&$order=issue_date%20DESC",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City of Austin open data for the West and St. John campuses. Three permits with a value kept."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,original_address1,total_job_valuation,status_current,description&$where=permittype=%27BP%27%20AND%20upper(original_address1)%20like%20%279001%20N%20%25620%25%27&$order=issue_date%20DESC",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Northwest campus: one remodel in 2021, after the church got the land, with no value. Older permits belong to the church there before."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "City of Austin open data: 11726 Menchaca or Manchaca",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No South campus permits under that address. The North campus is in Round Rock, which this data doesn't cover."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025013476",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "West campus renovation and addition, estimated 13,500,000, May 2025 to August 2026."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2022020844",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "South campus new building, estimated 14,000,000, 2022 to 2023."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2022011286",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "North campus addition, estimated 2,300,000, 2022."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.mixonline.com/the-wire/one-church-five-austin-locations-all-with-db-loudspeakers",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Sound, projection and broadcast gear at the Northwest campus, February 2021. No prices."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/MemberProfile.aspx?ID=48195",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Member since March 1, 2019. The profile showed no figures."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Southern Baptist giving by church, Austin Stone",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No list of gifts by church found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch Austin Stone (web search)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "A news tag only, no database profile. The site turns away page readers, so it was not opened."
+    },
+    {
+      "source_type": "candid",
+      "query": "https://www.guidestar.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened: its terms bar data mining and extraction for AI."
+    },
+    {
+      "source_type": "news",
+      "query": "Austin Stone Community Church budget, building, campaign, loan",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No money reporting beyond the church's own pages and state filings."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened: its robots file bars automated readers. The audit already states the loans."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "FAA aircraft registry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not searched: the audit's balance sheet lists no aircraft."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map location for 500 E St Johns Ave."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "missions_giving",
+      "url": "https://www.flipsnack.com/forthenations/2024-ftn-annual-report/full-view.html",
+      "finds": "How much the church gave to global missions in a year",
+      "steps": "Open the report and go to page 17.",
+      "write_down": "The total given, the year, and the amount for each kind of mission work",
+      "why": "Person only: Flipsnack's terms bar automated reading.",
+      "minutes": 3
+    },
+    {
+      "field": "production_tech",
+      "url": "https://austinstone.org/",
+      "finds": "What sound, lighting, screen and camera equipment each campus uses",
+      "steps": "Visit a campus. In the worship room, count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, projectors, cameras, stage lights, speakers and mixing desks, and which campus",
+      "why": "Person only: no cost is published, and the one gear list found covers one campus in 2021.",
+      "minutes": 15
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. One set of books covers all six congregations. Most figures come from the church's own audited statements for the year ended July 31, 2026; property from the two county appraisal districts. The map point is the St. John campus; the church office is at 104 E Highland Mall Blvd."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

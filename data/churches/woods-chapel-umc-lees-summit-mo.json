@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "slug": "woods-chapel-umc-lees-summit-mo",
+  "church": {
+    "name": "Woods Chapel United Methodist Church",
+    "legal_name": "Woods Chapel United Methodist Church",
+    "denomination": "United Methodist Church, Missouri Conference",
+    "street_address": "4725 NE Lakewood Way, Lee's Summit, MO 64064",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.997645,
+      "lng": -94.356507
+    },
+    "website": "https://www.woodschapelchurch.org/",
+    "ein": "43-1149705",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "Not published by the church. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report. The conference tables, if they list each church, would carry this. Known part of income: see Tithes and offerings."
+    },
+    "contributions": {
+      "status": "sourced",
+      "value": 174270,
+      "year": 2024,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202503169349309125/IRS990ScheduleI",
+          "title": "Truman Heartland Community Foundation, Form 990 for 2024, Schedule I, line 199",
+          "accessed": "2026-12-25",
+          "quote": "WOODS CHAPEL UNITED METHODIST CHURCH 4725 NE LAKEWOOD WAY LEES SUMMIT MO 64064-1985 LEES SUMMIT, MO 640641985 43-1149705 501(C)3 0 109,100 GENERAL SUPPORT"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+          "title": "Greater Kansas City Community Foundation, Form 990 for 2024, Schedule I, line 2368",
+          "accessed": "2026-12-25",
+          "quote": "Woods Chapel United Methodist Church 4725 NE Lakewood Way Lees Summit, MO 64064 43-1149705 501(c)(3) 65,170 Religion-Related"
+        }
+      ],
+      "note": "Partial: only grants that two community foundations report paying to this church in 2024: 109,100 + 65,170 = 174,270. Such grants are usually donors' own gifts made through funds held at the foundation. Money given directly to the church is not public, so the real total is higher. Both lines match the church's EIN and address. Truman Heartland lists its grants in the non-cash column with 0 cash and no description of any non-cash item. For 2025 the Kansas City foundation reports 128,120 (its Form 990 for 2025, Schedule I, line 2591); no 2025 return from Truman Heartland was found, so 2024 is the fuller year."
+    },
+    "other_income": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "The church runs We Care, a weekday child care program at its main address (a licensing listing shows space for 250 children), and charges tuition, but neither rates nor income are published: its financial policies show only registration and late fees. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "The church's outreach pages list a food pantry, clothing closet, weekly free meal, school partnerships, summer lunches, sponsored transitional housing units and a partnership in Guatemala, but no dollar amounts. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report. The Methodist report form has lines for benevolences (lines 30 to 38), which would fill this."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "No amount on the church's missions or outreach pages. The Methodist report form has separate mission lines (30 to 37). The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "No source breaks out direct aid. Checked the church's Care, Grace Place, outreach and giving pages (programs are described without amounts). The church files no Form 990, and the United Methodist report form has no separate line for direct aid."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No source breaks out what the pantry, clothing closet, free meal or recovery ministry cost. Checked the church's Grace Place, Care, Raytown and outreach pages, a United Way listing of the pantry, and a news search. The United Methodist report form has only one line for all church programs."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "Partner charities are named on the church website without amounts. The Methodist report form has a line for non-United Methodist charities (38). The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "Apportionments paid to the Missouri Conference are not on the church's website. The Methodist report form has a line for them (29a). The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "Not published by the church. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report. The Methodist report form has a line for total spending (50)."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "No personnel total on the church's website; its careers page lists no pay. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report. The Methodist report form has clergy and staff pay lines (39 to 45), to be used as one total only."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "Not published by the church. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report. The Methodist report form has lines for operating expenses (47) and loan payments (48); line 47 covers more than the building, so use it with a note."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.woodschapelchurch.org/sunday-services",
+      "note": "No total can be given yet. The church's Sunday Services page describes a \"massive 10' x 20' LED screen\" with an \"immersive sound system\" in The Gathering Space, and lighting and projection in the Worship Center; its photo shows two projection screens in the Sanctuary. The published photos show people, so the photo method was not used. No installer case study, job post or news story names the equipment. The Gift offering page also lists technology upgrades as a planned use."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "The church's history page says it broke ground on the present building in February 1998, with no cost. The Gift offering page lists planned work at the Lee's Summit campus (\"technology upgrades, a new roof, and updated upper-floor decor\") with no amount. The Methodist report form has a line for capital spending (49). The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 11720100,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25WOODS+CHAPEL+UNITED%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner WOODS CHAPEL UNITED METHODIST CHURCH",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "County market value, tax year 2024, two parcels added: 11,211,300 for the church at 4725 NE Lakewood Way (about 20 acres) + 508,800 for a warehouse-storage building at 4201 NE Lakewood Way Unit A = 11,720,100. Taxable value 0, exemption E09 Religious. Not counted: the Raytown campus building (5413 Blue Ridge Cutoff, 570,000), which the county still lists under First United Methodist Church of Raytown with its own mailing address."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25WOODS+CHAPEL+UNITED%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner WOODS CHAPEL UNITED METHODIST CHURCH",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25METHODIST%25%27&outFields=owner_info,situs_address,situs_city,Market_Value_Total&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing METHODIST",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Searched owner names containing WOODS CHAPEL, METHODIST and RAYTOWN CHAPEL, the street name, and the church's mailing address. Two Woods Chapel Baptist Church parcels in Blue Springs belong to a different church. The Raytown campus parcel is titled to First United Methodist Church of Raytown and is not counted. Cass County was not searched."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals",
+      "note": "No balance sheet is published. Whether the Methodist figures cover other assets was not checked. The Missouri Conference website (which hosts the yearly conference journals) refuses AI readers and UMData's terms bar automated readers, so neither was read. The church files no Form 990 and its website has no budget or annual report."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. A person can search it free for loans on the church's land. No balance is published elsewhere."
+    }
+  },
+  "parent_body": {
+    "name": "Missouri Annual Conference of The United Methodist Church",
+    "relation": "The church's regional body. United Methodist churches report yearly statistics to their conference and pay it apportionments. No conference record for this church could be read."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "8 listed (5 real, 3 demo); this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Woods+Chapel&state=MO",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Registered, EIN 43-1149705, no Form 990 filings listed."
+    },
+    {
+      "source_type": "candid",
+      "query": "https://www.guidestar.org/profile/43-1149705",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: Candid's terms bar AI data mining. The page was opened before those terms were read. It held no figures, and nothing from it is used."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202503169349309125/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Truman Heartland Community Foundation 2024: 109,100 to this church (EIN and address match). Rejected look-alike on the line above: Woods Chapel Community of Christ Church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2024: 65,170 to this church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025: 128,120 to this church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202600439349302250/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Servant Foundation (The Signatry), year ending March 2025: no line for this church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202401979349100580/IRS990PF",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Robert and Edith Young Family Foundation 2023: 841 to this church. Too small and in another year, so not used in a field."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202611839349100406/IRS990PF",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Same foundation, 2025: a grant to First United Methodist Church of Blue Springs, which is on Woods Chapel Road. Rejected look-alike."
+    },
+    {
+      "source_type": "other",
+      "query": "https://data.useplinth.com/foundation/greater-kansas-city-community-foundation-431152398",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Third-party grant index used only as a lead to the foundation's own returns."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.umdata.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Opens in a browser, but its terms of service (updated July 2024) bar any robot or automated access and limit republishing its content, so no church figures were read."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.moumethodist.org/conferencejournals",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The Missouri Conference website tells AI readers not to open it. On the to-do list."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.moumethodist.org/files/connectional+ministries/2026+conference+journal/2026+journal_final_compressed.pdf",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Same site rule. Not confirmed whether the journal prints a row for each church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.pnwumc.org/wp-content/uploads/2026/01/table-2-gcfa-detailed-instructions-2025.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The United Methodist report form's spending lines (28a to 50), read to say which line fills which field. No figures for this church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.umnews.org/en/news/2025-missouri-annual-conference",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Conference-wide counts only; this church is not mentioned."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: owner_info LIKE '%WOODS CHAPEL%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "16 parcels, 2 of them this church's. The others are businesses, a homes association and Woods Chapel Baptist Church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25WOODS+CHAPEL+UNITED%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2 parcels, 11,211,300 + 508,800, tax year 2024."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25METHODIST%25%27&outFields=owner_info,situs_address,situs_city,Market_Value_Total&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "102 parcels county-wide; no more for this church, none under a conference name."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: situs_address LIKE '5413 BLUE RIDGE%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Raytown campus: titled to First United Methodist Church of Raytown, 570,000. Not counted."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: address_compl LIKE '4725 NE LAKEWOOD%' and owner_info LIKE '%RAYTOWN CHAPEL%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Mailing address finds the same 2 parcels; RAYTOWN CHAPEL finds none."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Two campuses: Lee's Summit and Raytown. No finance page or annual report linked."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/aboutus",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "United Methodist. History: organized 1976, present building begun 1998, Raytown campus renamed Woods Chapel Raytown in 2024."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/give",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Online giving link only. No budget or totals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/thegift",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Christmas offering. Names uses, including a new roof and technology upgrades, but no goal or amount raised, so not listed as a campaign."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/serving-opportunities",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Outreach programs and partners, no church spending figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/graceplace and https://www.woodschapelchurch.org/care",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Pantry and clothing closet hours. No volumes or amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/wecare",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Child care program. Policies PDF has fees only, no tuition rates."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/sunday-services",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Describes a 10 by 20 foot LED screen. No cost."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.woodschapelchurch.org/weeklyresources and https://www.woodschapelchurch.org/careers",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No bulletins with giving figures; no production job posts."
+    },
+    {
+      "source_type": "other",
+      "query": "https://childcarecenter.us/provider_detail/we_care_childrens_ministries_lees_summit_mo",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "License-exempt program run by the church, capacity 250. No rates."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "web search: site:woodschapelchurch.org annual report OR budget OR finance OR \"capital campaign\"",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: ministrywatch.com OR ecfa.org \"Woods Chapel\" Missouri",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile found. The ECFA member search is a form (person only) and would fill no figure."
+    },
+    {
+      "source_type": "news",
+      "query": "web searches: \"Woods Chapel\" Lee's Summit church with donation, lawsuit, building, campaign, debt, food pantry, offering",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story about this church's money. One hit was a different church (Embark Community Church)."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "web search: Woods Chapel Church Lee's Summit audio video lighting LED install",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "building_permit",
+      "query": "web search: Lee's Summit permit files for 4725 NE Lakewood Way and Woods Chapel church",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Files opened were for other addresses, several on Woods Chapel Road. City portal not opened (person only)."
+    },
+    {
+      "source_type": "other",
+      "query": "https://search.unitedwaygkc.org/search/6e208510-a0a0-577f-b954-ccd13168667e",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "United Way listing of the church's food pantry. No amounts."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/AircraftInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not searched. Nothing found suggests an aircraft, so it is not on the to-do list."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (4725 NE Lakewood Way)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Coordinates for the church's address."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. Opened before that rule was noticed; nothing from it is used here. On the to-do list."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "expenses_total",
+      "url": "https://www.moumethodist.org/conferencejournals",
+      "finds": "Yearly income, spending, staff pay and mission giving the church reported to its denomination",
+      "steps": "Open the newest journal. Find 'Statistics' in the contents, then the church tables. Look for Woods Chapel under Lee's Summit. If only conference totals are printed, try the next item.",
+      "write_down": "Year; total paid; apportionments paid; benevolence lines; clergy and staff pay as one total; operating expenses; loan payments; total income",
+      "why": "Person only: the conference website tells AI readers to stay out. One table could fill several empty figures.",
+      "minutes": 10
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://www.umdata.org/",
+      "finds": "The same church's figures on the denomination's own data site",
+      "steps": "Tap Search, choose churches, type Woods Chapel and pick Missouri. Open the church in Lee's Summit and look for financial or statistical figures.",
+      "write_down": "Year and each money line shown, with its exact name",
+      "why": "Person only: the site's terms bar automated readers, and bar publishing its figures without written approval from the denomination's finance office (GCFA).",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.woodschapelchurch.org/sunday-services",
+      "finds": "What sound, lighting, screen and camera equipment the church uses",
+      "steps": "On a visit, look around the Worship Center, Sanctuary and Gathering Space. Count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, cameras, stage lights, speakers and mixing desks in each room",
+      "why": "Person only: the church's published photos show people, so they can't be used.",
+      "minutes": 15
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Loans recorded on the church's land",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search party names beginning with WOODS CHAPEL UNITED. Look for deeds of trust, and for a release of each one.",
+      "write_down": "For each loan: date, lender, amount, and whether a release was recorded",
+      "minutes": 10,
+      "why": "Person only: the site's rules turn automated readers away. It is free and needs no account."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Property value and parcels from the county, and a partial giving figure from two community foundations' tax returns. Denomination statistics are blocked to AI readers."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Rechecked every source against script 1.6. Loan records from the county deed site were left out, because its rules turn automated readers away."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

@@ -1,0 +1,706 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-unitarian-universalist-church-austin-tx",
+  "church": {
+    "name": "First Unitarian Universalist Church of Austin",
+    "legal_name": "First Unitarian Church of Austin",
+    "denomination": "Unitarian Universalist Association",
+    "street_address": "4700 Grover Ave",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.31768,
+      "lng": -97.73746
+    },
+    "website": "https://austinuu.org/",
+    "files_form_990": "no",
+    "attendance_estimate": 195
+  },
+  "fiscal_year": 2022,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1061814,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total Income $1,061,814"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+          "title": "December 2023 congregational meeting packet, page 10, Proposed 2024 Budget",
+          "accessed": "2026-12-25",
+          "quote": "Total Revenue $1,279,052; Annual transfer from savings $23,000; Transfer from Restricted Funds to pay Construction Loan $106,887; Transfer from Education Fund $20,000"
+        }
+      ],
+      "note": "What the church took in during 2022, the newest full year of actual results found. It includes 142,079 in grants, which the church had budgeted mostly as one-time federal payroll credits. Another 8,868 is listed apart as other income, with no explanation, and isn't counted. A newer plan exists: members approved a 2024 budget of 1,129,165, leaving out 149,887 moved from the church's own savings and funds. The 2023 results and the 2026 budget exist, but no copy open to AI readers was found. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 801621,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Pledge 623,657; Sunday Plate 22,098; Other Gifts 121,769; Total 4220 Restricted Contributions $34,098"
+        },
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/2026-celebration-sunday/",
+          "title": "2026 Celebration Sunday, service of October 18, 2026",
+          "accessed": "2026-12-25",
+          "quote": "$885,000 in pledges – $885,147.80 to be exact"
+        }
+      ],
+      "note": "Pledges, Sunday collections and other gifts (767,523 by the church's own subtotal) plus 34,098 in gifts for set purposes. Grants aren't counted here. A newer plan exists: the 2024 budget expected 971,665. Newer promises: members pledged 885,148 for 2027. Promises aren't money received yet. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 260193,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total 4100 Earned Revenue $107,992; 4230 Grants 142,079; 4290 Other Contributed Revenue 10,122"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2021/11/12-2021CongMtgMaterials-1.pdf",
+          "title": "December 2021 congregational meeting packet, printed page 8",
+          "accessed": "2026-12-25",
+          "quote": "Called Employee Retention Credits, our payroll processing company, ADP, a large, experienced national company, filed for $172,036 of these funds on our behalf."
+        }
+      ],
+      "note": "107,992 mostly from renting out the building, 142,079 in grants and 10,122 in other income. The church had budgeted the grants mostly as federal payroll credits from the pandemic, so they are probably one-time money. Giving and other income add to the total income shown. A newer plan exists: the 2024 budget expected 157,500, with no grants. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "estimated",
+      "value": 16568,
+      "low": 15984,
+      "high": 17151,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total 6210 Charitable Giving $42,558; 4221 Special Plate 17,151"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2021/11/12-2021CongMtgMaterials-1.pdf",
+          "title": "December 2021 congregational meeting packet, printed page 8",
+          "accessed": "2026-12-25",
+          "quote": "This brought our budget for contributing to the UUA to $26,574 for 2022."
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+          "title": "December 2023 congregational meeting packet, page 10, Proposed 2024 Budget",
+          "accessed": "2026-12-25",
+          "quote": "Total Charitable Giving $55,154"
+        }
+      ],
+      "method": "The church paid 42,558 for charitable giving in 2022. That line includes its payment to its denomination, the Unitarian Universalist Association (UUA), budgeted at 26,574. 42,558 minus 26,574 is 15,984 (low). The special collections, one local charity a month, brought in 17,151 (high, if all of it was passed on). The value is the midpoint.",
+      "note": "Money passed on to other groups in 2022, after taking out the denomination's share. The 39,704 outreach line isn't counted, because it pays for things like radio sponsorship. A fund to help members in need isn't shown. A newer plan exists: by the same method, the 2024 budget held about 24,500. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church's budgets and accounts have no missions line. Any such giving is inside the given-back total."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://austinuu.org/wp2013/governance/church-policy/",
+      "note": "A February 2023 board packet says the church has a Caring Fund that can give a member or friend up to about 800 every six months. The packets that could be opened give no yearly total. Newer board reports, in a Dropbox folder that turns AI readers away, haven't been read yet."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church describes care bags, winter coats and food bank support, but gives no amounts."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://austinuu.org/wp2013/governance/church-policy/",
+      "note": "Newer board reports may split this out, but they sit in a Dropbox folder that turns AI readers away, and nobody has read them yet. One collection goes to a different local charity each month: 17,151 came in that way in 2022. That money is already inside the given-back estimate. The last split found is January to September 2020: 14,400 for community support."
+    },
+    "denominational_giving": {
+      "status": "estimated",
+      "value": 25991,
+      "low": 25407,
+      "high": 26574,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2021/11/12-2021CongMtgMaterials-1.pdf",
+          "title": "December 2021 congregational meeting packet, printed page 8",
+          "accessed": "2026-12-25",
+          "quote": "This brought our budget for contributing to the UUA to $26,574 for 2022."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total 6210 Charitable Giving $42,558; 4221 Special Plate 17,151"
+        }
+      ],
+      "method": "High: the 26,574 the church budgeted for the Unitarian Universalist Association in 2022. Low: all charitable giving paid that year, 42,558, minus the 17,151 from special collections, or 25,407. The value is the midpoint.",
+      "note": "For the Unitarian Universalist Association. The accounts don't show the payment on a line of its own. This and the given-back estimate together make up the 42,558 the church paid in charitable giving. The budgets for 2023 and 2024 raised it, to about 29,000 to 32,000. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1214435,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $1,214,435; 6820 Depreciation Expense 130,631; 6830 Interest Expense 56,025"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+          "title": "December 2023 congregational meeting packet, page 10, Proposed 2024 Budget",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $1,292,914; Net Income/Loss -$13,862"
+        },
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/stewardship/",
+          "title": "Stewardship page, 2027 pledge drive",
+          "accessed": "2026-12-25",
+          "quote": "Cost per day to run the church $3,245"
+        }
+      ],
+      "note": "What the church spent in 2022. It counts 130,631 for wear on the building (depreciation), which isn't cash paid out. Without that it is 1,083,804. The lines printed in the report add up to 19,792 less than its total, and the report doesn't say why. A newer plan exists: the 2024 budget was 1,292,914, with 106,887 in payments on a building loan that has since been paid off. The church now says it costs 3,245 a day to run, about 1.18 million a year. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 646019,
+      "year": 2022,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total 6100 Payroll Expenses $646,019"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+          "title": "December 2023 congregational meeting packet, page 10, Proposed 2024 Budget",
+          "accessed": "2026-12-25",
+          "quote": "Total Payroll Expenses $848,380"
+        }
+      ],
+      "note": "All staff together, 2022. The church had planned 755,702 that year. Newer plans exist: 789,516 for 2023 and 848,380 for 2024. In September 2026 the church said it had left some posts unfilled. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 100955,
+      "year": 2022,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+          "title": "March 2023 board materials, page 22, 2022 budget vs. actuals",
+          "accessed": "2026-12-25",
+          "quote": "Total 6400 Occupancy Costs $100,955; 6830 Interest Expense 56,025"
+        },
+        {
+          "type": "church_budget",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+          "title": "December 2023 congregational meeting packet, page 10, Proposed 2024 Budget",
+          "accessed": "2026-12-25",
+          "quote": "Total Occupancy $209,645"
+        }
+      ],
+      "note": "The church's occupancy line for 2022. Shown as at least, because property insurance doesn't seem to be in it. It leaves out 56,025 in interest, mostly on the building loan, since paid off, and 130,631 for wear on the building. A newer plan exists: the 2024 budget was 209,645, of which 106,887 was loan payments. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No amount found. A spring 2023 board report mentions repairs and equipment for livestreaming and better streaming service, with no price. The accounts list furniture and equipment of every kind at 132,994. Web searches for an installer's story or price found nothing."
+    },
+    "capital_projects": {
+      "status": "estimated",
+      "value": 2820964,
+      "low": 2504000,
+      "high": 3137929,
+      "year": 2019,
+      "sources": [
+        {
+          "type": "state_filing",
+          "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB7818852",
+          "title": "Texas Department of Licensing and Regulation, project EABPRJB7818852",
+          "accessed": "2026-12-25",
+          "quote": "Estimated Cost: $2,504,000; Expansion to existing sanctuary and addition of new kitchen."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2020/09/03-202boardmaterials.pdf",
+          "title": "March 2020 board materials, page 23, balance sheet as of January 31, 2020",
+          "accessed": "2026-12-25",
+          "quote": "1510 Building - at cost 672,232.75"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/BoardMaterials05-24-1.pdf",
+          "title": "May 2024 board materials, page 13, balance sheet as of March 31, 2024",
+          "accessed": "2026-12-25",
+          "quote": "1510 Building 3,810,161.57"
+        }
+      ],
+      "method": "Low: the cost estimate filed with the state in June 2017, 2,504,000. High: how much the building's cost on the church's books rose once the finished work was added, 3,810,162 minus 672,233, or 3,137,929. The value is the midpoint.",
+      "period": "Work from 2017 to 2019, one project, not a yearly amount",
+      "note": "The sanctuary expansion and new kitchen, finished in 2019. This is an old figure, used because nothing newer was found. The books may also have added smaller items. In December 2015 the church expected about 500,000 for urgent repairs and 2.7 million for the rest. A 2014 campaign had raised or been promised 3,070,000 by February 2015. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 11672088,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/223168/2026",
+          "title": "Travis Central Appraisal District, property 223168, 2026 certified values",
+          "accessed": "2026-12-25",
+          "quote": "FIRST UNITARIAN CHURCH OF AUSTIN; Market 11,672,088; EX-XV"
+        }
+      ],
+      "note": "The appraisal district's 2026 market value: land 8,299,115 and buildings 3,372,973, on 3.46 acres at 4700 Grover Avenue. It is tax exempt. It was 10,952,101 in 2025. From 2022 to 2024 the district listed only the land, 8,299,115. The church's own books carry the land at 3,772,325, an older value. The district says its information is public."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District property search, owner FIRST UNITARIAN, 2026",
+          "accessed": "2026-12-25",
+          "quote": "223168 R FIRST UNITARIAN CHURCH OF AUSTIN"
+        }
+      ],
+      "note": "One piece of land. Searched by address and by owner name. A second account, 433707, is for equipment, not land. A third at the same address belongs to a private school."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 2339138,
+      "year": 2024,
+      "period": "March 31, 2024",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/BoardMaterials05-24-1.pdf",
+          "title": "May 2024 board materials, page 12, balance sheet as of March 31, 2024",
+          "accessed": "2026-12-25",
+          "quote": "Total Bank Accounts $2,339,137.52"
+        }
+      ],
+      "note": "Cash of about 1,003,400 and investments of about 1,335,700, mostly an education fund (732,499) and an endowment (302,833). The cash includes 538,844 set aside for the building loan, which has since been paid off, so today's total is probably lower. In September 2026 the church said it had been using savings to cover yearly shortfalls. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/141812-2/",
+          "title": "2026 Commitment Sunday, service of September 20, 2026",
+          "accessed": "2026-12-25",
+          "quote": "We paid off that loan AND met our stewardship goal in the very same year"
+        },
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/goodbye-so-long-farewell/",
+          "title": "Service posted June 1, 2025",
+          "accessed": "2026-12-25",
+          "quote": "you also ran a successful capital campaign to fully pay off your construction loan"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/BoardMaterials05-24-1.pdf",
+          "title": "May 2024 board materials, page 14, balance sheet as of March 31, 2024",
+          "accessed": "2026-12-25",
+          "quote": "2620 Construction Loan 979,306.18"
+        }
+      ],
+      "note": "The church says its building loan is fully paid. It still owed 979,306 on March 31, 2024, and said by June 2025 that it was paid off. Small everyday bills aren't counted. The county's loan records weren't checked, because that site's rules bar AI readers. Republishing terms unclear."
+    }
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,total_job_valuation,status_current,description&$where=tcad_id='0224030205'",
+        "title": "City of Austin issued construction permits, open data",
+        "accessed": "2026-12-25",
+        "quote": "2018-048721 BP; total_job_valuation 891465; Addition to Existing Religious Assembly"
+      }
+    ],
+    "note": "Values given to the city, not final costs. The 2018 addition's 891,465 is well below the 2,504,000 estimate filed with the state for the whole project. Void permits and plumbing, power and heating permits are left out.",
+    "items": [
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2025-121852 BP",
+        "issued": "2025-10-06",
+        "work": "Change of use to allow daycare, no construction"
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2018-048721 BP",
+        "issued": "2018-03-07",
+        "work": "Addition to the church",
+        "job_value": 891465,
+        "main": true
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2018-048722 BP",
+        "issued": "2018-03-07",
+        "work": "Interior remodel",
+        "main": true
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2013-129176 BP",
+        "issued": "2013-12-13",
+        "work": "Remodel and move a portable classroom"
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2013-126444 BP",
+        "issued": "2013-12-10",
+        "work": "Interior remodel"
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "2009-006209 BP",
+        "issued": "2009-01-29",
+        "work": "Solar electric system"
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "1987-017944 BP",
+        "issued": "1987-03-24",
+        "work": "Remodel and addition to the sanctuary",
+        "job_value": 400000,
+        "main": true
+      },
+      {
+        "address": "4700 Grover Ave, Austin, TX 78756",
+        "permit": "1984-006894 BP",
+        "issued": "1984-07-26",
+        "work": "New roof",
+        "job_value": 39000
+      }
+    ]
+  },
+  "campaigns": [
+    {
+      "name": "2027 yearly pledge drive (goal met, October 2026)",
+      "goal": 885000,
+      "period": "For 2027",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/141812-2/",
+          "title": "2026 Commitment Sunday, service of September 20, 2026",
+          "accessed": "2026-12-25",
+          "quote": "from $825,000 to $885,000"
+        },
+        {
+          "type": "church_website",
+          "url": "https://austinuu.org/wp2013/2026-celebration-sunday/",
+          "title": "2026 Celebration Sunday, service of October 18, 2026",
+          "accessed": "2026-12-25",
+          "quote": "$885,147.80 to be exact"
+        }
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First Unitarian&state=TX",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Also searched the full name and First Unitarian Church of Austin. No Form 990. The matches, in Dallas and San Antonio, are other churches. No tax number was confirmed."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.uua.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: earlier runs found that its robots file names and bars this AI. The church's own papers were used instead."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2023/11/packet-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024 and 2023 budgets by line, read by eye. The lines add up to the printed totals."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2024/04/CongregationalMeetingMay2024-4.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Minutes of December 17, 2023: the 2024 budget was approved."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/March2023BoardMaterials.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2022 actual results by line, page 22, read by eye twice. Income lines add up to the printed total. Spending lines add up to 19,792 less than the printed total."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/04-24Board-Materials.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Results for January and February 2024 only. It names a 2023 year-end financial report, which wasn't found on the church's site by its search, its archives or a web search."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/BoardMaterials05-24-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Balance sheet of March 31, 2024, pages 12 to 14, read by eye. Loan campaign had 913,000 in promises."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2022/05/April2023Board-Materials-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Page 48 lists yearly spending the church reported to its denomination: 1,066,075 for 2022. That differs from the 1,214,435 in its accounts, which count wear on the building and loan interest."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2020/09/03-202boardmaterials.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Balance sheet of January 31, 2020, page 23, before the finished building was added to the books."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2021/06/minutes-11-2020.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Splits the charitable giving line for January to September 2020: denomination 1,400, community support 14,400, other 1,400."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2021/11/12-2021CongMtgMaterials-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2022 budget. Gives the denomination's share, 26,574, and says most of the grants line was federal payroll credits. Read by eye."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://austinuu.org/wp2013/wp-content/uploads/2022/11/12-22-congmaterials.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2023 budget. Denomination's share up 10%. Loan payments of 106,887 move to the yearly budget in 2024."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinuu.org/wp2013/stewardship/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "3,245 a day to run the church; 87% of the budget from pledges; 426 pledges. The 87% doesn't match pledges of about 825,000 against 1.18 million a year, so it wasn't used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinuu.org/wp2013/141812-2/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2027 pledge goal 885,000, up from 825,000. Building loan paid off. Several years of shortfalls covered from savings."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinuu.org/wp2013/2026-celebration-sunday/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "885,147.80 promised for 2027."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://austinuu.org/wp2013/category/capital-building-campaign-updates/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "3,070,000 raised by February 2015. Building plans, 2014 to 2016."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/congregational-meeting-3/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the December 2025 meeting packet, which should hold the 2026 budget, is linked only through a mailing service address that its robots file closes to automated readers (/track). On the to-do list."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://austinuu.org/wp2013/governance/church-policy/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the page links board reports in a Dropbox folder, and Dropbox turns AI readers away. On the to-do list."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/223168/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Owner, 2026 value, five-year history, exemption and buildings."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search (4700 Grover; owner FIRST UNITARIAN; 2026)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One land account and one equipment account for the church."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: earlier Austin run found that the county clerk's robots file bars Claude's readers from the whole site. On the to-do list."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permittype,issue_date,total_job_valuation,status_current,description&$where=tcad_id='0224030205'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City open data by parcel number. Eight building permits kept."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB7818852",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Sanctuary expansion and kitchen, September 2017 to March 2019, estimated 2,504,000."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Searched Unitarian: no members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch First Unitarian Universalist Church of Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile of this church."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: earlier runs found that its notice makes use an agreement to be monitored. Nothing suggests the church owns an aircraft."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: the church's name with Austin and building, grant, land sale, mortgage, campaign, donation",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No news story with the church's money figures."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: the church's name with livestream, cameras, sound system, cost",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No installer's story or price."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (4701 Grover Ave)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map point. The Census lookup has no match for 4700, so this is the address across the street."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Money figures come from the church's approved 2024 budget and board papers, with 2022 actual results in the notes. Property is from the county appraisal district, permits from the city and the building project from the state."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "Replaced eight planned 2024 budget figures with 2022 actual results, after checking them in the church's own report. Two small giving lines went back to source not open yet."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "revenue_total",
+      "url": "https://austinuu.org/wp2013/congregational-meeting-3/",
+      "finds": "The 2026 budget, a newer plan than any used here",
+      "steps": "Tap Congregational Meeting Packet in the post and find the budget page. Don't open the voter list.",
+      "write_down": "Total income, pledges, rentals, transfers from savings, payroll, charitable giving, occupancy and total expenses",
+      "why": "Person only: the packet's link goes through a mailing service that closes it to automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "giving_outside_total",
+      "url": "https://austinuu.org/wp2013/governance/church-policy/",
+      "finds": "Actual results newer than 2022, and what went to other groups and to members in need",
+      "steps": "Under Monitoring Reports, tap click here to open the shared folder. Look for the 2023 year-end financial report (named 2023 December EOY) and anything newer.",
+      "write_down": "The newest full-year income and spending, the UUA payment, other charitable giving and any Caring Fund total",
+      "why": "Person only: the folder is on Dropbox, which turns AI readers away.",
+      "minutes": 15
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "The county's proof that the building loan was released",
+      "steps": "Search Official Public Records by name: FIRST UNITARIAN. Look for deeds of trust since 2016 and their releases.",
+      "write_down": "Date, lender and amount of each loan, and the date it was released",
+      "why": "Person only: the county clerk's site rules bar AI readers by name.",
+      "minutes": 15
+    },
+    {
+      "field": "production_tech",
+      "url": "https://austinuu.org/wp2013/worship-2/",
+      "finds": "The sound, lighting, screen and camera equipment in the sanctuary",
+      "steps": "On a visit, look around the sanctuary and find the sound desk. Count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, cameras, speakers, stage lights and mixing desks",
+      "why": "Person only: no public cost or equipment list was found.",
+      "minutes": 10
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

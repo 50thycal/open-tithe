@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "slug": "demo-riverside-community-church-springfield-il",
+  "demo": true,
+  "church": {
+    "name": "Riverside Community Church (demo)",
+    "denomination": "Non-denominational",
+    "city": "Springfield",
+    "region": "IL",
+    "country": "US",
+    "location": {
+      "lat": 39.7817,
+      "lng": -89.6501
+    },
+    "website": "https://example.org/riverside",
+    "files_form_990": "no",
+    "attendance_estimate": 2400
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 6150000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "title": "2024 Annual Report (demo)",
+          "accessed": "2026-12-20",
+          "quote": "Total income: $6,150,000"
+        }
+      ]
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 5480000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "title": "2024 Annual Report (demo)",
+          "accessed": "2026-12-20",
+          "quote": "Tithes and offerings: $5,480,000"
+        }
+      ]
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 670000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Preschool tuition and facility use: $670,000"
+        }
+      ]
+    },
+    "giving_outside_total": {
+      "status": "estimated",
+      "value": 590000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Global and local missions: $410,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Benevolence: $95,000"
+        },
+        {
+          "type": "church_website",
+          "url": "https://example.org/riverside/outreach",
+          "accessed": "2026-12-20"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Local partner grants: $25,000"
+        }
+      ],
+      "note": "Sum of the four parts listed below (missions, direct aid, community programs, grants). Example data.",
+      "low": 570000,
+      "high": 610000,
+      "method": "Sum of the four parts below; the range carries the community programs estimate's range."
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 410000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Global and local missions: $410,000"
+        }
+      ]
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 95000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Benevolence: $95,000"
+        }
+      ]
+    },
+    "community_programs": {
+      "status": "estimated",
+      "value": 60000,
+      "low": 40000,
+      "high": 80000,
+      "year": 2024,
+      "method": "Food pantry open 2 days a week per the church's outreach page; partner food bank lists the church as a Tier 2 agency (about 4,000 lbs/month). Cost estimated from the food bank's published handling fee plus one part-time coordinator at the local median wage.",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://example.org/riverside/outreach",
+          "accessed": "2026-12-20"
+        }
+      ]
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 5900000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Total expenses: $5,900,000"
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 2950000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Personnel: 50% of expenses"
+        }
+      ],
+      "note": "Report gives personnel as a share of expenses; value = 50% x $5.9M."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 1240000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Facilities and debt service: $1,240,000"
+        }
+      ]
+    },
+    "production_tech": {
+      "status": "estimated",
+      "value": 780000,
+      "low": 520000,
+      "high": 1040000,
+      "method": "Itemized from 3 visit photos (stage, booth, sanctuary): 1 LED wall about 40 m2, 24 moving-head fixtures, 4 broadcast PTZ cameras, 1 large-format digital console, line-array PA. Unit price ranges from public retailer listings; installation added at 25%.",
+      "sources": [
+        {
+          "type": "photo_observation",
+          "url": "https://example.org/riverside/photos",
+          "accessed": "2026-12-18"
+        },
+        {
+          "type": "integrator_case_study",
+          "url": "https://example.org/av-integrator/riverside-case-study",
+          "title": "Case study: Riverside worship center refresh (demo)",
+          "accessed": "2026-12-20"
+        }
+      ]
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 18400000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/county-assessor/search?owner=riverside",
+          "title": "County assessor parcel search (demo)",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "note": "Sum of 3 parcels' assessed market values."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 3,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/county-assessor/search?owner=riverside",
+          "accessed": "2026-12-19"
+        }
+      ]
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 4100000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Mortgage balance: $4.1M"
+        }
+      ]
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 25000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://example.org/riverside/annual-report-2024.pdf",
+          "accessed": "2026-12-20",
+          "quote": "Local partner grants: $25,000"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "Non-denominational; no denomination to report to."
+    },
+    "other_assets": {
+      "status": "missing"
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "note": "City permit portal needs a full browser; the new wing's permit valuation should be there.",
+      "blocked_url": "https://example.org/springfield-permits"
+    }
+  },
+  "photo_observations": [
+    {
+      "url": "https://example.org/riverside/photos/stage.jpg",
+      "area": "stage",
+      "taken": "2026-12-14",
+      "no_people": true,
+      "items": [
+        {
+          "item": "LED video wall, about 40 m2, fine pitch",
+          "count": 1,
+          "unit_price_low": 160000,
+          "unit_price_high": 300000
+        },
+        {
+          "item": "Moving-head lighting fixture",
+          "count": 24,
+          "unit_price_low": 3000,
+          "unit_price_high": 7000
+        },
+        {
+          "item": "Broadcast PTZ camera",
+          "count": 4,
+          "unit_price_low": 8000,
+          "unit_price_high": 15000
+        }
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "Riverside Community Church Springfield IL",
+      "result": "not_found",
+      "date": "2026-12-19",
+      "note": "No Form 990 on file; expected for a church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "owner name contains RIVERSIDE COMMUNITY",
+      "result": "found",
+      "date": "2026-12-19"
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://example.org/riverside/annual-report-2024.pdf",
+      "result": "found",
+      "date": "2026-12-20"
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: Riverside Community",
+      "result": "not_found",
+      "date": "2026-12-19"
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "n/a",
+      "result": "not_applicable",
+      "date": "2026-12-19"
+    },
+    {
+      "source_type": "news",
+      "query": "\"Riverside Community Church\" Springfield",
+      "result": "found",
+      "date": "2026-12-19"
+    }
+  ],
+  "church_response": {
+    "status": "invited",
+    "date": "2026-12-21"
+  },
+  "contributions": [
+    {
+      "by": "demo-user",
+      "agent": "Claude",
+      "protocol_version": "1.0",
+      "kind": "research",
+      "date": "2026-12-20",
+      "summary": "First full pass from the 2024 annual report and assessor."
+    },
+    {
+      "by": "demo-visitor",
+      "kind": "photo",
+      "date": "2026-12-14",
+      "summary": "3 photos of stage and booth, no people."
+    }
+  ],
+  "last_updated": "2026-12-21",
+  "campaigns": [
+    {
+      "name": "Next Chapter campaign (demo)",
+      "goal": 12000000,
+      "period": "not stated",
+      "parts": [
+        {
+          "label": "New children's wing",
+          "goal": 8000000
+        },
+        {
+          "label": "Parking and grounds",
+          "goal": 4000000
+        }
+      ],
+      "raised": {
+        "status": "missing"
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://example.org/riverside/build",
+          "accessed": "2026-12-20",
+          "quote": "Our $12M Next Chapter campaign"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+name: Church response or correction (from the church)
+description: For church staff or leaders who want to respond to or correct their church's profile.
+title: "Response: "
+labels: ["church-response"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for responding. Your response will be shown on your church's profile, next to the figures, unedited.
+        Please don't include anyone's personal details.
+  - type: input
+    id: church
+    attributes:
+      label: Church profile link
+      placeholder: https://.../church/your-church-slug
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role at the church
+      description: So readers know the response comes from the church. A title is enough; you don't need to give your name.
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Your response
+      description: Anything you'd like readers to know, and any figure you believe is wrong, with the correct figure.
+    validations:
+      required: true
+  - type: input
+    id: report
+    attributes:
+      label: Link to your published financial report (optional)

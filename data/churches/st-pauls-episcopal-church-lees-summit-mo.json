@@ -1,0 +1,473 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-pauls-episcopal-church-lees-summit-mo",
+  "church": {
+    "name": "St. Paul's Episcopal Church",
+    "legal_name": "St Pauls Episcopal Church of LSMO Inc",
+    "denomination": "The Episcopal Church (Diocese of West Missouri)",
+    "street_address": "416 SE Grand Ave",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.91083,
+      "lng": -94.3725
+    },
+    "website": "https://stpaulsls.org/",
+    "ein": "43-1377886",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "note": "The diocese's yearly convention journal prints a line for each congregation with total revenue, total expense, outreach and money sent to the diocese. The newest, for 2025, is on Dropbox, which turned away the AI's page reader, so a person needs to open it."
+    },
+    "contributions": {
+      "status": "blocked",
+      "blocked_url": "https://generalconvention.org/explore-parochial-report-trends/",
+      "note": "Stopped: the Episcopal Church's trends site lists the church's yearly plate and pledge giving, but its rules for automated readers (its robots file) shut AI readers out. A person can open it."
+    },
+    "other_income": {
+      "status": "blocked",
+      "blocked_url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "note": "No yearly figure found. The diocese's 2025 journal should help show it, and a person needs to open it. The diocese's 2024 convention reports say its council approved a $9,900 grant to the church for heating and cooling on September 14, 2024. That is an approval, not a payment, so it isn't entered as income."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "note": "The diocese's yearly convention journal prints a line for each congregation with total revenue, total expense, outreach and money sent to the diocese. The newest, for 2025, is on Dropbox, which turned away the AI's page reader, so a person needs to open it. Look for the 'Outreach & Development' column. The church's site says it keeps up an apartment for Hillcrest Transitional Housing and gives food and supplies to Lee's Summit Social Services, with no dollar amounts."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church's outreach page names its partners but gives no dollar amounts, and the diocese's journal table has only one combined outreach column."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The church's outreach page names its partners but gives no dollar amounts, and the diocese's journal table has only one combined outreach column."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church's outreach page names its partners but gives no dollar amounts, and the diocese's journal table has only one combined outreach column."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The church's outreach page names its partners but gives no dollar amounts, and the diocese's journal table has only one combined outreach column."
+    },
+    "denominational_giving": {
+      "status": "sourced",
+      "value": 20363,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://diowestmo.org/wp-content/uploads/2025/11/2026-Approved-Budget-v2.pdf",
+          "title": "Diocese of West Missouri 2026 approved budget, page 26",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit, St. Paul's $20,363 $21,326 $963"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://diowestmo.org/wp-content/uploads/2024/11/2025-Approved-Budget-Doc.pdf",
+          "title": "Diocese of West Missouri 2025 approved budget",
+          "accessed": "2026-12-24",
+          "quote": "Lee's Summit, St. Paul's $18,398 $20,363 $1,965"
+        }
+      ],
+      "note": "The diocese's assessment of this church for 2025: what it was asked to pay, from the diocese's own table. The table doesn't show whether it was paid in full. Other years: $18,398 (2024), $21,326 (2026) and $22,167 (2027 request)."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "note": "The diocese's yearly convention journal prints a line for each congregation with total revenue, total expense, outreach and money sent to the diocese. The newest, for 2025, is on Dropbox, which turned away the AI's page reader, so a person needs to open it."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "Checked: the church's giving, pledge, outreach and news pages (no budget posted), the Form 990 lookup (the church files none), and the diocese's budgets and journal table, whose columns have no staff line."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "Checked: the church's giving, pledge, outreach and news pages (no budget posted), the Form 990 lookup (the church files none), and the diocese's budgets and journal table, whose columns have no building line."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://stpaulsls.org/",
+      "note": "No installer story, job post or news item about sound, lighting, screens or cameras turned up in searches. It needs photos from a visit. The Pipe Organ Database lists two organs for the church (1986 and 2008 work), with no cost."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "note": "The city's permit portal is listed in the sources directory as refusing AI browsers, so it was left for a person. Known: the diocese approved a $9,900 grant for heating and cooling in September 2024. What the work cost isn't shown."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 1214000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25EPISCOPAL%25%27+AND+situs_city+LIKE+%27LEE%25%27&outFields=parcel_number,situs_address,owner_info,address_compl,Market_Value_Total,tax_year,landuse_cd_descr,Exemption&f=json",
+          "title": "Jackson County parcel records, tax year 2024",
+          "accessed": "2026-12-24",
+          "quote": "416 SE GRAND AVE, ST PAULS EPISCOPAL CHURCH, Market_Value_Total 1117500"
+        }
+      ],
+      "note": "County market value, tax year 2024, the newest year in the county's parcel data: church building $1,117,500, parking lot $77,500 and vacant lot $19,000. The church and parking lot are exempt as religious property. The vacant lot shows no exemption."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 3,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25EPISCOPAL%25%27+AND+situs_city+LIKE+%27LEE%25%27&outFields=parcel_number,situs_address,owner_info,address_compl,Market_Value_Total,tax_year,landuse_cd_descr,Exemption&f=json",
+          "title": "Jackson County parcel records, tax year 2024",
+          "accessed": "2026-12-24",
+          "quote": "ST PAULS EPISCOPAL CHURCH OF LSMO INC"
+        }
+      ],
+      "note": "Church building, parking lot and vacant lot, all with the church's mailing address. St. Anne's Episcopal Church, also in Lee's Summit, and St. Paul's in Kansas City are different churches and are not counted."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://projects.propublica.org/nonprofits/organizations/431948505",
+      "note": "A separate foundation supports the church (St Pauls Episcopal Church Lees Summit Foundation, EIN 43-1948505). It has filed only postcards since 2008, which mean gross receipts normally under $50,000 a year and show no assets. Its last full Form 990, for 2007, should list assets, but the file turned away the AI's page reader."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. A person can search it free for loans on the church's land. No balance is published elsewhere."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=St Pauls Episcopal Church&state=MO",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Five Missouri matches. Only the Lee's Summit foundation is related. Sikeston, Ironton, St. Louis and Clinton are other churches."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/431377886",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "St Pauls Church Lees Summit, EIN 43-1377886. No Form 990: the IRS lists it as a church, which doesn't have to file."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/431948505",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "The church's foundation, EIN 43-1948505. Postcards only for 2008 to 2025. Full returns for 2004 to 2007 exist as PDFs."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/download-filing?path=2008_04_EO%2F43-1948505_990_200712.pdf",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "The foundation's 2007 return turned away the page reader. On the to-do list."
+    },
+    {
+      "source_type": "candid",
+      "query": "https://causeiq.com/organizations/st-pauls-episcopal-church-lees-summit-foundation,431948505",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Cause IQ, not Candid. Lists one $8,400 grant to the foundation from the Greater Kansas City Community Foundation, seen in 2021. Not used: it went to the foundation, and the original return wasn't read."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Web search: \"43-1377886\" OR \"43-1948505\" with \"Schedule I\"",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "No community foundation return naming the church's own EIN turned up."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://generalconvention.org/explore-parochial-report-trends/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "Stopped: the site's robots file shuts AI readers out. Opened before that rule was noticed; nothing from it is used here. On the to-do list."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2025/11/2026-Approved-Budget-v2.pdf",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Page 26, assessments by church: $20,363 for 2025 and $21,326 for 2026. Read on the page itself."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2026/11/2027-Approved-Budget.pdf",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Page 26: $21,326 for 2026 and $22,167 requested for 2027."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2024/11/2025-Approved-Budget-Doc.pdf",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "$18,398 for 2024 and $20,363 for 2025."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Lists every convention journal. The 2010 to 2025 journals are Dropbox links."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "The 2025 journal's Dropbox link turned away the page reader. It should hold the church's total revenue, total expense and outreach. On the to-do list."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2024/08/2021-Journal.pdf",
+      "result": "not_applicable",
+      "date": "2026-12-24",
+      "note": "An old journal, no longer online. Not used."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2024/11/2024-Convention-Reports-11.13.24.pdf",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Diocesan Council, September 14, 2024: $9,900 grant approved for heating and cooling."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://diowestmo.org/wp-content/uploads/2025/11/2025-Convention-Reports-11.3.2025.pdf",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Names St. Anne's, Lee's Summit, several times, but not St. Paul's."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25EPISCOPAL%25%27+AND+situs_city+LIKE+%27LEE%25%27&outFields=parcel_number,situs_address,owner_info,address_compl,Market_Value_Total,tax_year,landuse_cd_descr,Exemption&f=json",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Three parcels for St. Paul's, tax year 2024. The fourth result, 1815 NE Independence Ave, is St. Anne's."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Same county layer, owner name containing EPISCOPAL, whole county",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "No more parcels for this church. St. Paul's in Kansas City owns several and is a different church."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. Opened before that rule was noticed; nothing from it is used here. On the to-do list."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpaulsls.org/giving-2/",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Links to online giving. No budget or annual report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpaulsls.org/annual-pledge/",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "2027 pledge form. No budget or goal."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpaulsls.org/outreach/",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Names Hillcrest Transitional Housing and Lee's Summit Social Services. No dollar amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpaulsls.org/announcements/",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "No financial news."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpaulsls.org/history-of-st-pauls/",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "The 1884 building's history. No recent costs or debt."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Web search: site:stpaulsls.org budget, annual report, treasurer, vestry, foundation",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Only other churches named St. Paul's came up."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Searched \"Paul's Episcopal\": no members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "https://ministrywatch.com/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "The site's search turned away the page reader. A web search showed no profile of this church."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: the church's name with Lee's Summit and grant, donation, building, renovation, food pantry, campaign, organ",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "No story about its money or property. A Lee's Summit Tribune link redirected to an unrelated site and wasn't followed."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: the church's name with livestream, sound system, cameras, audio visual, HVAC",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "A builder's page for a St. Paul's Episcopal addition is in Leavenworth, Kansas, a different church."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.pipeorgandatabase.org/locations/35620",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "Two organs listed for this church, no cost."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "result": "blocked",
+      "date": "2026-12-24",
+      "note": "Not opened: the sources directory lists it as person only. On the to-do list."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "First report. Diocesan assessment for 2025, property for 2024. Total income, spending and outreach wait on the diocese's 2025 journal, which a person has to open."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Rechecked every source against script 1.6. Left out: yearly giving from the Episcopal Church's trends site and loan records from the county deed site, whose rules both turn AI readers away."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "contributions",
+      "url": "https://generalconvention.org/explore-parochial-report-trends/",
+      "finds": "Regular giving (plate and pledge) for each year",
+      "steps": "In the filters choose Diocese: West Missouri, City: Lees Summit (no apostrophe), then St Pauls Episcopal Church.",
+      "write_down": "Plate and pledge for the newest year, and the year",
+      "minutes": 3,
+      "why": "Person only: the site shuts AI readers out."
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "finds": "The church's total income for the newest year",
+      "steps": "Tap the 2025 journal. In its contents find Financial Statistics, go to that page, and find St Paul's Episcopal Church, Lee's Summit (not St Annes, not Kansas City).",
+      "write_down": "Total Revenue. In the note, add Operating Revenue and any year in brackets after the church's name",
+      "minutes": 4,
+      "why": "Person only: the journal is on Dropbox, which turned the AI's page reader away."
+    },
+    {
+      "field": "expenses_total",
+      "url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "finds": "The church's total spending for the newest year",
+      "steps": "Tap the 2025 journal. In its contents find Financial Statistics, go to that page, and find St Paul's Episcopal Church, Lee's Summit (not St Annes, not Kansas City).",
+      "write_down": "Total Expense. In the note, add Operating Expense",
+      "minutes": 4,
+      "why": "Person only: the journal is on Dropbox, which turned the AI's page reader away."
+    },
+    {
+      "field": "giving_outside_total",
+      "url": "https://diowestmo.org/annual-convention/annual-convention-journals/",
+      "finds": "What the church gave to outreach",
+      "steps": "Tap the 2025 journal. In its contents find Financial Statistics, go to that page, and find St Paul's Episcopal Church, Lee's Summit (not St Annes, not Kansas City).",
+      "write_down": "Outreach & Development as given back (total), and To the Diocese as sent to denomination. If one is 0, write 0",
+      "minutes": 4,
+      "why": "Person only: the journal is on Dropbox, which turned the AI's page reader away."
+    },
+    {
+      "field": "other_assets",
+      "url": "https://projects.propublica.org/nonprofits/organizations/431948505",
+      "finds": "What the church's foundation held at the end of 2007",
+      "steps": "Scroll to 2007, open the Form 990 PDF, and find the balance sheet (Part IV) or line 21 on page 1.",
+      "write_down": "Net assets at end of year, and total assets",
+      "minutes": 4,
+      "why": "Person only: ProPublica's rules keep automated readers out of the PDF downloads."
+    },
+    {
+      "field": "capital_projects",
+      "url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "finds": "Building permits for the church",
+      "steps": "Search permits by address: 416 SE GRAND. Do the same for 404 SE GREEN.",
+      "write_down": "Each permit: number, date, work, and job value if shown",
+      "minutes": 5,
+      "why": "Person only: the city's permit site blocks AI browsers."
+    },
+    {
+      "field": "production_tech",
+      "url": "https://stpaulsls.org/services-and-location/",
+      "finds": "The sound, lighting, screens and cameras in the church",
+      "steps": "On a visit, stand at the back facing the altar. Count the equipment you can see, including any sound desk. No photos needed.",
+      "write_down": "A count of cameras, screens, stage lights, speakers and mixing desks",
+      "minutes": 5,
+      "why": "Person only: it needs a visit."
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Loans recorded on the church's land",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search party names beginning with ST PAULS EPISCOPAL. Look for deeds of trust, and for a release of each one.",
+      "write_down": "For each loan: date, lender, amount, and whether a release was recorded",
+      "minutes": 10,
+      "why": "Person only: the site's rules turn automated readers away. It is free and needs no account."
+    }
+  ],
+  "parent_body": {
+    "name": "Episcopal Diocese of West Missouri",
+    "relation": "Collects a yearly assessment from the church and publishes that amount, and its journals print each congregation's income and expenses. The church's land is in the church's own name.",
+    "figures": [
+      {
+        "label": "Diocese's total revenue",
+        "value": 2464037,
+        "year": 2025,
+        "covers": "The whole diocese's own budget, 2025 actual. Not this church.",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://diowestmo.org/wp-content/uploads/2026/11/2027-Approved-Budget.pdf",
+            "title": "Diocese of West Missouri 2027 approved budget, page 24",
+            "accessed": "2026-12-24",
+            "quote": "2025 Actual $2,464,037"
+          }
+        ]
+      }
+    ]
+  },
+  "last_updated": "2026-12-24"
+}

@@ -1,0 +1,634 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-john-baptist-episcopal-aptos-ca",
+  "church": {
+    "name": "Episcopal Church of St. John the Baptist",
+    "denomination": "The Episcopal Church (Diocese of El Camino Real)",
+    "street_address": "125 Canterbury Drive",
+    "city": "Aptos",
+    "region": "CA",
+    "country": "US",
+    "location": {
+      "lat": 36.976823,
+      "lng": -121.912735
+    },
+    "website": "https://www.st-john-aptos.org/",
+    "ein": "94-1629317",
+    "files_form_990": "no",
+    "attendance_estimate": 72
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 732146,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 33",
+          "accessed": "2026-12-26",
+          "quote": "Total Support 407,035; Total Earnings 21,013; Total Revenues $468,343"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38 to 40, restricted and invested funds",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43 and 46, thrift shop and youth program",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Added up from the church's own 2025 statements: gifts 455,512 plus other income 276,634. It covers the parish, its funds, its thrift shop and its youth program. It leaves out 341,055 in gains on investments sold. With those gains it is 1,073,201. The church's everyday operating statement shows 468,343, but that counts 40,294 of its own savings and 9,532 from its own shop. Also left out: gains only on paper, a 139,420 draw from the youth program's endowment, 11,948 in an aid account that seems to include a move between accounts, and 2025 income of two trust funds, because the report prints 2024 numbers for them. In 2024 the church reported 3,878,313 in restricted gifts, so 2024 was a very different year. Republishing terms unclear.",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 455512,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 33",
+          "accessed": "2026-12-26",
+          "quote": "Total Pledges 364,776; Total Unpledged Gifts 38,731"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38 to 40, gifts to funds",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43 and 46, shop donations and Adopt a Family",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Pledges and other parish gifts 403,507, gifts to set-purpose funds 50,529, thrift shop donations 1,187 and Adopt a Family gifts 289. The largest fund gifts were 24,560 for South Sudanese students and 11,700 for the building, 4,800 of that given as goods or work. Leaves out 11,948 in the rector's aid fund, because it seems to include 8,266 moved from another clergy account. Republishing terms unclear.",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 276634,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 33",
+          "accessed": "2026-12-26",
+          "quote": "Total Fundraiser Proceeds 3,528; Total Interest and Dividends 8,286; Facility Rental 3,195"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38 to 40, fund dividends and columbarium sales",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43, Helpful Shop activity",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Fund dividends 157,053, thrift shop sales 95,322 after sales costs, columbarium (ash burial) sales 9,250, interest and dividends 8,286, fundraisers 3,528 and room rental 3,195. Leaves out 341,055 in gains on investments sold (617,689 with them), gains only on paper, and the 2025 income of two trust funds, which the report doesn't show. Republishing terms unclear.",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 133554,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 34",
+          "accessed": "2026-12-26",
+          "quote": "Total Budgeted External Ministry Expenses 7,850"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38, South Sudan Scholars, aid and ESL funds",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43 and 46 to 47, shop grants and youth program",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Missions 22,192, aid to people 5,250, community programs 36,942 and grants to other groups 69,170. Leaves out 49,143 paid to the diocese and the pay of the people who run the free youth program, which is in Staff pay. Republishing terms unclear."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 5250,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38, Rector's Discretionary Fund",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 47, Adopt a Family",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Help for people in need: 4,974 from the rector's aid fund and 276 from Adopt a Family. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 22192,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38, South Sudan Scholars",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Paid out for the South Sudan Scholars, which supports the schooling of refugee students in Kenya. Donors gave 24,560 for it during the year. Republishing terms unclear."
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 36942,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 46 to 47, Aptos Community Youth Program activity",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38, ESL and Citizenship Fund",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.st-john-aptos.org/community-youth-program.html",
+          "title": "St. John's community youth program page",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "What the church spent on the Aptos Community Youth Program, a free after-school program for local students, 36,771, and on English and citizenship classes, 171. The youth program is paid for by an endowment. The pay of the people who run it isn't here: it is in Staff pay. Republishing terms unclear."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 69170,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43, Helpful Shop activity, grants",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 34",
+          "accessed": "2026-12-26",
+          "quote": "Outreach Committee Grants 1,500; COPA Dues 3,000; Association of Faith Communities 3,000"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.st-john-aptos.org/helpful-shop.html",
+          "title": "St. John's Helpful Shop page",
+          "accessed": "2026-12-26",
+          "quote": "$61,320 in grant funds, distributed among 26 local nonprofits"
+        }
+      ],
+      "note": "Thrift shop grants 61,320 to 26 local nonprofits, plus 7,850 from the parish budget to community groups, 6,000 of that as yearly dues to two of them. The shop's grants come from its 2025 sales and are in its 2025 costs, but they were still unpaid on December 31 and went out in 2026. The report also gives 66,908 for shop grants, which adds 5,588 held back for local emergencies. Republishing terms unclear."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 49143,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 35",
+          "accessed": "2026-12-26",
+          "quote": "Fair Share (Diocese of El Camino Real) 49,143 49,184 41"
+        }
+      ],
+      "note": "The church's yearly Fair Share payment to its diocese. The budget was 49,184. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 832449,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 37",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenses $543,709"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38 to 40, fund spending",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 43 to 47, thrift shop and youth program",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Parish 539,672, set-purpose funds 71,088, thrift shop 84,020 and youth program 137,669. Leaves out 4,037 moved to the church's own reserves 9,532 the shop passed to the church and 18,231 in investment fees, which come off investment gains. It includes 97,424 the church calls an extraordinary expense (735,025 without it) and 36,623 of building work (795,826 without that). Republishing terms unclear.",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 371080,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 37",
+          "accessed": "2026-12-26",
+          "quote": "Total Staff 255,801; Total Supply Clergy 5,165; Employer Taxes 8,245; Workers' Compensation Insurance 1,559"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 44, shop wages",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 46, youth program pay and benefits",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Pay, housing, pension, health cover, payroll taxes and workers' compensation insurance for the parish, its thrift shop and its youth program, added up. Leaves out 5,165 for visiting clergy. Total only. The church changed rectors during the year. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 91028,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 35",
+          "accessed": "2026-12-26",
+          "quote": "Total Building 11,991; Total Utilities 25,098; Total Insurance 10,504; Total Campus 74,424"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 38, sprinkler inspection",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 44 and 47, shop and youth program",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Church campus 74,424 (upkeep, grounds, utilities, phone and internet, rent of an office trailer, insurance and county charges), a sprinkler inspection 2,000, the thrift shop's rent, power, phone, upkeep and insurance 13,104, and youth program insurance and storage 1,500. Leaves out 36,623 of building projects. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.youtube.com/watch?v=kkp-C-pC66E",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 27",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/parish_restricted_fund_activity_november_2026.pdf",
+          "title": "St. John's restricted fund activity, January to November 2026",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "No price found. The 2025 report says a new digital audio mixer and upgraded microphones were in place before Christmas 2025, and gives no cost. The Music and AV Fund spent 4,889 from January to November 2026, with no list of what it bought. Places not checked: the church's own YouTube videos about its sound system and its emailed newsletters, because both sites bar AI readers. A person can look. Republishing terms unclear."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 36623,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 40, Columbarium Construction Fund",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 39, network upgrade",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.st-john-aptos.org/stjohnscommons.html",
+          "title": "St. John's Commons page",
+          "accessed": "2026-12-26",
+          "quote": "We have raised, as of Feb 2026, $710,000 in donations, investments and in-kind contributions. We need to raise $600,000 more"
+        }
+      ],
+      "note": "Building a columbarium (a place for ashes) 20,268 and a computer network upgrade 16,355. Not counted: St. John's Commons, low-cost housing planned on church land by a separate company. The church had 329,479 in it at the end of 2025 and 809,419 by November 30, 2026. In February 2026 the project said it had raised 710,000 and needed 600,000 more before building. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2634120,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www2.santacruzcountyca.gov/ASR/",
+          "title": "Santa Cruz County Assessor, parcel 038-081-35, 125 Canterbury Dr, 2026/2027 values",
+          "accessed": "2026-12-26",
+          "quote": "Land $733,915; Improvement $1,900,205; Gross Total $2,634,120"
+        }
+      ],
+      "note": "The county's assessed value for 2026/2027: 2.5 acres and a 4,872 square foot church built in 2009. California's assessed value is often far from the sale price. All of it is exempt from property tax. The church's own books show land and buildings at what they cost, 8,831,374. The county's site says its rights are reserved and doesn't mention reuse of facts. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www2.santacruzcountyca.gov/ASR/",
+          "title": "Santa Cruz County Assessor, parcel 038-081-35, class 710-CHURCH",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "The church campus. The county's lookup doesn't show owner names, so another property elsewhere could be missed. The church's books list no other land. The thrift shop's space is rented. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 8135555,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 29",
+          "accessed": "2026-12-26",
+          "quote": "Total Bank Account(s) 203,077; Total Investment Accounts 7,823,777"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 42 and 45, shop and youth program bank balances",
+          "accessed": "2026-12-26"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 9",
+          "accessed": "2026-12-26",
+          "quote": "not considered to be parish assets because those funds are not expected to be available for parish use"
+        }
+      ],
+      "note": "At December 31, 2025: parish bank accounts 203,077, investments 7,823,777, thrift shop cash 69,009 and youth program cash 39,692. Most of the investments are set aside for a new sanctuary, other building work and training new priests. Left out: the youth program's endowment (3,378,449) and a trust (161,757), because the church says it doesn't count them as parish assets. With them it would be 11,675,761. The church's 329,479 share in the housing company is also left out. By November 30, 2026 the parish had 112,012 in the bank and 8,476,366 invested. Republishing terms unclear.",
+      "minimum": true
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2024_parochialreport_2-28-2025.pdf",
+          "title": "St. John's 2024 parochial report to the Episcopal Church, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Does your congregation have any outstanding debt, including credit card debt? No"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+          "title": "St. John's 2025 Annual Parish Report, PDF page 29 to 30",
+          "accessed": "2026-12-26",
+          "quote": "Total Liabilities 203,594"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/parish_november_30_2026_financial_position.pdf",
+          "title": "St. John's financial position, November 30, 2026",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "No loan. The church told its denomination it had no outstanding debt at the end of 2024. Its December 31, 2025 balance sheet lists every amount it owes, 203,594 in all, and none is a loan or mortgage. They are bills, prepaid pledges, a 537 card balance, burial space deposits and other bills. The November 30, 2026 balance sheet shows no loan either. The county's loan records were not checked, because that site refused this browser. Republishing terms unclear."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/941629317",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Church, EIN 94-1629317, tax-exempt since November 1982. No Form 990 on file, which is normal for a church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202643009349302479/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Community Foundation Santa Cruz County gave this church 12,000, with the same address and EIN. Not added, because the church's gifts should already include it. The 2024 filing shows 12,000 too."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.st-john-aptos.org/documents.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Posts yearly reports, monthly money statements, vestry minutes and its parochial report. The site doesn't state terms for reuse."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2025_annual_parish_report____financials_.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "53-page report for 2025. Every money page read by eye, because text readers put numbers on the wrong lines."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/2024_parochialreport_2-28-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2024 parochial report on the church's own site: average Sunday attendance 72, no debt."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/vestry_meeting_minutes_1-28-25.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "27 thrift shop grants from the 2024 pool, 49,775 in all, approved in January 2025. Not used as the 2025 figure."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/parish_november_30_2026_financial_position.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Newest balance sheet, November 30, 2026."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.st-john-aptos.org/uploads/1/1/7/5/117533203/helpful_shop_november_30_2026_financial_position.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Shop grants owed at the end of 2025 are down to 0 by November 30, 2026, so they were paid."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Diocese of El Camino Real, realepiscopal.org",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "The diocese's site rules bar AI readers by name."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Episcopal Church parochial report charts, generalconvention.org",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "For a person only."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www2.santacruzcountyca.gov/ASR/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Searched by address. One parcel, church class. No owner names shown."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://santacruzcountyca-web.tylerhost.net/web",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "The county's current index of recorded loans refused this browser."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "Older Santa Cruz County index, name ST JOHN THE BAPTIST, 1996 to 2026",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No matches, but the page looks out of service, so this doesn't show there is no loan."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.st-john-aptos.org/stjohnscommons.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Housing project on church land, run by a separate company. No overall cost goal published."
+    },
+    {
+      "source_type": "news",
+      "query": "https://tpgonlinedaily.com/aptos-community-youth-program-a-new-resource/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "January 2023 story on the free youth program. No money figures used."
+    },
+    {
+      "source_type": "news",
+      "query": "KION news story on the church",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "The site's rules bar automated readers."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ John the Baptist",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "St. John the Baptist Aptos sound system, mixer, installer",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No installer story or price found."
+    },
+    {
+      "source_type": "photo_observation",
+      "query": "https://www.youtube.com/watch?v=kkp-C-pC66E",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "The church's own videos on its sound system. YouTube bars automated access."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Church emailed newsletters on campaign-archive.com",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "The site's rules bar automated readers."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Santa Cruz County permits",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Not searched. Not needed for this report."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 2025 money figures come from the church's own annual report, debt from its parochial report and balance sheets, property from the county assessor."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/watch?v=kkp-C-pC66E",
+      "finds": "What the 2025 sound upgrade was, and a price if anyone says one",
+      "steps": "Watch the church's sound system videos. Then ask at the church office if a cost is public.",
+      "write_down": "The equipment named, the cost and the date",
+      "why": "Person only: YouTube bars automated access, and no written price was found.",
+      "minutes": 15
+    },
+    {
+      "field": "debt_total",
+      "url": "https://santacruzcountyca-web.tylerhost.net/web",
+      "finds": "Whether any loan is recorded against 125 Canterbury Drive",
+      "steps": "Search recorded documents by name: ST JOHN THE BAPTIST, then EPISCOPAL CHURCH. Look for deeds of trust since 2001 and their releases.",
+      "write_down": "Date, lender and amount of each loan, and the date it was released",
+      "why": "Person only: the county's index refused this browser.",
+      "minutes": 15
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

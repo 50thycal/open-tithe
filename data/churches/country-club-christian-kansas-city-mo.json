@@ -1,0 +1,688 @@
+{
+  "schema_version": "1.0",
+  "slug": "country-club-christian-kansas-city-mo",
+  "church": {
+    "name": "Country Club Christian Church",
+    "legal_name": "Country Club Christian Church",
+    "denomination": "Christian Church (Disciples of Christ)",
+    "street_address": "6101 Ward Parkway, Kansas City, MO 64113",
+    "city": "Kansas City",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 39.017418,
+      "lng": -94.602416
+    },
+    "website": "https://www.cccckc.org/",
+    "ein": "44-0545987",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 4840004,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL SUPPORT AND REVENUES 7,332,001; Appreciation of buildings and contents 1,578,637"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, note 5, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Interest and dividends 234,111; Net realized gains 196,336; Net unrealized gains 768,311; Less: Investment fees 51,287; Total investment return 1,147,471"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 6 (unaudited)",
+          "accessed": "2026-12-25",
+          "quote": "Total Income $3,814,852"
+        }
+      ],
+      "note": "The audit's own total is 7,332,001. This figure leaves out gains, which aren't money coming in: 1,578,637 for a higher replacement value of the buildings, 768,311 of investment gains on paper and 196,336 of gains on investments sold. It adds back 51,287 of investment fees, which the audit had taken off. 7,332,001 - 1,578,637 - 768,311 - 196,336 + 51,287 = 4,840,004. It includes 777,362 for the building campaign and two bequests of 694,562 that arrived after year end. The church's operating income was smaller: 3,401,750 in 2024-25 and 3,814,852 in 2025-26 (unaudited, and both count money drawn from its own endowment). Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 3377774,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Offerings and contributions 2,488,402; The Next 100 capital campaign 777,362; Other contributions 17,016; Mission and outreach 94,994"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 6 (unaudited)",
+          "accessed": "2026-12-25",
+          "quote": "Donations/Contributions $1,871,122"
+        }
+      ],
+      "note": "2,488,402 + 777,362 + 17,016 + 94,994 = 3,377,774. An unusual year: the audit's balance sheet shows a 694,562 bequest still to be received, and 777,362 is campaign money. Regular operating gifts were 1,726,137 in 2024-25 and 1,871,122 in 2025-26 (unaudited). As a cross-check, the Greater Kansas City Community Foundation's 2025 tax return lists 162,575 paid to this church, which is already part of the church's own figures and is not added. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 1462230,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 4",
+          "accessed": "2026-12-25",
+          "quote": "Preschool and daycare tuition and fees 921,413; Event fees 74,190; Building and facility fees 52,243; Investment income 1,147,471; Rental income 49,705; Miscellaneous revenue 130,568"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, note 5, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Interest and dividends 234,111; Net realized gains 196,336; Net unrealized gains 768,311; Less: Investment fees 51,287; Total investment return 1,147,471"
+        }
+      ],
+      "note": "Preschool and daycare 921,413 + event fees 74,190 + building fees 52,243 + rent 49,705 + miscellaneous 130,568 + interest and dividends 234,111 = 1,462,230. Investment gains, on paper or sold, are left out. The rent is a cell-site lease. With gifts of 3,377,774 this adds up to the total income shown. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 257157,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Outreach and benevolence 9,934; 247,223; Total 257,157"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2025/09/24-25-Annual-Report_Web.pdf",
+          "title": "2024-2025 annual report, page 2",
+          "accessed": "2026-12-25",
+          "quote": "$247,365 GIVEN"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 3",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL GIVEN $259,993"
+        }
+      ],
+      "note": "The audit's outreach and benevolence line. It leaves out 87,079 of outreach staff pay, which stays in staff pay. The church's own annual report gives 247,365 for the same year, 9,792 less; the reports don't explain the gap. For 2025-26 it reports 259,993 (unaudited), but the lines listed under that total add up to 279,144, so it is not used. The audit doesn't say whether gifts to the denomination are in this line. Not included: a 500,000 mission share of the Next 100 building campaign, whose payment dates aren't published. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 47826,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2025/09/24-25-Annual-Report_Web.pdf",
+          "title": "2024-2025 annual report, page 2",
+          "accessed": "2026-12-25",
+          "quote": "Service Learning $47,826"
+        }
+      ],
+      "note": "The church's service learning trips. The report doesn't say how much of this travellers paid themselves. Same money as part of Given back (total). For 2025-26 the church lists 67,944. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 199539,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2025/09/24-25-Annual-Report_Web.pdf",
+          "title": "2024-2025 annual report, page 2",
+          "accessed": "2026-12-25",
+          "quote": "Grants $75,000; Christmas Offering $43,912; Monthly Partner Agency Support $41,315; Easter Offering $39,312"
+        }
+      ],
+      "note": "75,000 + 43,912 + 41,315 + 39,312 = 199,539. The Christmas offering went to Micah Ministry and River of Refuge, the Easter offering to Della Lamb. Same money as part of Given back (total). With service learning this makes the 247,365 the annual report calls given. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "No source gives help paid straight to people in need as its own figure. The audit has one combined outreach and benevolence line (257,157, of which 9,934 sits under Ministry/Worship). Also checked: annual reports for 2021-22, 2023-24, 2024-25 and 2025-26, and the 2025-26 and 2026-27 budgets."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published for free community programs. The annual reports count volunteers, hygiene packs and recovery-group visitors without amounts. The 2026-27 budget has a Metro Missions line (18,074 projected for 2025-26) but doesn't say what it pays for."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 15000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 3",
+          "accessed": "2026-12-25",
+          "quote": "Disciples Offering $15,000"
+        }
+      ],
+      "note": "The one amount the church labels for its denomination, the Christian Church (Disciples of Christ). From the year after most figures here. The 2024-25 report and the audit show no separate line, so other payments may exist. Pension contributions to the denomination's fund are staff pay and are not counted. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026 (unaudited)",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 3841251,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 4 and 5",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL EXPENSES 3,841,251"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 6 (unaudited)",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $3,835,094"
+        }
+      ],
+      "note": "All spending, including the preschool (902,771) and 404,840 for the Next 100 building campaign. The church counts building work as spending in the year it is done, so other years look very different: 13,458,591 in 2023-24, when most of the construction happened. The 2025-26 figure of 3,835,094 is unaudited operating spending. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 2231913,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Salary and wages 1,953,778; Payroll taxes and benefits 278,135"
+        }
+      ],
+      "note": "1,953,778 + 278,135 = 2,231,913. Includes the preschool and daycare staff: 772,996 of the total. Staff support and development (24,877) is left out because the audit doesn't say what it covers. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 553271,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 5",
+          "accessed": "2026-12-25",
+          "quote": "Insurance 109,628; Utilities and occupancy 268,869; Building repair and improvement 343,042; 114,302; Interest expense 60,472"
+        }
+      ],
+      "note": "Insurance 109,628 + utilities and occupancy 268,869 + repairs outside the campaign 114,302 + loan interest 60,472 = 553,271. Left out: 343,042 of Next 100 campaign building work, which belongs to Building projects, and 50,000 of loan principal. The insurance line may cover more than the buildings. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2024 to June 30, 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 145000,
+      "year": 2021,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.cccckc.org/13475-2/",
+          "title": "Into the Future, letter posted July 9, 2021",
+          "accessed": "2026-12-25",
+          "quote": "investing $145,000 in new cameras and other equipment"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 5",
+          "accessed": "2026-12-25",
+          "quote": "New projector and automated screen; Repurposed and improved audio components"
+        }
+      ],
+      "note": "From 2021, the only amount found: cameras and other equipment bought to stream Sunday services live. Not a value for all the gear. Later additions have no published cost: sanctuary audio updates in the Next 100 project, and a Social Hall projector, screen and audio system in 2025-26. The audit's technology line (73,022 in 2024-25) isn't used because it doesn't say what it covers. Republishing terms unclear.",
+      "period": "Letter posted July 9, 2021",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 13350000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.cccckc.org/next-100-updates/",
+          "title": "Financial Review of The Next 100 (chart image), data as of 10/31/24",
+          "accessed": "2026-12-25",
+          "quote": "Total Cost $13,850,000; Mission $500,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2025/04/FINAL-CCCC-063024-Audited-Financial-Statements-and-Disclosures.pdf",
+          "title": "Audited financial statements, years ended June 30, 2024 and 2023, pages 7 and 8",
+          "accessed": "2026-12-25",
+          "quote": "Building improvements 10,284,052 (2024); Building improvements 1,818,247 (2023)"
+        }
+      ],
+      "note": "The Next 100 project over several years: 13,850,000 total cost less 500,000 for mission partners = 13,350,000. Rounded by the church. Covers heating, cooling, sprinklers, a welcome center, preschool rooms, the sanctuary and parlor, and grounds; finished April 2024. Audits show building improvements of 1,818,247 (2022-23) and 10,284,052 (2023-24), plus 343,042 of campaign building work in 2024-25. Those three years add up to 12,445,341; the project also had earlier and other costs, such as design and furniture. Republishing terms unclear.",
+      "period": "Project total as of October 31, 2024"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 10095400,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25COUNTRY+CLUB+CH%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing COUNTRY CLUB CH",
+          "accessed": "2026-12-25",
+          "quote": "COUNTRY CLUB CHRIST CHURCH 6101 WARD PKWY 9704100; COUNTRY CLUB CHRISTIAN CHURCH 1030 W 61ST ST 391300"
+        }
+      ],
+      "note": "County market value, tax year 2024: 9,704,100 for the church at 6101 Ward Parkway (exempt, E09 Religious) + 391,300 for 1030 W 61st St, which the county lists as church use with a taxable value of 125,216 and no exemption shown = 10,095,400. The church's audit uses a different measure, the cost to rebuild: 35,618,339 at June 30, 2025, including contents, a stained glass window and the Last Supper sculpture."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25COUNTRY+CLUB+CH%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing COUNTRY CLUB CH",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Searched owner names containing COUNTRY CLUB (the county shortens one to COUNTRY CLUB CHRIST CHURCH), the church's address, and exempt parcels on 61st Street, Ward Parkway and Huntington Road. Country Club Congregational and Country Club United Methodist are different churches. Other counties were not searched."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 11449024,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 3",
+          "accessed": "2026-12-25",
+          "quote": "Cash 224,115; Investments 470,263; bequest 694,562; Miscellaneous receivable 60,000; ENDOWMENT FUND INVESTMENTS 9,970,832; OTHER ASSETS 29,252"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+          "title": "2025-2026 annual report, page 6 (unaudited)",
+          "accessed": "2026-12-25",
+          "quote": "Ending Fund Balance $11,732,425"
+        }
+      ],
+      "note": "At June 30, 2025: endowment 9,970,832 + bequest due 694,562 + investments 470,263 + cash 224,115 + receivable 60,000 + other 29,252 = 11,449,024, everything on the balance sheet except buildings and art. 1,653,179 of the endowment is limited by donors to set purposes or must be kept; the board set aside the rest. The endowment stood at 11,732,425 a year later (unaudited). Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 900000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 3",
+          "accessed": "2026-12-25",
+          "quote": "Current portion of notes payable 50,000; NOTES PAYABLE, less current portion 850,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 14",
+          "accessed": "2026-12-25",
+          "quote": "The balance was $650,000 at June 30, 2025."
+        }
+      ],
+      "note": "Two loans at June 30, 2025: a bank loan of 650,000 (originally 700,000, due 2038, backed by an investment account) and a 250,000 unsecured note due 2043. A 4,000,000 bank credit line had nothing drawn. Other bills owed were 82,089. Republishing terms unclear."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "The Next 100",
+      "goal": 11000000,
+      "period": "Goal as stated July 9, 2021; end date not stated",
+      "raised": {
+        "status": "self_reported",
+        "value": 13109982,
+        "year": 2024,
+        "sources": [
+          {
+            "type": "church_website",
+            "url": "https://www.cccckc.org/next-100-updates/",
+            "title": "Financial Review of The Next 100 (chart image)",
+            "accessed": "2026-12-25",
+            "quote": "Pledged Commitments Received as of 10/31/24 $13,109,982"
+          }
+        ],
+        "note": "Money received by October 31, 2024. Pledges totalled 13.6 million, with 529,277 still to come."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.cccckc.org/13475-2/",
+          "title": "Into the Future, letter posted July 9, 2021",
+          "accessed": "2026-12-25",
+          "quote": "we are at $9.4 million towards our goal of $11 million"
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "Christian Church (Disciples of Christ)",
+    "relation": "The church's denomination. The congregation governs itself, owns its property and publishes its own accounts. No per-congregation figures from the denomination were found."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Country+Club+Christian&state=MO",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Registered, EIN 44-0545987, Kansas City. No Form 990 on file, normal for a church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025, line 544: 162,575 to this church (EIN and address match). Cross-check only."
+    },
+    {
+      "source_type": "candid",
+      "query": "https://www.guidestar.org/profile/44-0545987",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: Candid's terms bar data mining and extraction for AI. Came up in a search, not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "web searches: Disciples Mission Fund OR yearbook, giving by congregation, Greater Kansas City, Country Club Christian",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No public table of giving per congregation found for the Disciples of Christ."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25COUNTRY+CLUB+CH%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2 parcels, 9,704,100 + 391,300, tax year 2024."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: owner_info LIKE '%COUNTRY CLUB%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "41 parcels; no more for this church. Two other churches, a bank, golf clubs and builders rejected."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: situs_address LIKE '6101 WARD%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel, 9,704,100, exempt."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: exempt parcels on 61ST ST, 6xxx WARD PKWY, 6xxx HUNTINGTON",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only the main parcel is this church's."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: robots rules turn automated readers away. Not needed for debt: the audit lists the loans."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only the admin area is closed to robots. No terms of use found on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/church-governance/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Lists audits, budgets, quarterly reports, annual reports and board minutes back to 2016."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2026/04/Country-Club-Christian-Church-2025-Audit-Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Main source. Qualified opinion: the auditor objects to buildings kept at replacement cost, building work booked as spending, and no depreciation. Pages 1, 3 to 6, 13 to 17 read as page images."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2025/04/FINAL-CCCC-063024-Audited-Financial-Statements-and-Disclosures.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Spending by type for 2023-24 and 2022-23. Used for building project costs."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2024/10/Audited-Financial-Stmt-Final-063023.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2022-23 audit. Same 2022-23 figures."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2026/11/6-page-DIGITAL-layout-9x18-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025-26, unaudited. Newest report. Lines under Total Given add up to 279,144, not the 259,993 shown."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2025/09/24-25-Annual-Report_Web.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024-25, unaudited. Outreach breakdown adds up to its total."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2024/09/23-24-Annual-Report_Web.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Campaign commitments 13,596,382; outreach lines. No denomination or equipment amounts."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.cccckc.org/wp-content/uploads/2022/09/2021-22-Annual-Report-of-the-Church.pdf",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No equipment cost or denomination amount."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.cccckc.org/wp-content/uploads/2026/07/26-27-Approved-Budget.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2026-27 budget with 2025-26 projection. Budgets aren't used in fields because audited figures exist."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.cccckc.org/wp-content/uploads/2025/08/Approved-Budget_081225_Amended.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025-26 budget. No line for the denomination."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/wp-content/uploads/2026/05/2025-2026-3rd-Quarter-Financial-Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Part-year figures, not used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Board minutes, March, April and May 2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Mention audio and video work without a cost."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/wp-content/uploads/2022/04/2022.03.08-Congregational-Board-Minutes.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Loan approvals and contractor for the Next 100."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/next-100-updates/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Chart of project cost and pledges as of October 31, 2024."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/next-100-update_faqs/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Pledges 13.6 million, 13.1 million received."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/13475-2/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "July 2021: 145,000 for cameras and other equipment; campaign goal 11 million."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/connect/serve/grants-and-special-offerings/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Grant recipients and a 10,000 limit per grant. No totals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/connect/serve/serve-the-world/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Trip partners, no costs."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.cccckc.org/kansas-city-home/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Affordable housing work, no amounts."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name: Country Club)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: MinistryWatch \"Country Club Christian Church\"",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "news",
+      "query": "web searches: \"Country Club Christian\" with Kansas City Star, KCUR, Flatland, Business Journal, donation, building, lawsuit, grant",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story with figures about this church's money."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "web search: Country Club Christian Church Kansas City sanctuary audio video cameras install",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.kcmo.org/ and https://www.kcmo.gov/city-hall/departments/city-planning-development/permits/permits-dashboard-2023",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not finished. The open-data site's robots rules close its catalog searches; the city page says its permit data was paused in 2024. Permits fill no figure here."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not searched. The audited balance sheet lists what the church owns and names no aircraft."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (6101 and 6100 Ward Parkway, 1030 W 61st St)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "6101 has no match. The map point is the 6100 block of Ward Parkway, so it can be off by about a block."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://www.cccckc.org/worship-opportunities/",
+      "finds": "What sound, lighting, screen and camera equipment the church uses",
+      "steps": "On a visit, look around the sanctuary, chapel and Social Hall. Count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, projectors, cameras, stage lights, speakers and mixing desks in each room",
+      "why": "Person only: the only published cost is from 2021, and the church's photos show people.",
+      "minutes": 15
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Most figures come from the church's own audited statements for the year ended June 30, 2025; property from the county."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: gains on investments sold are out of income, and investment fees no longer lower it. Rechecked in the audit."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

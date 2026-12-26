@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "slug": "greater-mt-zion-austin-tx",
+  "church": {
+    "name": "Greater Mt. Zion Church",
+    "legal_name": "Greater Mt Zion Baptist Church Austin Inc",
+    "denomination": "Baptist",
+    "street_address": "4301 Tannehill Ln, Austin, TX 78721",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.28138,
+      "lng": -97.67255
+    },
+    "website": "https://gmzaustin.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. No income figure was found."
+    },
+    "contributions": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Austin Community Foundation's lists of grants over $5,000 for 2023 and 2024 don't name this church. Smaller gifts, and gifts through other foundations, could exist."
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. The city's payment records list no payee under this name."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Its giving page says gifts support food assistance and schools abroad, with no amounts."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Its giving page mentions support for schools abroad, with no amount."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Its site describes rent and utility help on two days a week, with no amount."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Its site describes a food pantry on three Saturdays a month, run with the Central Texas Food Bank, with no cost or volume."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. Its site says it partners with local nonprofits, with no amounts."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. A local church directory says it belongs to the St. John Regular Baptist District Association. No published giving list from that body was found."
+    },
+    "expenses_total": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. No spending total was found."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. No pay total was found."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "The church's website gives no money figures, no Form 990 was found, and no Baptist body was found that publishes figures for it. No yearly cost for utilities, insurance or upkeep was found."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.facebook.com/gmzaustin",
+      "note": "No installer story, job post or price names the worship center's sound, lighting or video gear. The church streams its services, and its own site shows one video camera. Counting equipment from its Facebook videos is left to a person, because Facebook bars automated reading."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://guerra.com/guerraprojects/greater-mt-zion-baptist-church-new-campus-austin-texas-austin-texas/",
+      "note": "The new campus was finished in late 2016. The project engineer's page gives its building cost, but the engineer's terms don't allow copying without written consent, so the amount isn't repeated here. A person can open the page. The city permit from July 2015 lists a job value of 10,200,000, which is not a final cost."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 37474806,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/783950/2026",
+          "title": "Travis Central Appraisal District, property 783950, owner GREATER MT ZION BAPTIST CHURCH AUSTIN INC, 4301 Tannehill Ln",
+          "accessed": "2026-12-25",
+          "quote": "2026 10,050,336 27,424,470 0 37,474,806"
+        }
+      ],
+      "note": "County market value for 2026, marked certified: 27,424,470 building + 10,050,336 land (19.2 acres). It is fully exempt, so the taxable value is 0. Earlier values: 34,457,813 (2025), 33,514,301 (2024), 26,472,545 (2023), 19,642,031 (2022). The land value went from 2,512,584 in 2023 to 10,050,336 in 2024. A county value isn't a sale price or what the church paid. The district says its data is in the public domain."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/783950/2026",
+          "title": "Travis Central Appraisal District, property 783950",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District search, owner name Greater Mt Zion, 2026",
+          "accessed": "2026-12-25",
+          "quote": "GREATER MT ZION BAPTIST CHURCH (FUTURE SITE)"
+        }
+      ],
+      "note": "The campus is one lot, bought in February 2005. Searches for \"Greater Mt Zion\" and \"Greater Mount Zion\" found only this one. The county still labels it \"future site\", though the building dates from 2016. Land under another name, or in another county, could be missed."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "note": "No savings, investments or vehicles are published. The federal aircraft list was not searched, because its page says that using it means consenting to monitoring, which is left to a person."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.tccsearch.org/",
+      "note": "Not looked up, which is not the same as no debt. Loans would be in Travis County's deed records, but that site's rules turn Claude's readers away by name. The campus project manager says the loan on the land was paid off before building began. No source says how the 2016 building was paid for."
+    }
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permit_type_desc,work_class,issue_date,original_address1,status_current,total_job_valuation,total_new_add_sqft,description&$where=original_address1%20like%20%274301%25TANNEHILL%25%27&$order=issue_date",
+        "title": "City of Austin issued construction permits, open data",
+        "accessed": "2026-12-25",
+        "quote": "2015-082018 BP ... total_job_valuation 10200000"
+      }
+    ],
+    "note": "Values declared to the city, not final costs. Left out: electrical, plumbing, heating, driveway, sign and irrigation permits, which state no value.",
+    "items": [
+      {
+        "address": "4301 Tannehill Ln, Austin, TX 78721",
+        "permit": "2015-082018 BP",
+        "issued": "2015-07-09",
+        "work": "New church building with commercial kitchen, 51,878 sq ft",
+        "job_value": 10200000,
+        "main": true
+      },
+      {
+        "address": "4301 Tannehill Ln, Austin, TX 78721",
+        "permit": "2017-084497 BP",
+        "issued": "2017-07-17",
+        "work": "Playscape and shade structure, 1,800 sq ft",
+        "job_value": 120000
+      },
+      {
+        "address": "4301 Tannehill Ln, Austin, TX 78721",
+        "permit": "2025-068120 BP",
+        "issued": "2025-06-05",
+        "work": "Electronic door locks on floors 1 and 2 (permit shown as expired)"
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "church_website",
+      "query": "https://gmzaustin.org/give/ (robots file read first: open to all, 10 seconds between pages)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Identity: Greater Mt. Zion Baptist Church, 4301 Tannehill Ln, Austin, TX 78721. Ways to give and what gifts support. No figures. No terms page seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://gmzaustin.org/about/, /im-new/, /causes/, /causes/poverty/, /covid-19-updates/, /watch/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Read for reports, budgets, debt, attendance and equipment. No figures. The site map lists no finance or annual report page."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Web search: gmzaustin.org annual report, budget, financial, campaign, debt",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing from this church's site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "OpenTithe 990 lookup, TX: Greater Mount Zion Austin; Greater Mt Zion; Greater Mount Zion",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Eight matches in Houston, Midland, Waxahachie and Brookshire. None in Austin. No EIN found."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/ (name search and full-text search)",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site's robots rules close its search pages. Its filing pages are open and were used. On the to-do list."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533219349319483/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Austin Community Foundation 2024, grants over $5,000. Searched for Zion. No line for this church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202433209349310493/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Austin Community Foundation 2023. Searched for Zion and Tannehill. No line for this church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: Greater Mt. Zion Austin with Texas Baptists, National Baptist, Austin Baptist Association, St. John Regular",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No giving list or statistics naming this church. The large Texas Baptists reports that came up were not opened, because nothing found shows it belongs to that convention."
+    },
+    {
+      "source_type": "other",
+      "query": "https://data.missionatx.org/directory/greater-mt-zion-church-wwvk/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Local church directory: Baptist, founded 1928, member of the St. John Regular Baptist District Association. No figures."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-detail/783950/2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Travis County. One exempt lot, 19.2 acres, owner Greater Mt Zion Baptist Church Austin Inc. The district states that its information is in the public domain."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search (owner: Greater Mt Zion; Greater Mount Zion; street: Tannehill)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only property 783950 is listed under the church's name."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: its robots file disallows ClaudeBot, Claude-Web and anthropic-ai by name. Only that file was opened. On the to-do list."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json?$select=permit_number,permit_type_desc,work_class,issue_date,original_address1,status_current,total_job_valuation,total_new_add_sqft,description&$where=original_address1%20like%20%274301%25TANNEHILL%25%27&$order=issue_date",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City of Austin open data, US government work license. Eleven permits at this address, 2015 to 2025."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025006568",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not this church. The 3,900,000 project belongs to Mt. Zion Baptist Church, 2938 E 13th St, Austin."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6812331 and EABPRJA9813444",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not this church. Both belong to Greater Mount Zion Church in Brazoria, TX."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Web search: Texas building record (TDLR) for 4301 Tannehill",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No state record for the 2015 building came up. The state search form was not used."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://guerra.com/guerraprojects/greater-mt-zion-baptist-church-new-campus-austin-texas-austin-texas/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Gives a construction cost, August 2016. Not used: its terms (May 21, 2025) say content may not be copied, reproduced or distributed without written consent."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://www.cpmtx.com/projects/greater-mount-zion-baptist-church-new-church-campus",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Land bought 2005, land mortgage retired before building, completed late 2016. No cost. No terms page seen."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://dxseng.com/project/greater-mount-zion-baptist-church/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Heating and cooling supplier. Lists equipment, no price."
+    },
+    {
+      "source_type": "job_posting",
+      "query": "Web search: Greater Mt. Zion Austin production, media or audio job",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing names this church."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (Zion)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Two members, neither this church."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch Greater Mt. Zion Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.kut.org/life-arts/2024-12-13/this-pastor-wants-his-church-to-be-austins-community-living-room",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Profile of the church and its community work. No money figures."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: Greater Mt. Zion Austin with building, loan, debt, grant, donation, pantry, housing",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "A 2025 KUT story on church housing is about the other Mt. Zion."
+    },
+    {
+      "source_type": "other",
+      "query": "https://data.austintexas.gov/resource/8c6z-qnmj.json (city payments, payee names with ZION)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No payment to this church. Mt. Zion Baptist Church there is a different church."
+    },
+    {
+      "source_type": "other",
+      "query": "Web search: Greater Mt. Zion Austin federal payroll loan (PPP) 2020 and 2021",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No record for this church came up. The federal data file itself was not searched."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the page says use means consent to monitoring (seen in earlier runs). Not opened. On the to-do list."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.facebook.com/gmzaustin",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: Facebook's terms bar automated reading. Not opened. On the to-do list."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (4301 Tannehill Ln, Austin, TX 78721)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Coordinates for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "finds": "Whether the church owns an aircraft",
+      "steps": "Read the notice on the page and go on only if you agree. Type GREATER MT ZION in Name and tap Submit. Then try GREATER MOUNT ZION. Count only Austin, TX results.",
+      "write_down": "None found, or each aircraft's make, model and year",
+      "why": "Person only: the page says that using it means consenting to monitoring.",
+      "minutes": 3
+    },
+    {
+      "field": "contributions",
+      "url": "https://projects.propublica.org/nonprofits/",
+      "finds": "Foundation gifts to the church, listed in the foundations' tax returns",
+      "steps": "Choose the full-text search and pass the human check. Search \"Greater Mt Zion\" Austin, then \"4301 Tannehill\". Keep only lines with an Austin address.",
+      "write_down": "Foundation name, tax year, amount and the page link, plus the church's EIN if shown",
+      "why": "Person only: the search shows a human check and its rules turn robots away.",
+      "minutes": 6
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.facebook.com/gmzaustin",
+      "finds": "What sound, lighting and camera gear the church uses",
+      "steps": "Open a recent service video. Pause on wide shots of the stage and room. Note only equipment. Don't save pictures of people.",
+      "write_down": "Counts of cameras, screens (LED wall or projector), stage lights, speakers and mixing desks you can see",
+      "why": "Person only: Facebook's terms bar automated reading.",
+      "minutes": 8
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "Loans on the campus and whether they were paid off",
+      "steps": "Open the real property search. Search the name GREATER MT ZION, then GREATER MOUNT ZION, from 2005 to today. Look for deeds of trust and releases for Fort Branch Landing, Lot 1 or 1A.",
+      "write_down": "Each deed of trust: date, lender, amount; and the date of any release",
+      "why": "Person only: the county site's rules turn AI readers away.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First run. Two of 18 figures filled: one parcel with a 2026 county value of $37,474,806. The project engineer's building cost is left out because its site restricts reuse. No income, giving or spending figure is public. Loans, aircraft and stage equipment are left to a person because those sites turn AI readers away or ask for consent."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "slug": "christ-church-east-wichita-ks",
+  "church": {
+    "name": "Christ Church - East",
+    "legal_name": "Christ Church",
+    "denomination": "Not stated by the church; directories differ (non-denominational, Church of God)",
+    "street_address": "14242 E 21st St N, Wichita, KS 67230",
+    "city": "Wichita",
+    "region": "KS",
+    "country": "US",
+    "location": {
+      "lat": 37.72473,
+      "lng": -97.17349
+    },
+    "website": "https://christpeople.church",
+    "ein": "48-1130829",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "no_public_source",
+      "note": "Whole church, both campuses. No budget, annual report or income figure is on the church's website. It files no Form 990 because the IRS classes it as a church. Data-broker revenue guesses were ignored."
+    },
+    "contributions": {
+      "status": "no_public_source",
+      "note": "Whole church. The church publishes no giving total. The Wichita Foundation's tax returns for the years ending June 2024 and June 2025 list no grant over $5,000 to it. Gifts through other foundations may be findable with the full-text search on the to-do list, but would only be a part of giving."
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "Whole church. No rent, fee, event or investment income is published."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "Whole church. The site describes outside giving through ministry partners and a yearly Greatest Gift Offering but gives no amounts."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "Whole church. The Ministry Partners page lists about 8 global partners with no amounts. Names of individuals are left out on purpose."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "Whole church. The online giving form has a Benevolence fund. No amount received or paid out is published."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "Whole church. The site lists about 6 local partners. No spending on local programs is published."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "Whole church. Partner organizations are named on the site without amounts, and there is no Form 990 grant list because the church does not file."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church's website names no denomination. Directories list it as non-denominational, and two list its former name, Eastside Community Church, as Church of God (Anderson, Indiana). No payment to any denomination was found."
+    },
+    "expenses_total": {
+      "status": "no_public_source",
+      "note": "Whole church, both campuses. No budget or spending total is published, and the church files no Form 990."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "Whole church. No total for pay is published. Only a total would be recorded here, never one person's pay."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "Whole church. No yearly cost for utilities, upkeep or rent is published. Building permits are listed separately and are not yearly costs."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No budget, installer case study or equipment permit was found. A person can note visible equipment from the church's own streams (see the to-do list)."
+    },
+    "capital_projects": {
+      "status": "no_public_source",
+      "note": "No actual project cost is published. Building permits show job values declared before the work, which are not costs paid, so they are listed under building permits. The largest is the 2005 East campus building, declared at $2,347,000."
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://ssc.sedgwickcounty.org/propertytax/",
+      "note": "East campus and Hilltop campus. The county's appraisal lookup opens only after a person accepts a certification under Kansas law (K.S.A. 45-220), so it was not opened. The county map data service is switched off to the public."
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "blocked_url": "https://ssc.sedgwickcounty.org/propertytax/",
+      "note": "East campus and Hilltop campus. Same county lookup as property value. It searches by address, not owner, so land held elsewhere could be missed. Who owns the Hilltop building is not confirmed."
+    },
+    "other_assets": {
+      "status": "no_public_source",
+      "note": "No vehicles, savings or investments are published, and the church files no Form 990. The FAA registry shows no aircraft under the name Christ Church (searched Dec 24, 2026)."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://roddocs.sedgwickcounty.org/RODSearch",
+      "note": "Mortgages are recorded with the Sedgwick County Register of Deeds. Its free online search needs a person to fill in a form and accept a disclaimer each time. The county's other two online services charge a fee and were not used."
+    }
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://mabcdportal.sedgwickcounty.org/",
+        "title": "MABCD permit portal (Wichita and Sedgwick County)",
+        "accessed": "2026-12-25",
+        "quote": "Description of Work: ERECT CHURCH FACILITY / EASTSIDE COMMUNITY CHURCH"
+      }
+    ],
+    "note": "Declared values, not final costs. To open one: Continue Anonymously, Building & Construction, Lookup by Permit Number. All are the East campus. Those up to 2016 predate the change of name from Eastside Community Church. A 2026 Hilltop campus roof permit is in the search log, because that building's owner is not confirmed.",
+    "items": [
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2005-01646",
+        "work": "East campus: new church building",
+        "issued": "2005-07-22",
+        "job_value": 2347000,
+        "main": true
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2005-07212",
+        "work": "East campus: detached 30x40 storage building",
+        "issued": "2006-03-01",
+        "job_value": 30000
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2006-21953",
+        "work": "East campus: basement finish",
+        "issued": "2006-12-20",
+        "job_value": 109900
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2007-11678",
+        "work": "East campus: portable classroom addition",
+        "issued": "2008-02-15",
+        "job_value": 48000
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2016-02573",
+        "work": "East campus: office remodel",
+        "issued": "2016-08-19",
+        "job_value": 5700
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2017-03059",
+        "work": "East campus: enclose roofed patio",
+        "issued": "2017-10-05",
+        "job_value": 65000
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "RFS2019-04379",
+        "work": "East campus: roofing or siding",
+        "issued": "2019-07-25",
+        "job_value": 85000
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "RFS2019-04380",
+        "work": "East campus: roofing or siding, detached garage",
+        "issued": "2019-07-25",
+        "job_value": 3000
+      },
+      {
+        "address": "14242 E 21st St N, Wichita, KS 67230",
+        "permit": "BLD2022-04214",
+        "work": "East campus: two walls and a door in reception",
+        "issued": "2022-09-16",
+        "job_value": 3500
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "OpenTithe 990 lookup and Nonprofit Explorer: Christ Church, Wichita KS, EIN 48-1130829",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Registered as a church, so not required to file. No Form 990 on file. The EIN was matched on name, city and the July 1960 exemption date shown for this address, not on a church document."
+    },
+    {
+      "source_type": "propublica",
+      "query": "OpenTithe 990 lookup: Eastside Community Church, KS",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Former name. No results."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Nonprofit Explorer full-text search for gifts to EIN 48-1130829",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The search shows a human check. On the to-do list."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Wichita Foundation (EIN 48-1022361) Form 990 Schedule I, year ending June 2025: Christ Church",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Read the grants list. Grants of $5,000 or less are not itemized."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Wichita Foundation (EIN 48-1022361) Form 990 Schedule I, year ending June 2024: Christ Church",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Read the grants list."
+    },
+    {
+      "source_type": "candid",
+      "query": "The Signatry (EIN 43-1890105) 2023 return: Christ Church Wichita",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The file was too long for the reader, which stopped before the grants list."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Church of God (Anderson, Indiana): published figures for Christ Church or Eastside Community Church, Wichita",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No per-church money figures found. The church itself names no denomination."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Sedgwick County property tax and appraisal lookup: 14242 E 21st St N; 812 S Oliver Ave",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Needs a person to accept a legal certification. On the to-do list."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "Sedgwick County Register of Deeds online search",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Needs a registration form and disclaimer each visit. On the to-do list. Paid services were not used."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "MABCD permit portal by address: 14242 E 21st St N, 2000 to 2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "43 records. Nine building and roofing permits are listed in this report. One voided tent permit, plan reviews, and trade and sign permits are left out."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "MABCD permit portal by address: 812 S Oliver Ave, 2000 to 2026",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "6 records. One is a roof permit, RFS2026-11284, issued 2026-10-22, declared value $125,000. It is left out of the permit list until the county record shows who owns the building."
+    },
+    {
+      "source_type": "church_website",
+      "query": "christpeople.church: about, mission, give, giving help, ministry partners, resources, events, East, Hilltop",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One church with two campuses. No budget, annual report or dollar amounts."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "Christ Church Wichita annual report or budget PDF",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member: Christ Church Wichita; Eastside Community Church",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "ECFA member search opened in a browser. No member under either name."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch: Christ Church Wichita",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Checked by web search."
+    },
+    {
+      "source_type": "news",
+      "query": "Christ Church Wichita 14242 E 21st budget, building, campus, Hilltop",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Coverage found gives no money figure for this church."
+    },
+    {
+      "source_type": "news",
+      "query": "Eastside Community Church Wichita",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Confirms the earlier name. No money figure."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "Kansas Secretary of State business search: Christ Church, Eastside Community Church",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The search shows a human check."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Christ Church Wichita audio, video, lighting or architect project",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "An architect's project page appeared in search but no longer exists. Two equipment articles were read and are about other churches."
+    },
+    {
+      "source_type": "job_posting",
+      "query": "Christ Church Wichita jobs",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No posting with a pay total or budget found."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "Aircraft registered to Christ Church, Wichita",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Searched by name for CHRIST CHURCH in a browser: no aircraft. Current name only."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "property_value",
+      "url": "https://ssc.sedgwickcounty.org/propertytax/",
+      "finds": "The county's appraised value for the East campus",
+      "steps": "Read the certification, and go on only if you agree with it. Search by address: number 14242, street 21st (East, North). Open the church's record and find Appraised Value for the newest year.",
+      "write_down": "Year, land value, building value, total, the owner name shown, and the PIN",
+      "minutes": 5,
+      "why": "Person only: the county asks you to certify how the data will be used."
+    },
+    {
+      "field": "property_parcels",
+      "url": "https://ssc.sedgwickcounty.org/propertytax/",
+      "finds": "The Hilltop campus value, its owner, and how many parcels the church holds",
+      "steps": "Search number 812, street Oliver (South). Then check next-door parcels at both campuses for the same owner.",
+      "write_down": "For each parcel: address, PIN, owner name, year and total appraised value. Write 'not the church' if someone else owns it.",
+      "minutes": 6,
+      "why": "Person only: the county asks you to certify how you'll use the data. There is no owner search, so each address has to be tried."
+    },
+    {
+      "field": "contributions",
+      "url": "https://projects.propublica.org/nonprofits/",
+      "finds": "Gifts to the church listed in foundations' tax returns",
+      "steps": "Set the search type to Filing Text and pass the human check. Search 481130829, then \"Christ Church\" Wichita. Open each result and keep only rows with EIN 48-1130829 or the 21st St N address.",
+      "write_down": "Foundation name, tax year, amount and the page link",
+      "minutes": 6,
+      "why": "Person only: the search shows a human check."
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/@christchurchict",
+      "finds": "What sound, lighting and camera gear the East campus uses",
+      "steps": "Open a recent full service. Skim it for shots of the stage and note only equipment. Don't save pictures of people.",
+      "write_down": "Counts of cameras or camera angles, screens, stage lights, speakers and mixing desks you can see",
+      "minutes": 8,
+      "why": "Person only: YouTube's terms bar automated access."
+    },
+    {
+      "field": "debt_total",
+      "url": "https://roddocs.sedgwickcounty.org/RODSearch",
+      "finds": "Mortgages on the church's property",
+      "steps": "Read the form and disclaimer, and go on only if you agree. Search both names, Christ Church and Eastside Community Church, from 2004 on. Look for mortgages and releases. Skip the paid services.",
+      "write_down": "For each mortgage: date, amount, lender, and whether a release was recorded",
+      "minutes": 15,
+      "why": "Person only: the county asks for a form and disclaimer on every visit."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First run. No money figure is published for the whole church (East and Hilltop campuses, formerly Eastside Community Church), so 0 of 18 figures are filled. Nine East campus building permits found, including the 2005 building declared at $2,347,000. Property value and mortgages need a person."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Checked the FAA aircraft registry by name: none found."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

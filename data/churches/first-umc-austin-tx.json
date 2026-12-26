@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-umc-austin-tx",
+  "church": {
+    "name": "First United Methodist Church",
+    "legal_name": "First United Methodist Church of Austin",
+    "denomination": "United Methodist Church (Rio Texas Conference)",
+    "street_address": "1201 Lavaca St, Austin, TX 78701",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.274566,
+      "lng": -97.742949
+    },
+    "website": "https://www.fumcaustin.org/",
+    "ein": "74-1152611",
+    "files_form_990": "no",
+    "attendance_estimate": 267
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 4871133,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-87 (PDF page 598), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Austin: First, grand total received: 4,871,133"
+        }
+      ],
+      "note": "Reported by the church to its regional body. Includes 1,217,366 given to the building campaign and 700,820 in a column for sales of church-owned real estate. Without that sale column, 4,170,313. The other income note says more about it. Republishing terms unclear."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 3538667,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-84 (PDF page 595), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Pledges 1,810,517; non-pledge 220,964; unidentified 12,071; capital campaign 1,217,366"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-87 (PDF page 598), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Memorials and endowments 151,675; directed benevolences 126,074"
+        }
+      ],
+      "note": "Added up: 1,810,517 pledged gifts + 220,964 other gifts + 12,071 loose offerings + 1,217,366 for the building campaign + 151,675 memorials and endowment gifts + 126,074 given for named causes. 565 households gave. Republishing terms unclear."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 1332466,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-84 (PDF page 595), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Interest and dividends 41,618; building use 17,455; fundraisers 220,573"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-87 (PDF page 598), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Other support 352,000; sale of church-owned real estate 700,820"
+        }
+      ],
+      "note": "Added up: 41,618 interest + 17,455 building use + 220,573 fundraisers + 352,000 other sources + 700,820 from the real estate sale column. No property sale was confirmed, and several churches fill in that column, so the label may not fit. Some of this may be money drawn from the church's own savings. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 52312,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-74 (PDF page 585), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Lines 30 to 37: 0; line 38, paid directly to non-United Methodist causes: 52,312"
+        }
+      ],
+      "note": "The church reported nothing on the lines for Methodist causes. In the same year it took in 126,074 given for named causes, and the journal doesn't show where the rest went. The required payment to the denomination is shown separately. Republishing terms unclear."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 52312,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-74 (PDF page 585), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Line 38, paid directly to non-United Methodist causes: 52,312"
+        }
+      ],
+      "note": "Same money as the given back total, so don't add them. This is the line for gifts sent straight to charities outside the denomination. The journal doesn't name them. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.fumcaustin.org/admin-board",
+      "note": "Stopped: the church's budget and board packets are stored on a file service whose rules turn Claude's readers away, so an AI can't read them. A person can. The regional journal shows 0 on the lines for Methodist mission gifts in 2024. It doesn't show any other mission gifts."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://www.fumcaustin.org/admin-board",
+      "note": "Stopped: the church's budget and board packets are stored on a file service whose rules turn Claude's readers away, so an AI can't read them. A person can. The regional journal has no line for direct help to people in need."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://www.fumcaustin.org/admin-board",
+      "note": "Stopped: the church's budget and board packets are stored on a file service whose rules turn Claude's readers away, so an AI can't read them. A person can. The church's website describes English classes and monthly mission projects but gives no costs."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 129192,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-71 (PDF page 582), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Apportioned 208,458 and 20,734; paid 117,801 and 11,391"
+        }
+      ],
+      "note": "Apportionments: the yearly share each Methodist church is asked to pay. Added up: 117,801 + 11,391. The church was asked for 229,192, so it paid 56%. Its own 2024 building update said it would not pay the full amount that year. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 5362238,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-81 (PDF page 592), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Austin: First, grand total paid: 5,362,238; capital improvements 2,987,082; paid on debt 23,811"
+        }
+      ],
+      "note": "An unusual year: 2,987,082 of it was building work. Without that, spending was 2,375,156. The parts were added up and match the total. The church's own 2024 update gave planned spending of 2,410,713 for the year. Republishing terms unclear."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 1172615,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-77 (PDF page 588), row Austin: First",
+          "accessed": "2026-12-26",
+          "quote": "Lines 39 to 42, 44 and 45 for Austin: First, added up: 1,172,615"
+        }
+      ],
+      "note": "One total for pastors and all other staff: pay, housing, pension and health cover. Line 43, 16,976 of repaid work expenses, is left out. No one person's pay is shown here. The church has a preschool, and the journal doesn't say whether its staff are included. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://www.fumcaustin.org/admin-board",
+      "note": "Stopped: the church's budget and board packets are stored on a file service whose rules turn Claude's readers away, so an AI can't read them. A person can. The regional journal gives 880,768 for all running costs in 2024, which covers more than the building, so it isn't used here."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.fumcaustin.org/foundation",
+      "note": "Stopped: the renovation brochure and board packets, which may price the planned audiovisual work, are on a file service whose rules turn Claude's readers away. A person can open them. The church's page says new audiovisual technology is part of the interior work but gives no cost."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 2987082,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-81 (PDF page 592), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Capital improvements: 2,987,082"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.fumcaustin.org/foundation",
+          "title": "First United Methodist Church of Austin, Foundation for the Future",
+          "accessed": "2026-12-25",
+          "quote": "voted to complete exterior restoration only at cost of $13 million"
+        },
+        {
+          "type": "building_permit",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2023014451",
+          "title": "Texas TDLR, project TABS2023014451",
+          "accessed": "2026-12-25",
+          "quote": "Estimated Cost: $4,000,000"
+        }
+      ],
+      "note": "One year of work on the 1920s sanctuary. The whole outside restoration was approved at 13 million, after an estimate of 18 million for outside and inside together. The state's 2023 filing estimated 4,000,000. In December 2026 the church was still worshipping in its other building during the work. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 27872811,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/196998/2026",
+          "title": "Travis Central Appraisal District, property 196998, 1201 Lavaca St",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 11,872,735"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/196999/2026",
+          "title": "Travis Central Appraisal District, property 196999, Colorado St parking lot",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 5,832,097"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/199828/2026",
+          "title": "Travis Central Appraisal District, property 199828, 1300 Lavaca St",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 9,194,686"
+        }
+      ],
+      "note": "Added up: sanctuary block 11,872,735 + parking lot 5,832,097 + Family Life Center 9,194,686 + one residential property 973,293. That one isn't linked, to keep a home address off this page. All are tax exempt. Tax value is not a sale price. The church told its regional body 41,364,000 for land, buildings and equipment in 2024, which is not a tax value. The district says its information is public."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 4,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/196998/2026",
+          "title": "Travis Central Appraisal District, property 196998, 1201 Lavaca St",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 11,872,735"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/196999/2026",
+          "title": "Travis Central Appraisal District, property 196999, Colorado St parking lot",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 5,832,097"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/199828/2026",
+          "title": "Travis Central Appraisal District, property 199828, 1300 Lavaca St",
+          "accessed": "2026-12-25",
+          "quote": "2026 market value 9,194,686"
+        }
+      ],
+      "note": "The sanctuary block, a parking lot, the Family Life Center and one residential property, all under First United Methodist Church of Austin. Two parcels that came up in the same search belong to a church in Pflugerville and were left out. Only Travis County was searched."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 8610976,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-68 (PDF page 579), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Austin: First, other liquid assets: 8,610,976"
+        }
+      ],
+      "note": "Cash, savings and investments at the end of the year. This may include an endowment: a separate endowment fund is listed at the church's address, and the journal doesn't say whether its money is counted. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 44100,
+      "year": 2024,
+      "period": "Calendar 2024, printed in the 2025 journal. The tables don't state the year themselves.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+          "title": "Rio Texas Conference, 2025 Journal, page J-68 (PDF page 579), row Austin: First",
+          "accessed": "2026-12-25",
+          "quote": "Austin: First, debt secured by church property 44,100; other debt 0"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.fumcaustin.org/foundation",
+          "title": "First United Methodist Church of Austin, Foundation for the Future, questions and answers",
+          "accessed": "2026-12-25",
+          "quote": "We estimate project-related debt will be approximately $3 million, though this may vary depending on several factors."
+        }
+      ],
+      "note": "Out of date, so shown as 'at least'. This was the balance at the end of 2024. The church has since used a building loan from the Texas Methodist Foundation. In spring 2026 it expected that loan to reach about 3 million. That is a forecast, not a balance, so it isn't the figure here. No newer balance was found. Republishing terms unclear.",
+      "minimum": true
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "church_website",
+      "query": "https://www.fumcaustin.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Name, address and the sanctuary work confirmed. The site's rules allow readers."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.fumcaustin.org/foundation",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Both building campaigns, the restoration cost and the expected loan."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.fumcaustin.org/commitment",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Asks for a 10% rise in 2026 pledges. No dollar total."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.fumcaustin.org/monthly-mission-emphasis",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Names the monthly causes. No amounts."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.fumcaustin.org/admin-board",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Links board packets for 2025 and 2026. The files are on media.thechurchcoassets.com, whose robots file bars ClaudeBot by name. Not opened."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.fumcaustin.org/commitment (Narrative Budget 2025)",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Same file service. The church's newsletter links a copy at a second address. It was left alone because it is the same document."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "Sanctuary Building Construction Update, 2024 (files.constantcontact.com)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The church's own slides: planned 2024 spending of 2,410,713, and 4,024,927 received for the first campaign by April 30, 2024."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://riotexas.org/s/2025-Rio-TX-Journal-Web-Updated.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024 figures for Austin: First on journal pages J-58, J-68, J-71, J-74, J-77, J-81, J-84 and J-87. All sums checked."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "riotexas.org 2026 finance report",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Regional totals only, nothing by church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "umdata.org",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Its terms bar automated reading. Not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search (owner: First United Methodist Church)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Four parcels are this church's. Two others belong to First United Methodist Church of Pflugerville."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Its robots file bars Claude's readers. Not opened. Left as a person's to-do."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "City of Austin Issued Construction Permits, 1201 and 1300 Lavaca St",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Permits from 1997 to 2026."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2023014451",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Exterior renovation, estimated 4,000,000, April 2023 to November 2025."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2020018872",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Family Life Center kitchen, estimated 500,000, 2020."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6813815",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Sanctuary restrooms, estimated 100,000, 2016."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB2807865",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Wesley Hall renovation, estimated 120,000, 2012."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/741152611",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Listed as a church, with no tax returns. That is normal for a church."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/741713562",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Looks like the church's endowment fund, at the same address. No tax returns shown."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (First United Methodist)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch First United Methodist Church Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No listing."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: First United Methodist Church Austin sanctuary restoration cost, loan, sale",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No news story with money figures for this church."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: First United Methodist Church Austin audio video lighting",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing about this church. The closest story is about a church of the same name in Waxahachie."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "Aircraft registry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not searched. Its page says that using it means agreeing to monitoring."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report. 2024 income, spending, savings and debt come from the church's statistics in the Rio Texas Conference journal, land value from the county, and the campaigns from the church's website."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: repaid work expenses are out of staff pay. Rechecked in the conference journal."
+    }
+  ],
+  "last_updated": "2026-12-26",
+  "campaigns": [
+    {
+      "name": "Foundation for the Future",
+      "goal": 4000000,
+      "period": "Started spring 2026. Gifts are spread over three years.",
+      "raised": {
+        "status": "blocked",
+        "blocked_url": "https://www.fumcaustin.org/admin-board",
+        "note": "Stopped: no result was found on the pages an AI may read. The 2026 board packets may have it, and a person can open them."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.fumcaustin.org/foundation",
+          "title": "First United Methodist Church of Austin, Foundation for the Future",
+          "accessed": "2026-12-25",
+          "quote": "seeks to raise $4 million to eliminate debt and enable limited interior renovation"
+        }
+      ]
+    },
+    {
+      "name": "Grace for Generations",
+      "goal": 5000000,
+      "period": "Ended about spring 2026",
+      "raised": {
+        "status": "self_reported",
+        "value": 6400000,
+        "year": 2026,
+        "period": "As of about spring 2026",
+        "sources": [
+          {
+            "type": "church_website",
+            "url": "https://www.fumcaustin.org/foundation",
+            "title": "First United Methodist Church of Austin, Foundation for the Future, questions and answers",
+            "accessed": "2026-12-25",
+            "quote": "To date, we have raised $6.8 million, with approximately $400,000 in pledges remaining to be paid."
+          }
+        ],
+        "note": "Worked out: 6.8 million raised, counting pledges, minus about 400,000 not yet paid. Both are the church's rounded figures. It had received 4,024,927 by April 30, 2024. Republishing terms unclear."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.fumcaustin.org/foundation",
+          "title": "First United Methodist Church of Austin, Foundation for the Future",
+          "accessed": "2026-12-25",
+          "quote": "The initial Grace for Generations campaign fundraising goal was $5 million."
+        }
+      ]
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2023-067290%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2023-067290 BP",
+        "accessed": "2026-12-25",
+        "quote": "Exterior remodel existing building. Replace roof Repair and replace various facade elements to match existing"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=1997-015874%20BP",
+        "title": "City of Austin, Issued Construction Permits, 1997-015874 BP",
+        "accessed": "2026-12-25",
+        "quote": "total_job_valuation 2800000"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2000-007448%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2000-007448 BP",
+        "accessed": "2026-12-25",
+        "quote": "total_job_valuation 2084000"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2001-017646%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2001-017646 BP",
+        "accessed": "2026-12-25",
+        "quote": "total_job_valuation 1083000"
+      }
+    ],
+    "note": "Values declared to the city, not final costs. The 2023 permit lists no value and shows as expired. The state's filing for that work estimates 4,000,000. Left out: small equipment swaps and trade permits.",
+    "items": [
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2023-067290 BP",
+        "issued": "2023-06-15",
+        "work": "Sanctuary: new roof, outside walls and columns repaired",
+        "main": true
+      },
+      {
+        "address": "1300 Lavaca St, Austin, TX 78701",
+        "permit": "2020-136875 BP",
+        "issued": "2020-09-14",
+        "work": "Family Life Center: kitchen remodel"
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2018-170632 BP",
+        "issued": "2018-09-27",
+        "work": "New roof covering"
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2018-068403 BP",
+        "issued": "2018-04-13",
+        "work": "Heating and cooling equipment replaced"
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2016-051100 BP",
+        "issued": "2016-05-12",
+        "work": "Accessible restroom"
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2012-017725 BP",
+        "issued": "2012-04-27",
+        "work": "Interior remodel"
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2001-017646 BP",
+        "issued": "2001-05-14",
+        "work": "New classrooms, and heating and cooling replaced",
+        "job_value": 1083000
+      },
+      {
+        "address": "1201 Lavaca St, Austin, TX 78701",
+        "permit": "2000-007448 BP",
+        "issued": "2000-12-11",
+        "work": "Education building remodel",
+        "job_value": 2084000
+      },
+      {
+        "address": "1300 Lavaca St, Austin, TX 78701",
+        "permit": "1997-015874 BP",
+        "issued": "1997-07-16",
+        "work": "Family Life Center: walls repaired, slab replaced, building rebuilt",
+        "job_value": 2800000,
+        "main": true
+      }
+    ]
+  },
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.fumcaustin.org/admin-board",
+      "finds": "What the church owes on its building loan now, and how the new campaign is going",
+      "steps": "Open the newest 2026 packet. Find the finance report, then the loan and Foundation for the Future lines.",
+      "write_down": "Loan balance and its date; campaign pledged and received; the link",
+      "why": "Person only: the file service turns Claude's readers away.",
+      "minutes": 6
+    },
+    {
+      "field": "facilities_costs",
+      "url": "https://www.fumcaustin.org/commitment",
+      "finds": "What the church spends on its building, missions and helping people",
+      "steps": "Open the Narrative Budget. Find the building, missions and outreach lines.",
+      "write_down": "The year, each line's amount, and whether it is planned or actually spent",
+      "why": "Person only: the file service turns Claude's readers away.",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.fumcaustin.org/foundation",
+      "finds": "The planned cost of new sound and video equipment",
+      "steps": "Open the Detail Brochure and Priorities at a Glance. Look for audiovisual costs.",
+      "write_down": "The amount, and whether it is planned or already spent",
+      "why": "Person only: the file service turns Claude's readers away.",
+      "minutes": 4
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "The church's building loans",
+      "steps": "Open the real property search. Type FIRST UNITED METHODIST CHURCH OF AUSTIN, set dates from 2023 to today, and look for Deed of Trust and Release.",
+      "write_down": "Each deed of trust: date, lender, amount, and any release date",
+      "why": "Person only: the county's site turns AI readers away.",
+      "minutes": 6
+    }
+  ]
+}

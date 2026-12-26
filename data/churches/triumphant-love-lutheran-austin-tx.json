@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0",
+  "slug": "triumphant-love-lutheran-austin-tx",
+  "church": {
+    "name": "Triumphant Love Lutheran Church",
+    "denomination": "Evangelical Lutheran Church in America (ELCA), Southwestern Texas Synod",
+    "street_address": "9508 Great Hills Trail",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.3945,
+      "lng": -97.7559
+    },
+    "website": "https://tllc.org/",
+    "ein": "74-1929189",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "no_public_source",
+      "note": "The church posts no annual report, budget or audit. Its Church Administration page shows nothing to visitors. It files no Form 990, and its synod publishes totals for the whole synod only."
+    },
+    "contributions": {
+      "status": "sourced",
+      "value": 27500,
+      "year": 2025,
+      "period": "2025, one foundation's grants only",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202612669349300236/IRS990ScheduleI",
+          "title": "Thrivent Charitable Impact & Investing, Form 990 for 2025, Schedule I, line 661",
+          "accessed": "2026-12-25",
+          "quote": "TRIUMPHANT LOVE LUTHERAN CHURCH 9508 GREAT HILLS TRL AUSTIN, TX 78759 74-1929189 501(C)(3) 27,500 GENERAL SUPPORT"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202512589349301891/IRS990ScheduleI",
+          "title": "Thrivent Charitable Impact & Investing, Form 990 for 2024, Schedule I, line 1063",
+          "accessed": "2026-12-25",
+          "quote": "TRIUMPHANT LOVE LUTHERAN CHURCH 9508 GREAT HILLS TRL AUSTIN, TX 78759 74-1929189 501C3 14,300 GENERAL SUPPORT"
+        }
+      ],
+      "note": "A small part of giving, not the total. It's only what one Lutheran charity sent the church in 2025. The same charity sent 14,300 in 2024. Grants like this are often donors' own gifts sent through a fund. The church publishes no giving total."
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "The church runs a preschool that charges tuition and rents out rooms, but it posts no totals for either."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://tllc.org/2026-endowment-ministry-grant-report/",
+          "title": "2026 Endowment Ministry Grant Report",
+          "accessed": "2026-12-25",
+          "quote": "The outcome was the award of grants and scholarships totaling $47,276!"
+        }
+      ],
+      "note": "No total for giving outside the church is published. Its endowment awarded 47,276 in 2026, but that covers grants and scholarships together, part of it for the church's own preschool, with no split. Anything given from the regular budget isn't published. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "Several mission partners are named on the church's site, but no amounts."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "No yearly total for direct help to people in need."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "Food pantry, housing move-in and other outreach work is described, with no costs."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The 2026 endowment report names 11 groups, among them Caritas, Mariposa and Austin City Lutherans, but gives one total that also covers seminary scholarships. The total is in the Given back note."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The Southwestern Texas Synod's 2024 and 2025 reports and 2026 meeting minutes give mission support for the whole synod, not per church. No public per-church figures from the ELCA were found."
+    },
+    "expenses_total": {
+      "status": "no_public_source",
+      "note": "The church posts no annual report, budget or audit, and files no Form 990."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "The site lists 17 staff positions, with no pay totals."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "No figures for utilities, insurance or upkeep. Permits show lighting, cooling and elevator work, mostly without costs."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. A 2021 post says gifts would cover new sanctuary lighting and that a sound upgrade was planned, with no price. City permits list no sound or video work."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 105000,
+      "year": 2021,
+      "period": "As of May 26, 2021",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://tllc.org/tllc-building-remodel-status/",
+          "title": "TLLC Building Remodel Status, May 26, 2021",
+          "accessed": "2026-12-25",
+          "quote": "Cost of Water Remediation Already Paid by Insurance: $105,000"
+        }
+      ],
+      "note": "Older figure, and paid by insurance: the cleanup after the February 2021 winter storm. The rebuild that followed isn't included. The church expected 485,000 from insurance and hadn't settled what members would add. No final cost was found. Republishing terms unclear."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 4888826,
+      "year": 2026,
+      "minimum": true,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/154712/2026",
+          "title": "Travis Central Appraisal District, property 154712, 2026 (certified)",
+          "accessed": "2026-12-25",
+          "quote": "Total Land 2,509,056; Total Improvement 0; Market 2,509,056"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/424086/2026",
+          "title": "Travis Central Appraisal District, property 424086, 2026 (certified)",
+          "accessed": "2026-12-25",
+          "quote": "Total Improvement 0; Market 2,379,770"
+        }
+      ],
+      "note": "County market value, land only. Added up: 2,509,056 for the church site (7.2 acres) + 2,379,770 for vacant land at 9300 (6.829 acres). Shown as 'at least' because the county lists the buildings at 0, which is common for tax-exempt churches here."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/154712/2026",
+          "title": "Travis Central Appraisal District, property 154712, 2026 (certified)",
+          "accessed": "2026-12-25",
+          "quote": "9508 Great Hills Trl; TRT 4 GREAT HILLS COMMERCIAL 1"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/424086/2026",
+          "title": "Travis Central Appraisal District, property 424086, 2026 (certified)",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Found by owner name: the church site at 9508 Great Hills Trail and vacant land at 9300, bought in 1996. Land held under another name wouldn't show."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 50000,
+      "year": 2026,
+      "period": "As of January 2026",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://tllc.org/tllc-children-youth-family-ministry-establishes-new-opportunity-fund/",
+          "title": "Children, Youth, & Family Ministry new opportunity fund, January 21, 2026",
+          "accessed": "2026-12-25",
+          "quote": "The Youth Team started this fund out with 50k from our fundraising account"
+        },
+        {
+          "type": "church_website",
+          "url": "https://tllc.org/endowment/",
+          "title": "TLLC Endowment",
+          "accessed": "2026-12-25",
+          "quote": "Up to 5% of the Endowment is made available for grants each year"
+        }
+      ],
+      "note": "One youth fund only. The church also has an endowment whose size isn't published, so the real total is probably much higher. As a rough guide, not a reported figure: 47,276 in 2026 grants at a 5% limit would mean about 945,000 or more. No bank balances are published. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.tccsearch.org/",
+      "note": "Not settled, though nothing points to a loan. The church's post of September 4, 2025 invites members to burn the mortgage and give thanks for \"the retirement of our multi-million dollar building debt\". That is one sign, about one loan, and it takes two to show no debt. A loan taken since then can't be ruled out. County loan records weren't read: the county's deed site turns AI readers away."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Safety and security window film",
+      "goal": 12000,
+      "period": "Not stated",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://tllc.org/give/designatedgiving/",
+          "title": "TLLC designated giving",
+          "accessed": "2026-12-25",
+          "quote": "Cost – $12,000"
+        }
+      ]
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?$where=original_address1%20like%20%279508%20GREAT%20HILLS%25%27&$order=issue_date%20DESC",
+        "title": "City of Austin, issued construction permits",
+        "accessed": "2026-12-25",
+        "quote": "2005-011880 BP; 2500000; Addition To Existing Sanctuary Admin Building"
+      }
+    ],
+    "note": "Job values are what was declared on the permit, not the final cost. No permit was found for the 2021 rebuild.",
+    "items": [
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2005-011880 BP",
+        "issued": "2005-09-06",
+        "work": "Addition to the sanctuary and office building",
+        "job_value": 2500000,
+        "main": true
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "1997-003422 BP",
+        "issued": "1997-06-12",
+        "work": "Church expansion",
+        "job_value": 1600000,
+        "main": true
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "1986-004770 BP",
+        "issued": "1986-09-10",
+        "work": "Addition to the church",
+        "job_value": 140000,
+        "main": true
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "1980-004400 BP",
+        "issued": "1980-07-15",
+        "work": "One-story church building",
+        "main": true
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2005-003461 BP",
+        "issued": "2005-08-08",
+        "work": "Move and remodel a portable building",
+        "job_value": 49500
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2005-016569 BP",
+        "issued": "2005-06-22",
+        "work": "Demolish a building"
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2018-197832 EP",
+        "issued": "2018-11-16",
+        "work": "Interior lighting replacement"
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2018-103197 MP",
+        "issued": "2018-06-19",
+        "work": "Air conditioner replacement"
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "2013-061084 EP",
+        "issued": "2013-06-12",
+        "work": "Interior lighting replacement"
+      },
+      {
+        "address": "9508 Great Hills Trail",
+        "permit": "1998-007265 EP",
+        "issued": "1998-03-24",
+        "work": "Elevator electrical work",
+        "job_value": 1428
+      }
+    ]
+  },
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "Whether the church has a loan newer than the one it paid off in 2025",
+      "steps": "Search the county's official records for TRIUMPHANT LOVE as a name. Look for a release of the old building loan around 2025 and any deed of trust after it.",
+      "write_down": "Date, document type and amount, if shown.",
+      "why": "Person only: the county's deed site turns AI readers away.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/channel/UCJMgOIOeMIj2-6YqkORSjlA",
+      "finds": "Sound, video and lighting gear in the sanctuary",
+      "steps": "Open a recent service and look at the screens, cameras, lights and sound desk.",
+      "write_down": "What you can see and the video's date. Don't guess prices.",
+      "why": "Person only: YouTube bars AI readers.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Checked first: this church isn't on the site yet."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=triumphant love&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One match, EIN 74-1929189."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/741929189",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Tax exempt since 1988. No Form 990 data: churches don't have to file one."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/ robots file, page list and post list",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Reading allowed. No annual report, budget, audit or council minutes listed."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/members/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The Church Administration part shows nothing to visitors."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/news/, two newest pages",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Grant reports, mortgage payoff and youth fund."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/endowment/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "5% yearly limit on grants. No balance."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/category/endowment/annual-grant-reports/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Yearly totals: 47,276 (2026) and 42,000 (2025) used here."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/tllc-building-remodel-status/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2021 storm damage costs. No final total in later posts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/give/designatedgiving/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One priced project: safety window film, 12,000."
+    },
+    {
+      "source_type": "church_website",
+      "query": "2027 pledge form linked from the church's give page",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "No campaign goal. Says building gifts are for future projects."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/leadership-and-staff/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "17 staff positions, no pay figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://tllc.org/building-rental/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Rooms are rented. No income total."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 annual report PDF (All Saints Presbyterian)",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Came up in a search for this church, but it belongs to All Saints Presbyterian Church. Not used."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Travis Central Appraisal District: owner Triumphant Love",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Two parcels, both tax-exempt."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Its robots rules bar AI readers by name. Not opened."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Austin issued permits: 9508 GREAT HILLS",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Voided permits left out. No permit found for the 2021 rebuild."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Texas TABS projects: 9508 Great Hills",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No entries."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202612669349300236/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Thrivent Charitable's 2025 grant list: 27,500 to this church. Address and EIN match."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202512589349301891/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Thrivent Charitable's 2024 grant list: 14,300."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533219349319483/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Austin Community Foundation, 2024: church not listed. Grants over 5,000 only."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Southwestern Texas Synod 2026 assembly minutes",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Synod totals only."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Southwestern Texas Synod Bulletins of Reports, 2024 and 2025",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Mission support for the whole synod only. The last sixth of each file wasn't read."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "ELCA per-church trend reports",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No public version found."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: Triumphant",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search for a MinistryWatch profile",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "None shown. The site itself turns AI readers away, so it wasn't opened."
+    },
+    {
+      "source_type": "news",
+      "query": "Church name with budget, debt, building, lawsuit, 2020 to 2026",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No news on its finances."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Church name with sound, video and lighting installers",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing found."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "FAA aircraft registry, owner name",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not searched: its notice says using the site means agreeing to monitoring."
+    }
+  ],
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report: 6 of 18 figures. Land, one foundation's gifts, storm cleanup, a youth fund and the paid-off mortgage. The church posts no budget or annual report."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: debt is open again, because only one post says the building loan was paid off."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

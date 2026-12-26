@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "slug": "hyde-park-baptist-church-austin-tx",
+  "church": {
+    "name": "Hyde Park Church (Hyde Park Baptist Church)",
+    "legal_name": "Hyde Park Baptist Church",
+    "denomination": "Southern Baptist (Southern Baptists of Texas Convention and Texas Baptists)",
+    "street_address": "3901 Speedway",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.301902,
+      "lng": -97.73263
+    },
+    "website": "https://www.hpcaustin.org/",
+    "ein": "74-1200136",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. One part is known: a 2025 grant from its foundation, under other income."
+    },
+    "contributions": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. Austin Community Foundation's 2024 list of grants over 5,000 doesn't name this church."
+    },
+    "other_income": {
+      "status": "sourced",
+      "value": 401904,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/organizations/742431052/202621279349303567/IRS990ScheduleR",
+          "title": "Hyde Park Baptist Foundation, Form 990 for 2025, Schedule R, Part V",
+          "accessed": "2026-12-25",
+          "quote": "Hyde Park Baptist Church b 401,904"
+        }
+      ],
+      "note": "One grant only, from the church's own related foundation, so 'at least'. Line type b means a gift or grant to a related organization. The return names the church with its address and tax number. The foundation gave 3,029 in grants in 2024, so 2025 is not a usual year. School, preschool and counseling fees, rent and investment income aren't published. The foundation is a separate nonprofit that supports the church. The return is a public record."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. Its outreach page describes a weekly food pantry and courses, with no amounts."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. No amount was found."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. No amount was found."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. Its outreach page describes a weekly food pantry run with the Central Texas Food Bank, with no cost or volume."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. The school's site says the church gave it the Christian Life Center building at the Quarries, with no date or value. The county still listed the church as owner of the Quarries church building in 2026."
+    },
+    "denominational_giving": {
+      "status": "sourced",
+      "value": 1234.13,
+      "year": 2025,
+      "period": "2025, as labeled by the report",
+      "minimum": true,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://cdn.txb.press/txbpress/files/2026/Church-Giving-Report-2025.xlsx",
+          "title": "Texas Baptists, Church Giving Report 2025, row 93",
+          "accessed": "2026-12-25",
+          "quote": "Austin 22200 Hyde Park Baptist Church ... SBC CP $1,234.13 ... Total Gifts $1,234.13"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://www.texasbaptists.org/give/budgets-and-reports",
+          "title": "Texas Baptists, Budgets and Reports (links the giving report)",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Only what Texas Baptists recorded, all of it passed to the national Southern Baptist shared fund. Shown as 'at least' because the church also belongs to the Southern Baptists of Texas Convention, which lists member churches but doesn't publish what each one gives. Money sent straight to national mission boards or the local association may not be in it either. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. No spending total was found."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. No pay total was found."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "Stopped: the church's older site, hpbc.org, is still up and its robots rules bar all automated readers (\"Disallow: /\"), so an AI can't read it. A person can. The new site, hpcaustin.org, shows no money figures. The church files no public tax return and is no longer listed by ECFA. No yearly cost for utilities, insurance or upkeep was found."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.hpcaustin.org/livestream/",
+      "note": "No installer story, job post or price names the church's sound, lighting or video gear. The 11:00 service is streamed. Counting equipment from the videos is left to a person, because the past services are on YouTube and Facebook, which bar automated reading."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "No actual cost was found, and the church's older site bars automated readers. State filings give estimates made before the work: 4,100,000 to restore a freeze-damaged basement at 3901 Speedway (July 2022 to July 2023, filing closed), and 3,500,000 to turn the Christian Life Center at the Quarries into a middle school (July 2026 to August 2027, church named as owner). A 250,000 renovation in 2023 is filed under the school. An estimate isn't money spent, so none is entered. A 1999 news story describes an 18 million expansion plan, too old to use here."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 90478358,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/214782/2026",
+          "title": "Travis Central Appraisal District, property 214782 (main block), 2026",
+          "accessed": "2026-12-25",
+          "quote": "Market 53,898,884"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/821251/2026",
+          "title": "Travis Central Appraisal District, property 821251 (Quarries church building), 2026",
+          "accessed": "2026-12-25",
+          "quote": "Market 10,587,123"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District, owner search \"Hyde Park Baptist\", 2026",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "County market value for 2026, marked certified, added up over 31 parcels: 73,662,677 around the main campus on Speedway and 16,815,681 at the Quarries on North MoPac. The main block alone is 53,898,884 (47,090,384 buildings, 6,808,500 land). The Quarries total includes 3,734,931 for 42.87 acres held for later use. All of it is tax-exempt. Includes 5 residential parcels. The school uses parts of both campuses. Four more parcels at the Quarries belong to Hyde Park Baptist School Inc and aren't counted. The county treats its records as public domain."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 31,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-search",
+          "title": "Travis Central Appraisal District, owner search \"Hyde Park Baptist\", 2026",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://travis.prodigycad.com/property-detail/788016/2026",
+          "title": "Travis Central Appraisal District, property 788016 (Quarries land), 2026",
+          "accessed": "2026-12-25",
+          "quote": "Market 3,734,931"
+        }
+      ],
+      "note": "20 around the main campus, 5 of them residential, and 11 at the Quarries, where the land is split into condominium units. The county spells the owner's name four ways. Left out: 4 parcels owned by the school's own corporation and 2 accounts for movable property."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://hpbc.org/",
+      "note": "No savings or investments of the church itself were found, and its older site bars automated readers. Its related foundation, a separate nonprofit, had 13,274,147 in assets and 8,302 in debts at the end of 2025. That isn't entered as the church's own. The foundation had also lent 4,995,914 to the school. The federal aircraft list was left to a person, because its page says that using it means consenting to monitoring."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.tccsearch.org/",
+      "note": "Not looked up, which is not the same as no debt. Loans would be in Travis County's deed records, but that site's robots rules turn Claude's readers away by name. The foundation's 2025 tax return shows a 4,995,914 loan to the school, not to the church."
+    }
+  },
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.tccsearch.org/",
+      "finds": "The church's loans and whether they were paid off",
+      "steps": "Open the real property search. Type HYDE PARK BAPTIST CHURCH as the name. Look for Deed of Trust and Release of Lien.",
+      "write_down": "Each deed of trust: date, lender, amount, and any release date",
+      "why": "Person only: the county's site turns AI readers away.",
+      "minutes": 8
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://hpbc.org/",
+      "finds": "A yearly budget or annual report, if the older site has one",
+      "steps": "Open the site and look at Give, About Us and any news or business meeting page. Look for the words budget, annual report or giving.",
+      "write_down": "The page link, the year, and the totals for income, spending, staff and missions",
+      "why": "Person only: the site's rules bar automated readers.",
+      "minutes": 6
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.hpcaustin.org/livestream/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Open the page and tap View on YouTube. Watch part of a recent service. Count cameras, screens, projectors, speakers and moving lights.",
+      "write_down": "The count of each, the date, and any brand names you can read",
+      "why": "Person only: the videos are on YouTube, which bars AI readers.",
+      "minutes": 8
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=1987-001407%20BP",
+        "title": "City of Austin, Issued Construction Permits, 1987-001407 BP",
+        "accessed": "2026-12-25",
+        "quote": "New Sunday School Classroom Bldg; total_job_valuation 3750000"
+      },
+      {
+        "type": "building_permit",
+        "url": "https://data.austintexas.gov/resource/3syk-w9eu.json?permit_number=2004-014493%20BP",
+        "title": "City of Austin, Issued Construction Permits, 2004-014493 BP",
+        "accessed": "2026-12-25",
+        "quote": "New Religious Assembly Building (Multi-Use Building For Hyde Park Baptist Church); 2750000"
+      }
+    ],
+    "note": "Values declared to the city, not final costs. Most permits since 2010 state none. Left out: the school's own work at the Quarries (such as a 2025 gym and classroom building), voided permits, two small jobs from 1981 and 1983, and electrical, plumbing and heating permits.",
+    "items": [
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2025-087215 BP",
+        "issued": "2025-07-14",
+        "work": "Interior demolition, not structural"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2023-086053 BP",
+        "issued": "2023-07-28",
+        "work": "Renovations, including the school entry, offices, workroom and restrooms"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2022-088069 BP",
+        "issued": "2022-06-22",
+        "work": "Replace flood-damaged basement, equipment, offices, restrooms and rooftop equipment"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2021-142719 BP",
+        "issued": "2021-09-21",
+        "work": "New roof covering (permit shown as expired)"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2018-113387 BP",
+        "issued": "2018-07-10",
+        "work": "Replace rooftop cooling tower (permit shown as expired)"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2018-089362 BP",
+        "issued": "2018-05-22",
+        "work": "New roof covering"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2010-052459 BP",
+        "issued": "2010-07-08",
+        "work": "Interior remodel"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2010-057024 BP",
+        "issued": "2010-07-02",
+        "work": "Second-floor restroom remodel"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2010-036555 BP",
+        "issued": "2010-04-30",
+        "work": "Restroom renovations, phase 3"
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2010-022720 BP",
+        "issued": "2010-03-18",
+        "work": "Interior remodel"
+      },
+      {
+        "address": "11400 N MoPac Expy, Austin, TX 78759",
+        "permit": "2009-078911 BP",
+        "issued": "2009-07-17",
+        "work": "Field storage building",
+        "job_value": 59731
+      },
+      {
+        "address": "11400 N MoPac Expy, Austin, TX 78759",
+        "permit": "2004-014493 BP",
+        "issued": "2004-06-25",
+        "work": "New multi-use church building at the Quarries",
+        "job_value": 2750000,
+        "main": true
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2004-003801 BP",
+        "issued": "2004-02-24",
+        "work": "Enclose a courtyard to make an atrium",
+        "job_value": 1000000,
+        "main": true
+      },
+      {
+        "address": "11400 N MoPac Expy, Austin, TX 78759",
+        "permit": "2003-008973 BP",
+        "issued": "2003-01-29",
+        "work": "New storage building",
+        "job_value": 82580
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2002-015832 BP",
+        "issued": "2002-08-06",
+        "work": "Sunday school and nursery remodel",
+        "job_value": 385000
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "2001-009496 BP",
+        "issued": "2001-02-21",
+        "work": "Remodel of sanctuary, fellowship halls and restrooms",
+        "job_value": 1410800
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1998-002818 BP",
+        "issued": "1998-12-02",
+        "work": "Church office remodel",
+        "job_value": 114000
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1997-006810 BP",
+        "issued": "1997-08-01",
+        "work": "Interior remodel",
+        "job_value": 100000
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1991-001224 BP",
+        "issued": "1991-07-26",
+        "work": "New roof covering",
+        "job_value": 22000
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1987-001407 BP",
+        "issued": "1987-07-10",
+        "work": "New Sunday school classroom building",
+        "job_value": 3750000,
+        "main": true
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1983-020499 BP",
+        "issued": "1983-02-22",
+        "work": "Remodel of existing community building",
+        "job_value": 30000
+      },
+      {
+        "address": "3901 Speedway, Austin, TX 78751",
+        "permit": "1982-004760 BP",
+        "issued": "1982-12-07",
+        "work": "Three-story steel and concrete addition",
+        "job_value": 628000,
+        "main": true
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Hyde%20Park%20Baptist&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The church isn't listed. Its foundation (EIN 74-2431052) and school (EIN 26-3035253) are."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/organizations/742431052/202621279349303567/full",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Foundation's 2025 return, filed May 2026: income 999,309, grants 401,904, assets 13,274,147. No Schedule I grant list."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/organizations/742431052/202621279349303567/IRS990ScheduleR",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Names the church (EIN 74-1200136, 3901 Speedway), its schools, child development center and counseling center. Grant to the church 401,904. Loan to the schools 4,995,914."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/263035253",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Hyde Park Baptist Schools: returns only for 2008 to 2010. Not used, since the school is a separate corporation and the figures are old."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/741200136",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The church's own number: the page didn't open."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533219349319483/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Austin Community Foundation 2024, grants over 5,000. Searched for Hyde and for the church's number. No line."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://cdn.txb.press/txbpress/files/2026/Church-Giving-Report-2025.xlsx",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Texas Baptists giving report for 2025, read in a spreadsheet viewer. One row for this church, total 1,234.13. No terms seen."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Southern Baptists of Texas Convention, 2025 Annual",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Directory lists the church at 3901 Speedway as a dual member with Texas Baptists. It has no money figures by church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Travis Central Appraisal District: owner Hyde Park Baptist",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "31 real parcels owned by the church under four spellings, 4 by the school, 2 movable property accounts. Each church parcel's 2026 page was read. The site says it isn't for bulk copying."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.tccsearch.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: its robots rules bar several AI readers by name, Claude's included."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://data.austintexas.gov/resource/3syk-w9eu.json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City of Austin permits at 3901 and 3810 Speedway and 11400 N MoPac. Free public data."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2022017448",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Basement freeze restoration, estimated cost 4,100,000, filing closed."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026015843",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Christian Life Center turned into a middle school, estimated cost 3,500,000, July 2026 to August 2027."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023021103",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2023 renovations at 3901 Speedway, estimated cost 250,000, filed under the school."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hpcaustin.org/ (give, about, riseup, community-outreach, internationalministries, livestream, careers, weekday-preschool)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Robots rules allow reading. No budget, income, debt or giving totals. The RISE UP! page and its prayer guide mention no goal or amount. No terms page seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://hpbc.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: robots rules say \"User-agent: * Disallow: /\". Only the rules file was opened."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hpaustin.org/ (school)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Describes the church's gift of the Christian Life Center building for a middle school. No amount for the school's campaign."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: Hyde Park",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Not a member now. Its former profile said it joined in October 2013 and gave no dollar amounts."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch Hyde Park Baptist Church Austin",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not searched: its page says that using it means consenting to monitoring. Left to a person."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: Hyde Park Baptist Church Austin budget, debt, lawsuit, capital campaign",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Austin Chronicle stories from 1999 to 2004 on an 18 million expansion plan and a 5 million garage. Too old to use. Nothing recent on money."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: Hyde Park Baptist Austin audio, video, lighting",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Results were about other churches."
+    },
+    {
+      "source_type": "job_posting",
+      "query": "https://www.hpcaustin.org/careers/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No pay or equipment details."
+    },
+    {
+      "source_type": "other",
+      "query": "US Census geocoder, 3901 Speedway",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map location."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First report. Land and building value and parcel count come from the county, one grant from the church's foundation's tax return, and gifts to the denomination from Texas Baptists. No income, spending, pay or debt total was found."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

@@ -1,0 +1,741 @@
+{
+  "schema_version": "1.0",
+  "slug": "united-church-of-ludlow-vt",
+  "church": {
+    "name": "United Church of Ludlow",
+    "legal_name": "United Church of Ludlow",
+    "denomination": "United Church of Christ and United Methodist Church",
+    "street_address": "48 Pleasant Street, Ludlow, VT 05149",
+    "city": "Ludlow",
+    "region": "VT",
+    "country": "US",
+    "location": {
+      "lat": 43.395037,
+      "lng": -72.69674
+    },
+    "website": "https://www.unitedchurch.us/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 133090,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "Estimates of Giving 70,013; Other Genl Fund Offerings 16,535; TOTAL INCOME: 91,618"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "One Great Hour of Sharing 610; Disaster Kits 3,000; World Hunger Dinner 3,212; Bequests 9,350; Discretionary Fund 11,855; Building Fund 22,639; Ring Out Love 9,250"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "Building Fund interest earnings ($4,294), and Magris talc mining royalties ... 2025 ($9,350)"
+        }
+      ],
+      "note": "Gifts 108,164 + other income 24,926. The church's own total, 91,618, is its general fund only; this adds money that went straight into its other funds. Left out: 33,163 that its investment fund grew by, because the report doesn't split dividends from gains; moves between its own funds; 3,160 of expense credits; and 1,000 in memorial gifts that the report shows going in and out without saying where. Shown as 'at least' for those reasons. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 108164,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "Estimates of Giving 70,013; Other Genl Fund Offerings 16,535"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "One Great Hour of Sharing 610; Strengthen the Church 151; Neighbors in Need 365; Christmas Fund 925; Discretionary Fund 11,855; Flower Fund 315; Ring Out Love 9,250"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "$2,455.10 Excess Income/Expenses from 2024 was transferred to Discretionary Fund ($855.10) and 2025 Budget Heating Oil Budget Line ($1,600)"
+        }
+      ],
+      "note": "General fund gifts 86,548 + national church offerings 2,051 + aid fund 10,000 + flowers 315 + capital campaign 9,250 = 108,164. The aid fund took in 11,855; 1,000 of that came from the church's own budget and 855 from its 2024 surplus, so 10,000 is counted as gifts. Shown as 'at least' because 1,000 in memorial gifts is left out: the report doesn't say where they went. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 24926,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "CHURCH USAGE 1,100; INTEREST 3,970"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "Building Fund interest earnings ($4,294), and Magris talc mining royalties from the bequest ... 2025 ($9,350)"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "Disaster Kits 3,000; World Hunger Dinner 3,212; Parsonage Sale Fund 33,163"
+        }
+      ],
+      "note": "Building use 1,100 + interest 8,264 (3,970 + 4,294) + talc mining royalties left to the church in a will 9,350 + a grant from the church's state conference for flood supplies 3,000 + a fundraising dinner 3,212 = 24,926. The church shared the dinner's proceeds with the Ludlow Rotary, which got 1,318.50. Shown as 'at least' because the investment fund grew by 33,163 and the report doesn't say how much of that was dividends. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 21795.5,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 15",
+          "accessed": "2026-12-25",
+          "quote": "total Missions Outreach amounted to $10,302 or 11.2% of our annual budget in 2025"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "$7,625 was distributed from the Discretionary Fund for individuals and families in need, $3,200 was distributed as part of our tithe ... $1,839.50 ... World Hunger Dinner"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "Disaster Kits: Receipts 3,000; Disbursements 4,131"
+        }
+      ],
+      "note": "Added up from the four parts below: 6,439.50 + 7,625 + 4,131 + 3,600. It matches the church's own lines: its outreach total of 10,302, less 4,171 sent to its denominations, plus 7,625 in aid, 3,200 from its capital campaign, 1,839.50 from a hunger dinner, and 3,000 of flood supplies paid for by a grant it received. The Rotary's 1,318.50 share of the dinner isn't counted. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 6439.5,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 12",
+          "accessed": "2026-12-25",
+          "quote": "World Central Kitchen with a donation of $950.00 and $950.00 to Action Against Hunger; World Central Kitchen $550.00; Action Against Hunger $550.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 12 and 13",
+          "accessed": "2026-12-25",
+          "quote": "The church's portion of the profits, $1,839.50 was divided equally between World Central Kitchen and Action Against Hunger"
+        }
+      ],
+      "note": "Overseas relief and one mission trip: World Central Kitchen and Action Against Hunger 4,839.50 together, a children's home overseas 1,500, and another church's youth service trip 100. No individual missionaries are listed. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 7625,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "$7,625 was distributed from the Discretionary Fund for individuals and families in need"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "Discretionary Fund: Receipts 11,855; Disbursements 7,632"
+        }
+      ],
+      "note": "Paid from the church's Discretionary Fund. Its fund table shows 7,632 going out, 7 more, with no reason given. In 2024 the fund paid out 685. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 4131,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "Disaster Kits: Beg. Balance 1,625; Receipts 3,000; Disbursements 4,131; End Balance 494"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 12",
+          "accessed": "2026-12-25",
+          "quote": "Over 30 flood buckets, fans, sump pumps, shovels, and hygiene kits ... were purchased and stored at the church"
+        }
+      ],
+      "note": "Flood clean-up supplies the church bought and stores, to be given out anywhere in Vermont after a disaster. 3,000 of it came from a grant from its state conference; the church counts only the other 1,131 in its own outreach total. The building also hosts community groups, with no cost given. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 3600,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 12",
+          "accessed": "2026-12-25",
+          "quote": "Black River Good Neighbors which received $1,500.00; Black River Good Neighbors $1,000.00; Vermont Foodbank $1,000.00; UCC Open and Affirming Coalition $100.00"
+        }
+      ],
+      "note": "Black River Good Neighbors, a local food shelf and thrift store, 2,500 + Vermont Foodbank 1,000 + the UCC Open and Affirming Coalition 100. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 4171,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "Methodist Apportionment 250; UCC Per Cap 870; UCC Wider Mission 1,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "UCC BENEVOLENCES: One Great Hour of Sharing 610; Strengthen the Church 151; Neighbors in Need 365; Christmas Fund 925"
+        }
+      ],
+      "note": "United Church of Christ dues and mission support 1,870 + four of its national offerings 2,051 + United Methodist share 250 = 4,171. The church belongs to both. It lists all of this inside its own outreach total; here it is counted only on this line. Part of the national offerings goes on to relief work. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 155123,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 18",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL EXPENDITURES 88,838"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "Disbursements: Disaster Kits 4,131; World Hunger Dinner 3,212; Discretionary Fund 7,632; Flower Fund 77; Building Fund 45,382; Ring Out Love 3,200"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 19",
+          "accessed": "2026-12-25",
+          "quote": "TOTAL ASSETS 492,818; 503,947; 11,130"
+        }
+      ],
+      "note": "General fund 88,838, less 1,000 moved to the aid fund, plus 1,600 of heating oil paid from the 2024 surplus = 89,438. Plus building fund 45,382, aid 7,632, flood supplies 4,131, campaign gifts 3,200, dinner proceeds 3,212, national offerings 2,051 and flowers 77 = 155,123. The church's own total, 88,838, is its general fund only. Without the building projects it is 109,741. Income less this figure, plus 33,163 of investment growth, equals the 11,130 rise in the church's assets. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 43831,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "PAYROLL & BENEFITS: Conference Costs 154; Education 686; Travel Allowance 265; Staff Relations 500; Supply Pastor 1,600; Supply Pastor, mileage 261"
+        }
+      ],
+      "note": "The church's payroll and benefits lines come to 47,297. Taken out: 1,600 for guest preachers and 1,866 of travel, training, mileage and staff relations. What's left covers pay, housing, pension and social security costs, plus the organist, office and cleaning help. The organist is paid as a contractor. Total only. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 29258,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 17",
+          "accessed": "2026-12-25",
+          "quote": "INSURANCE 14,553"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 18",
+          "accessed": "2026-12-25",
+          "quote": "REPAIRS & MAINTENANCE 3,990; Total Church Utilities: 9,115"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 20",
+          "accessed": "2026-12-25",
+          "quote": "transferred to ... 2025 Budget Heating Oil Budget Line ($1,600)"
+        }
+      ],
+      "note": "Insurance 14,553 + utilities 9,115 (phone included) + repairs 3,990 + 1,600 of heating oil paid from the 2024 surplus = 29,258. Cleaning help is in Staff pay. Snow plowing and mowing were donated. New furnaces and painting, 45,382, are in Building projects. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 7620,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2025_ucl_annual_report.pdf",
+          "title": "2025 annual report (covers 2024), printed page 21",
+          "accessed": "2026-12-25",
+          "quote": "Sanctuary Sound System $ 7,620"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2025_ucl_annual_report.pdf",
+          "title": "2025 annual report (covers 2024), printed page 5",
+          "accessed": "2026-12-25",
+          "quote": "contract with AV Innovations to replace our audio system ... at a cost of $7,218.50. The project will include a new amplifier, wireless microphones, new speakers, a Bluetooth music receiver"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 21",
+          "accessed": "2026-12-25",
+          "quote": "Sanctuary Sound System: 7,620; Change -; 7,620"
+        }
+      ],
+      "note": "What the church paid for a new sanctuary sound system in 2024, from its capital campaign. The approved contract was 7,218.50. Shown as 'at least' because the church also films services and runs them on Zoom, and gives no cost for that equipment. A local TV station edits and airs the recordings. Republishing terms unclear.",
+      "period": "Calendar year 2024",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 45382,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "significant expenditures, $45,382, were made from the Building Fund in 2025"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 10",
+          "accessed": "2026-12-25",
+          "quote": "Replacement of the two furnaces ... painting of all the exterior trim ... replacement of the hot water heater ... Installed hand rails"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.unitedchurch.us/minutes/united-church-of-ludlow-executive-board-meeting-wednesday-may-14-2025",
+          "title": "Executive Board minutes, May 14, 2025",
+          "accessed": "2026-12-25",
+          "quote": "engage Irving Energy to repair the furnace at a cost of $19,004"
+        }
+      ],
+      "note": "Two new propane furnaces, exterior trim painting, a new water heater and altar handrails. The board had approved about 19,000 for the furnaces and up to 20,000 for the painting. In 2024 the church spent 25,000 repairing its bell. Its campaign had paid nothing yet for stonework on the back entrance by the end of 2025. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 1017500,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=OWNER1%3D%27UNITED+CHURCH+OF+LUDLOW%27&outFields=TOWN,OWNER1,E911ADDR,PARCID,GLYEAR,ACRESGL,LAND_LV,IMPRV_LV,REAL_FLV&returnGeometry=false&f=html",
+          "title": "State of Vermont parcel data with the 2025 Grand List, parcel 230456, Ludlow",
+          "accessed": "2026-12-25",
+          "quote": "OWNER1: UNITED CHURCH OF LUDLOW; E911ADDR: 48 PLEASANT STREET; GLYEAR: 2025; LAND_LV: 74100; IMPRV_LV: 943400; REAL_FLV: 1017500"
+        }
+      ],
+      "note": "The 2025 listed value: building 943,400 and land 74,100, on 0.41 acres. Tax exempt. In Vermont towns, not counties, value property; this comes from the state's public copy of the town's list. A newer town list for 2026 may show a different value, but the town's website turns AI readers away. The state shares this data freely and bars only reselling it as is.",
+      "period": "2025 Grand List"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=OWNER1%3D%27UNITED+CHURCH+OF+LUDLOW%27&outFields=TOWN,OWNER1,E911ADDR,PARCID,GLYEAR,ACRESGL,LAND_LV,IMPRV_LV,REAL_FLV&returnGeometry=false&f=html",
+          "title": "State of Vermont parcel data with the 2025 Grand List, owner search",
+          "accessed": "2026-12-25",
+          "quote": "# results: 1; OWNER1: UNITED CHURCH OF LUDLOW"
+        }
+      ],
+      "note": "The church building's lot. Searched the whole state for this owner name, and Ludlow for owners with church, congregational or Methodist in the name. The church sold its parsonage in 2009. Its talc royalties come from land held by an estate, not from land of its own. The state shares this data freely and bars only reselling it as is.",
+      "period": "2025 Grand List"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 503947,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 19",
+          "accessed": "2026-12-25",
+          "quote": "Total Bank Accounts $252,027; Prepaid Expenses 237; TOTAL INVESTMENTS $251,684; TOTAL ASSETS $503,947"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+          "title": "2026 annual report (covers 2025), printed page 16",
+          "accessed": "2026-12-25",
+          "quote": "End of year (non-building and non-property) total assets of the church are $503,947"
+        }
+      ],
+      "note": "Bank accounts 252,027 + an investment fund 251,684 + prepaid bills 237 (the parts are rounded). The investment fund holds the money from selling the parsonage in 2009, about 103,000 then. Spending it takes a two-thirds vote of the congregation. The text on page 16 gives the fund as 251,864; the table's 251,684 is what adds up. The church building isn't included. Republishing terms unclear.",
+      "period": "At December 31, 2025"
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.neumc.org/",
+      "note": "Not settled, though nothing points to a loan. The 2024 and 2025 annual reports and the board minutes posted from October 2023 to June 2025 mention no loan or mortgage, and in both reports the church's fund balances equal its total assets, which leaves no room for a debt on its books. But no page says it is debt-free, and books like these can leave a loan out. Two places could settle it, and both turn AI readers away: the United Methodist conference's yearly tables, which have a line for debt, and the town, which keeps the land records. The church has a bank credit card with a small limit; no balance is given."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Ring Out Love",
+      "goal": 50000,
+      "period": "Started April 2024; pledges over three years",
+      "raised": {
+        "status": "self_reported",
+        "value": 52455,
+        "year": 2026,
+        "sources": [
+          {
+            "type": "news",
+            "url": "https://www.chestertelegraph.org/2026/06/01/united-church-of-ludlow-to-celebrate-restored-bell/",
+            "title": "The Chester Telegraph, church press release, June 1, 2026",
+            "accessed": "2026-12-25",
+            "quote": "church and community members have generously donated $52,455 so far, with more than $60,000 pledged"
+          },
+          {
+            "type": "church_annual_report",
+            "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+            "title": "2026 annual report (covers 2025), printed page 21",
+            "accessed": "2026-12-25",
+            "quote": "Offerings: 1-Jan 2025 $37,205; Change $9,250; 31-Dec 2025 $46,455"
+          }
+        ],
+        "note": "Money received by about June 1, 2026. The church's own report shows 46,455 by December 31, 2025. More than 60,000 is pledged. The goal included a 12,500 matching gift. Spent by the end of 2025: bell 25,000, sound system 7,620, gifts to charities 3,200, campaign costs 100.",
+        "period": "To about June 1, 2026"
+      },
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2025_ucl_annual_report.pdf",
+          "title": "2025 annual report (covers 2024), printed page 5",
+          "accessed": "2026-12-25",
+          "quote": "motion to initiate a $50,000 capital funds drive ... This total would include the $12,500 matching funds"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.unitedchurch.us/pressreleasesandnews.html",
+          "title": "Press releases, April 1, 2024",
+          "accessed": "2026-12-25",
+          "quote": "officially kicks off a $50,000 Capital Campaign to restore its historical bell"
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "United Church of Christ and United Methodist Church",
+    "relation": "The church belongs to both. It keeps its own books, and its building is listed in its own name. The figures both denominations hold by church are closed to AI readers."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "30 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=United+Church+of+Ludlow&state=VT",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No match."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Ludlow&state=VT",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "49 matches for the town, first 15 shown; none is this church. It may be covered by a denomination's group registration."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/030179604",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "The church's state conference. It files no returns, so no grant list."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.neumc.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the United Methodist New England Conference's robots file closes the whole site to readers it doesn't name. Its journal's tables would show debt."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: not opened. A run on December 25 found its robots file names Claude's reader and closes the site."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains Ludlow)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: ECFA OR MinistryWatch \"United Church of Ludlow\" Vermont",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Open except a few pages, which were not opened. No reuse terms on the pages read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/annualreports.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Reports for 2013 to 2019 and 2024 to 2026."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2026_ucl_annual_report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2025 figures. Printed pages 9 to 22 read by eye: the money tables are pictures. Cover says Ludlow, Vermont. The auditor's page was still blank."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/2025_ucl_annual_report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2024 figures. Printed pages 5, 15 and 19 to 21 read by eye, the rest as text. Sound system 7,620."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/annual_report_2025_minutes.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "January 2025 meeting: campaign and savings policy. No loan mentioned."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/minutes.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Board minutes, April 2024 to June 2025, the newest posted. No loan or mortgage. Furnace and painting approvals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/minutes/previous/2",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Board minutes, October 2023 to February 2024. No loan or mortgage."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/2019-annual-report.html",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Old Word and Excel files that couldn't be read here. Over 5 years old, so they wouldn't fill a figure."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/uploads/9/7/1/7/9717384/ludlow_united_church_cna_final.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2014 building study: 48 Pleasant Street, Ludlow, VT. No debt mentioned. Too old to use."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/pressreleasesandnews.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "April 2024: 50,000 campaign goal."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.unitedchurch.us/what-we-do.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Community groups that use the building. No amounts."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://ludlow.vt.us/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the town's robots file names ClaudeBot under AI training crawlers and closes the site. The town's value list and land record pages were not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://geodata.vermont.gov/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The state's open data site is open to all readers. A different state website, vcgi.vermont.gov, names Claude's reader, so no page of it was opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=OWNER1%3D%27UNITED+CHURCH+OF+LUDLOW%27&outFields=TOWN,OWNER1,E911ADDR,PARCID,GLYEAR,ACRESGL,LAND_LV,IMPRV_LV,REAL_FLV&returnGeometry=false&f=html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "State parcel data with the 2025 Grand List, on a separate host with no robots file. One parcel, 1,017,500."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Same state data: Ludlow owners containing CHURCH, CONGREGATIONAL or METHODIST, and 48 Pleasant St",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "No other parcel is this church's. Two other churches' parcels were left out."
+    },
+    {
+      "source_type": "other",
+      "query": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "State policy: open data may be shared and used; reselling it unchanged is prohibited."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "Web search: Ludlow Vermont town clerk land records online",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Land records are kept by the town clerk, and the town's site is closed to AI readers. Not searched for mortgages."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.chestertelegraph.org/2026/06/01/united-church-of-ludlow-to-celebrate-restored-bell/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Church press release, June 2026: 52,455 given and more than 60,000 pledged. All rights reserved; one figure is cited."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: \"United Church of Ludlow\" Vermont with donation, grant, parsonage, bequest, lawsuit, loan",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Bell campaign and flood supplies only. Nothing about a loan or lawsuit."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (48 Pleasant St, Ludlow, VT 05149)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address matched."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://www.neumc.org/",
+      "finds": "Any debt the church reported to its Methodist conference",
+      "steps": "Find the newest conference journal and open its statistics tables. Look for Ludlow, Vermont, then the columns for debt on property and other debt.",
+      "write_down": "The year, and the amount in each debt column. Write 0 or blank exactly as shown.",
+      "why": "Person only: the conference's site turns away automated readers.",
+      "minutes": 15
+    },
+    {
+      "field": "debt_total",
+      "url": "https://ludlow.vt.us/",
+      "finds": "Any mortgage on the church building, and whether it was paid off",
+      "steps": "Find the town clerk's land records page. If the search is free and needs no account, look up UNITED CHURCH OF LUDLOW as an owner and list any mortgages. Skip it if it charges a fee.",
+      "write_down": "Each mortgage: date, lender, amount, and the date of any discharge. If there are none, write none found.",
+      "why": "Person only: the town's site closes itself to AI readers.",
+      "minutes": 15
+    },
+    {
+      "field": "property_value",
+      "url": "https://ludlow.vt.us/",
+      "finds": "The town's 2026 value for the church, newer than the 2025 one used here",
+      "steps": "Find the listers' or assessor's page and open the 2026 value list or grand list. Look under Pleasant Street for United Church of Ludlow, parcel 230456.",
+      "write_down": "The 2026 value, and whether the list is marked preliminary or final",
+      "why": "Person only: the town's site closes itself to AI readers.",
+      "minutes": 5
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Money figures are the church's own 2025 accounts, read page by page, with its general fund and other funds added together. Property comes from the state's parcel data. Debt is left for a person."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

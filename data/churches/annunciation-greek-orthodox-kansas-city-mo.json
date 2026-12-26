@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "slug": "annunciation-greek-orthodox-kansas-city-mo",
+  "church": {
+    "name": "Annunciation Greek Orthodox Christian Church",
+    "legal_name": "Greek Orthodox Church of the Annunciation",
+    "denomination": "Greek Orthodox Archdiocese of America, Metropolis of Denver",
+    "street_address": "12001 Wornall Rd, Kansas City, MO 64145",
+    "city": "Kansas City",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.909873,
+      "lng": -94.593685
+    },
+    "website": "https://www.annunciationkc.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The parish website gives no income, budget or report."
+    },
+    "contributions": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The stewardship pages explain pledges but give no total. Grant lists of the Greater Kansas City Community Foundation for 2024 and 2025 have no line for this parish."
+    },
+    "other_income": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The parish says its yearly Greek Festival is the main source of money for its building fund, with no amount."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The parish website names charity work, mostly through its women's philanthropic society, but no amounts. Local news says part of the festival's proceeds goes to local charities, also with no amount. An older gift is outside the 10-year limit: nearly 50,000 dollars to Children's Mercy Hospital in 1982."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). No amount on the parish website."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The women's society says it gives emergency help when the priest asks. No amount."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). No amount on the parish website."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The women's society says it supports civic charities in greater Kansas City. No amount."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.denver.goarch.org/national-ministries-commitment",
+      "note": "Stopped: the Metropolis of Denver has a page on parishes' yearly commitment to the Archdiocese, but its robots rules bar AI readers by name, Claude included. It was not opened, so whether it lists this parish's amount is not known."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The parish website gives no spending figures."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). No staff total on the parish website."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The parish says its aging building needs extensive upkeep, with no cost."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.youtube.com/c/annunciationkc",
+      "note": "Stopped: services are streamed on YouTube, whose terms bar automated readers. The parish website describes no sound, lighting or camera equipment and gives no cost."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). The website says many building projects need to be done and names no costs. The present buildings opened in 1975 and the parish calls them a million-dollar facility, which is far older than the 10-year limit."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 1805000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25GREEK+ORTH%25%27+OR+owner_info+LIKE+%27%25ANNUNCIATI%25%27+OR+owner_info+LIKE+%27%25HELLENIC%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri parcel map data, market value, tax year 2024",
+          "accessed": "2026-12-25",
+          "quote": "GREEK ORTHODOX CHURCH OF THE ANNUNCIATIO; 12001 WORNALL RD; Market_Value_Total 1805000; Taxable_Value_Total 0; E09 Religious"
+        }
+      ],
+      "note": "One parcel holding the church and community center, fully exempt from property tax. The parish describes it as a 10-acre site. The county cuts the owner's name short. Tax value is not a sale price or a rebuilding cost.",
+      "period": "Tax year 2024"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25GREEK+ORTH%25%27+OR+owner_info+LIKE+%27%25ANNUNCIATI%25%27+OR+owner_info+LIKE+%27%25HELLENIC%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, Missouri parcel map data, tax year 2024",
+          "accessed": "2026-12-25",
+          "quote": "GREEK ORTHODOX CHURCH OF THE ANNUNCIATIO; 12001 WORNALL RD; 65-530-10-03-00-0-00-000"
+        }
+      ],
+      "note": "The only parcel in Jackson County with an owner name containing Greek Orth, Annunciati or Hellenic. Other counties were not searched.",
+      "period": "Tax year 2024"
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "note": "Stopped: the parish's email newsletter archive is the one place left that may show this, and its host's robots rules bar automated readers (\"Disallow: /\"). No balance sheet on the parish website. The parish has a building fund, with no amount given."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Stopped: the county's deed site bars automated readers. The parish says it paid off the mortgage on the present buildings in October 1977, and the county's parcel data lists no mortgage company. Neither rules out a newer loan, so this is not a zero."
+    }
+  },
+  "parent_body": {
+    "name": "Greek Orthodox Archdiocese of America, Metropolis of Denver",
+    "relation": "The parish belongs to the Metropolis of Denver, one of the Archdiocese's regions. The county lists the parish itself as owner of its land."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 churches listed; this parish is not one of them."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Annunciation&state=MO",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "3 results in other cities, none this parish."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Greek%20Orthodox&state=MO",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "2 results, both St. Louis."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Philoptochos&state=MO",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No record for the parish's women's philanthropic society."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Hellenic&state=MO",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "4 results, all in the St. Louis area."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/900633455",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Look-alike rejected: Annunciation Greek Orthodox Church in Stamford, Connecticut."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://anngoc.org/stewardship",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Look-alike rejected: its 622,500 budget belongs to the Annunciation parish in Elkins Park, Pennsylvania."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025. Searched Orthodox and the street address. No line for this parish."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2024. Searched Orthodox and Annunciation. No line for this parish."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.denver.goarch.org/national-ministries-commitment",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: robots rules bar AI readers by name (Claude-User, ClaudeBot). Not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.goarch.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The Archdiocese's site has the same rules. Its yearly financial statements were not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25GREEK+ORTH%25%27+OR+owner_info+LIKE+%27%25ANNUNCIATI%25%27+OR+owner_info+LIKE+%27%25HELLENIC%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel, tax year 2024. No mortgage company listed."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "The deed site's rules bar automated readers. Not opened."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Pages are open to readers. Folders for uploaded files are closed, so no file from them was opened. No terms page seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/stewardship/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Explains pledges. No totals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/ministries/parish-council",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "No budget, minutes or assembly report posted."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/ministries/building-committee",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Describes the committee. No projects or costs."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/ministries/greek-festival",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The festival is the main source of money for the building fund. No amount."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/ministries/philoptochos",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Lists charity work. No amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.annunciationkc.org/about/history/history-1973-present",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Land bought 1968, opened 1975, mortgage burned October 1977. Only decades-old money figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the newsletter archive's robots rules bar automated readers. Not opened."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.metropolisofdenverphiloptochos.org/commitments",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The women's societies' commitments. No amounts per parish."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Searched Orthodox: no members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch \"Annunciation Greek Orthodox\" Kansas City",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Web search only."
+    },
+    {
+      "source_type": "news",
+      "query": "https://martincitytelegraph.com/2022/09/08/greek-fest-is-back/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Part of the festival's proceeds goes to local charities. No amount."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.kcdaily.com/p/big-fat-greek-festival",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Festival story from 2024. No money figures."
+    },
+    {
+      "source_type": "news",
+      "query": "Annunciation Greek Orthodox Church Kansas City building OR renovation OR campaign",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Results were other cities' parishes."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.kcmo.gov/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not retried: other runs the same day were answered Access Denied."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the page says that using it means consenting to monitoring. No search was run."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12001+Wornall+Rd%2C+Kansas+City%2C+MO+64145&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map point for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "denominational_giving",
+      "url": "https://www.denver.goarch.org/national-ministries-commitment",
+      "finds": "What the parish pays, or is asked to pay, to the Greek Orthodox Archdiocese each year",
+      "steps": "Open the page. Look for a list of parishes and the row for Annunciation, Kansas City, Missouri. Open any linked file for the newest year.",
+      "write_down": "Year; amount asked; amount paid, if shown",
+      "why": "Person only: the site's robots rules bar AI readers.",
+      "minutes": 5
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://us9.campaign-archive.com/home/?u=6802792cb9fcf9e421252ad96&id=75f24c3a43",
+      "finds": "The parish budget, yearly income and spending, pledge totals or festival results",
+      "steps": "Open the list of emails. Look for ones about the parish assembly, budget, stewardship or festival results, newest first. Read only church totals.",
+      "write_down": "Date and title of the email; total income; pledges; festival income; total spending; staff total; any loan",
+      "why": "Person only: the archive's robots rules bar automated readers.",
+      "minutes": 15
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/c/annunciationkc",
+      "finds": "What sound, lighting and camera equipment the church uses",
+      "steps": "Watch a few minutes of one service. Count the equipment you can see. Don't note anything about people.",
+      "write_down": "Number of camera angles, screens, stage lights and speakers",
+      "why": "Person only: YouTube's terms bar automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Any recorded loan on the church land since 1977",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search GREEK ORTHODOX CHURCH OF THE ANNUNCIATION. Look for deeds of trust and releases.",
+      "write_down": "Each deed of trust: date, lender, amount; and any release date",
+      "why": "Person only: the county's deed site bars automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "finds": "Whether the parish owns an aircraft (unlikely)",
+      "steps": "Type GREEK ORTHODOX in Name and tap Submit. Then try ANNUNCIATION.",
+      "write_down": "Any aircraft whose owner is in Kansas City, or none",
+      "why": "Person only: the page says that using it means consenting to monitoring.",
+      "minutes": 3
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. The parish publishes no money figures on its website. Property value and parcel count come from the county. The newsletter archive and the denomination's site bar AI readers."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

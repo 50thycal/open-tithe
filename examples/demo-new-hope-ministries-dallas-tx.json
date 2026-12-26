@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0",
+  "slug": "demo-new-hope-ministries-dallas-tx",
+  "demo": true,
+  "church": {
+    "name": "New Hope Ministries (demo)",
+    "legal_name": "New Hope Ministries International Inc (demo)",
+    "denomination": "Independent",
+    "city": "Dallas",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 32.7767,
+      "lng": -96.797
+    },
+    "website": "https://example.org/newhope",
+    "ein": "00-0000000",
+    "files_form_990": "yes",
+    "attendance_estimate": 900
+  },
+  "fiscal_year": 2023,
+  "fields": {
+    "revenue_total": {
+      "status": "sourced",
+      "value": 3420000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part I line 12: 3,420,118"
+        }
+      ]
+    },
+    "contributions": {
+      "status": "sourced",
+      "value": 3050000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part VIII line 1h: 3,049,870"
+        }
+      ]
+    },
+    "other_income": {
+      "status": "sourced",
+      "value": 370000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 1360000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Schedule F foreign grants: 690,400"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part IX line 2: 210,050"
+        },
+        {
+          "type": "church_website",
+          "url": "https://example.org/newhope/impact",
+          "accessed": "2026-12-21",
+          "quote": "Our free clinic served 2,100 patients on a $340K budget"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Schedule I total: 120,000"
+        }
+      ],
+      "note": "Sum of the four parts listed below (missions, direct aid, community programs, grants). Example data."
+    },
+    "missions_giving": {
+      "status": "sourced",
+      "value": 690000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Schedule F foreign grants: 690,400"
+        }
+      ]
+    },
+    "benevolence": {
+      "status": "sourced",
+      "value": 210000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part IX line 2: 210,050"
+        }
+      ]
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 340000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://example.org/newhope/impact",
+          "accessed": "2026-12-21",
+          "quote": "Our free clinic served 2,100 patients on a $340K budget"
+        }
+      ]
+    },
+    "grants_to_orgs": {
+      "status": "sourced",
+      "value": 120000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Schedule I total: 120,000"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "Independent church; no denomination."
+    },
+    "expenses_total": {
+      "status": "sourced",
+      "value": 3180000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "sourced",
+      "value": 1110000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part IX lines 5-9 total"
+        }
+      ]
+    },
+    "facilities_costs": {
+      "status": "sourced",
+      "value": 420000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "production_tech": {
+      "status": "estimated",
+      "value": 95000,
+      "low": 70000,
+      "high": 130000,
+      "method": "Two photos from a public service livestream thumbnail (no people visible in the frames used): small projector setup, 8 static LED fixtures, 2 consumer cameras, mid-size digital mixer.",
+      "sources": [
+        {
+          "type": "photo_observation",
+          "url": "https://example.org/newhope/photos",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "capital_projects": {
+      "status": "no_public_source",
+      "note": "No campaign pages, permits or news found in the last 5 years."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2900000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/dcad/search?owner=new-hope",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/dcad/search?owner=new-hope",
+          "accessed": "2026-12-21"
+        }
+      ]
+    },
+    "other_assets": {
+      "status": "sourced",
+      "value": 1850000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Total assets less land and buildings"
+        }
+      ]
+    },
+    "debt_total": {
+      "status": "sourced",
+      "value": 0,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://example.org/990/newhope-2023.pdf",
+          "accessed": "2026-12-21",
+          "quote": "Part X line 26: 0"
+        }
+      ]
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "EIN 00-0000000",
+      "result": "found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "FY2023 990",
+      "result": "found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "owner NEW HOPE MINISTRIES",
+      "result": "found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member search: New Hope Ministries",
+      "result": "not_found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "news",
+      "query": "\"New Hope Ministries\" Dallas building",
+      "result": "not_found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "building_permit",
+      "query": "City permit search by address",
+      "result": "not_found",
+      "date": "2026-12-21"
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://example.org/newhope/impact",
+      "result": "found",
+      "date": "2026-12-21"
+    }
+  ],
+  "church_response": {
+    "status": "responded",
+    "date": "2026-12-22",
+    "summary": "The church confirmed the 990 figures and added that the clinic budget includes $60K of donated medical supplies.",
+    "url": "https://example.org/newhope/response"
+  },
+  "contributions": [
+    {
+      "by": "demo-user",
+      "agent": "Claude",
+      "protocol_version": "1.0",
+      "kind": "research",
+      "date": "2026-12-21",
+      "summary": "Full pass from FY2023 990 and assessor."
+    },
+    {
+      "by": "demo-checker",
+      "agent": "ChatGPT",
+      "protocol_version": "1.0",
+      "kind": "verification",
+      "date": "2026-12-22",
+      "agrees": true,
+      "summary": "Independent run matched every required figure."
+    },
+    {
+      "by": "new-hope-staff",
+      "kind": "church_response",
+      "date": "2026-12-22",
+      "summary": "Church response added."
+    }
+  ],
+  "last_updated": "2026-12-22"
+}

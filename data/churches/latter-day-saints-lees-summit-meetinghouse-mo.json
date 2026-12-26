@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "slug": "latter-day-saints-lees-summit-meetinghouse-mo",
+  "church": {
+    "name": "The Church of Jesus Christ of Latter-day Saints, Lee's Summit meetinghouse",
+    "legal_name": "Corporation of the Presiding Bishop of The Church of Jesus Christ of Latter-day Saints (title holder of the parcel)",
+    "denomination": "The Church of Jesus Christ of Latter-day Saints",
+    "street_address": "451 SW 150 Hwy (county record: 451 SW M 150 HWY)",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.85207,
+      "lng": -94.38623
+    },
+    "website": "https://local.churchofjesuschrist.org/en/units/us/mo/lee-s-summit-3rd-ward",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Held by Church headquarters (Corporation of the Presiding Bishop, EIN 87-0234341). Tithing is disposed of by the Council on the Disposition of the Tithes and ward/stake budgets are paid from general Church funds, so the meetinghouse keeps no public books of income. No local figure is published.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits",
+          "accessed": "2026-12-24",
+          "quote": "The budget allowance program provides general Church funds to pay for the activities and programs of stakes and wards."
+        }
+      ]
+    },
+    "contributions": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Tithes and offerings given at this meetinghouse go to the general Church, which decides their use through the Council on the Disposition of the Tithes. No per-congregation giving figure is published. Worldwide figures are in parent_body only.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.3.1.1)",
+          "accessed": "2026-12-24",
+          "quote": "Tithing donations are always used for the Lord's purposes, as directed by the Council on the Disposition of the Tithes"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/ensign/2018/10/where-tithing-money-goes?lang=eng",
+          "title": "Where Tithing Money Goes (Ensign, Oct 2018)",
+          "accessed": "2026-12-24",
+          "quote": "You give your tithing to a member of your bishopric or branch presidency or submit it online"
+        }
+      ]
+    },
+    "other_income": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "No local income is published; the handbook says local budgets come from general Church funds and excess stake funds are returned to the Church (34.6.2.3). Held by the Corporation of the Presiding Bishop.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6.2.3)",
+          "accessed": "2026-12-24",
+          "quote": "Excess stake funds are returned to the Church."
+        }
+      ]
+    },
+    "giving_outside_total": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Fast offerings and humanitarian giving are administered by Church headquarters (Latter-day Saint Charities and the welfare program); no per-congregation figure is published. The worldwide 2025 total ($1.58 billion) is in parent_body as context only and is not this meetinghouse's figure. No breakdown for this meetinghouse exists, so the four parts are left unfilled.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/serve/caring/report/expenditures?lang=eng",
+          "title": "2025 Caring for Those in Need report: expenditures",
+          "accessed": "2026-12-24",
+          "quote": "spent $1.58 billion for caring for those in need"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "There is no separate assessment or apportionment: all tithing goes to the general Church (Corporation of the Presiding Bishop), and local budgets are paid back from general funds. No per-congregation figure is published.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6)",
+          "accessed": "2026-12-24",
+          "quote": "This program eliminates the need to receive budget contributions from members."
+        }
+      ]
+    },
+    "expenses_total": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Ward and stake activities are paid from a budget allowance of general Church funds; the local budget amount is not published. Held by the Corporation of the Presiding Bishop.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6)",
+          "accessed": "2026-12-24",
+          "quote": "The budget allowance program provides general Church funds to pay for the activities and programs of stakes and wards."
+        }
+      ]
+    },
+    "staff_compensation_total": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Local congregation leaders are unpaid volunteers, per the Church. Any paid facility or support staff serving this building are employed and paid centrally; no local payroll is published. Not recorded as zero because central staff costs are unknown.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://newsroom.churchofjesuschrist.org/blog/the-church-s-unpaid-clergy",
+          "title": "The Church's Unpaid Clergy (Newsroom, 3 Sep 2009)",
+          "accessed": "2026-12-24",
+          "quote": "All contribute their time and energy without compensation."
+        }
+      ]
+    },
+    "facilities_costs": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Building construction, maintenance, utilities and related costs are paid from general Church funds, not by the congregation; no per-building figure is published.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6.2.2)",
+          "accessed": "2026-12-24",
+          "quote": "Expenses for building construction, maintenance, telephones, utilities, computers, and priesthood leader travel"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://churchofjesuschrist.org/study/manual/meetinghouse-facilities-handbook/principles-and-guidelines?lang=eng",
+          "title": "Meetinghouse Facilities Handbook: Principles and Guidelines",
+          "accessed": "2026-12-24",
+          "quote": "Meetinghouse space is funded through the Meetinghouse Facilities Annual Plan."
+        }
+      ]
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "Searched AV integrator and install news for this meetinghouse, Church Production magazine (site search) and the ward's public page: nothing names this building's sound, video or lighting gear, and the Church publishes no interior photos of it. Equipment in meetinghouses is paid from general Church funds (Handbook 34.6.2.2). A contributor's own photos of the chapel and cultural hall (no people) would allow a photo-method estimate."
+    },
+    "capital_projects": {
+      "status": "held_centrally",
+      "note": "Construction and renovation of meetinghouses are paid from general Church funds through the Meetinghouse Facilities Annual Plan; no spending figure for this building is published. City permits for the parcel could not be read (Lee's Summit CityView portal refuses AI browsers) and are on the to-do list; a permit is an approval, not a cost.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6.2.2)",
+          "accessed": "2026-12-24",
+          "quote": "Expenses for building construction, maintenance, telephones, utilities, computers, and priesthood leader travel"
+        }
+      ]
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 1527500,
+      "year": 2024,
+      "note": "Jackson County market value (Market_Value_Total) for tax year 2024, same as 2023; taxable value $0 (E09 Religious exemption), assessed value $488,800. One parcel, 70-910-07-21-00-0-00-000, land use CHURCH, titled to CORP OF PRES BISH OF CH OF JES CHRST LDS (the Church's headquarters property corporation). Not counted: the separate meetinghouse parcel at 850 SE Church St (owner CHURCH OF JESUS CHRIST LDS), and Property Reserve Inc's vacant land in Lee's Summit, which are other Church properties not tied to this address.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27451+%25150%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel data (ArcGIS JSON), parcel 70-910-07-21-00-0-00-000",
+          "accessed": "2026-12-24",
+          "quote": "owner_info: CORP OF PRES BISH OF CH OF JES CHRST LDS; situs_address: 451 SW M 150 HWY; Market_Value_Total: 1527500; Exemption: E09 - E09 Religious; tax_year: 2024"
+        }
+      ]
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "note": "Searched Jackson County owner names PRES BISH (1 result, this parcel), PRESIDING BISHOP (no Lee's Summit match), and Latter-day Saints name variants limited to Lee's Summit (2 results: this parcel and the separate 850 SE Church St meetinghouse, not counted). Address search on 451 ... 150 returned this parcel only. No residential parcel.",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25PRES+BISH%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel data, owner name search PRES BISH",
+          "accessed": "2026-12-24",
+          "quote": "Total features: 1 ... CORP OF PRES BISH OF CH OF JES CHRST LDS ... 451 SW M 150 HWY ... LEES SUMMIT"
+        }
+      ]
+    },
+    "other_assets": {
+      "status": "held_centrally",
+      "year": 2025,
+      "note": "Cash, investments and equipment are held by the general Church (Corporation of the Presiding Bishop); local units return excess funds to the Church. No local balance sheet is published.",
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits",
+          "title": "General Handbook, 34. Finances and Audits (34.6.2.3)",
+          "accessed": "2026-12-24",
+          "quote": "Excess stake funds are returned to the Church."
+        }
+      ]
+    },
+    "debt_total": {
+      "status": "blocked",
+      "note": "The county assessor record shows no mortgage company for this parcel (mtgco_name blank), and the Church says it follows a principle of 'avoiding debt'. Neither proves there is no deed of trust: the Jackson County Recorder of Deeds name search is a form only a person can use. On the to-do list.",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27451+%25150%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel data, parcel 70-910-07-21-00-0-00-000",
+          "accessed": "2026-12-24",
+          "quote": "mtgco_name: (blank)"
+        },
+        {
+          "type": "denomination_report",
+          "url": "https://newsroom.churchofjesuschrist.org/article/church-finances-and-a-growing-global-church",
+          "title": "Church Finances and a Growing Global Church (Newsroom, 22 May 2018)",
+          "accessed": "2026-12-24",
+          "quote": "avoiding debt and saving and investing for the future"
+        }
+      ]
+    }
+  },
+  "parent_body": {
+    "name": "Corporation of the Presiding Bishop of The Church of Jesus Christ of Latter-day Saints",
+    "ein": "87-0234341",
+    "relation": "Headquarters corporation: holds title to the meetinghouse parcel, receives all tithing, and pays local ward and stake budgets, buildings and maintenance from general Church funds. Registered tax-exempt; files no Form 990.",
+    "figures": [
+      {
+        "label": "Spending on caring for those in need (humanitarian, welfare, fast-offering aid)",
+        "value": 1580000000,
+        "year": 2025,
+        "covers": "worldwide, whole Church; context only, not this meetinghouse's figure",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://www.churchofjesuschrist.org/serve/caring/report/expenditures?lang=eng",
+            "title": "2025 Caring for Those in Need report: expenditures",
+            "accessed": "2026-12-24",
+            "quote": "spent $1.58 billion for caring for those in need"
+          }
+        ]
+      },
+      {
+        "label": "Congregations supported (count, not dollars)",
+        "value": 30000,
+        "year": 2018,
+        "covers": "worldwide, all congregations; published as 'more than 30,000'",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://newsroom.churchofjesuschrist.org/article/church-finances-and-a-growing-global-church",
+            "title": "Church Finances and a Growing Global Church (Newsroom, 22 May 2018)",
+            "accessed": "2026-12-24",
+            "quote": "supports more than 30,000 congregations and maintains thousands of chapels and meetinghouses"
+          }
+        ]
+      }
+    ]
+  },
+  "search_log": [
+    {"source_type": "other", "query": "https://opentithe.vercel.app/api/churches", "result": "not_found", "date": "2026-12-24", "note": "4 churches listed (1 real, 3 demo); this meetinghouse is not on the site under any name."},
+    {"source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=The%20Church%20of%20Jesus%20Christ%20of%20Latter-day%20Saints&state=MO", "result": "not_found", "date": "2026-12-24", "note": "0 results."},
+    {"source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=Latter-day%20Saints&state=MO", "result": "not_applicable", "date": "2026-12-24", "note": "3 results, all separate Independence, MO denominations (Remnant, True, Reorganized). Rejected as look-alikes."},
+    {"source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=Corporation%20of%20the%20Presiding%20Bishop&state=UT", "result": "not_found", "date": "2026-12-24", "note": "0 results by name."},
+    {"source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?ein=870234341", "result": "found", "date": "2026-12-24", "note": "EIN 87-0234341, Salt Lake City UT, registered exempt (NTEE X21), no Form 990 filings. Normal for a church."},
+    {"source_type": "other", "query": "https://give.churchofjesuschrist.org/contentassets/4a409a47e5af43c4a8d96a333b146c46/legal-names.pdf", "result": "found", "date": "2026-12-24", "note": "Church's own list of legal names: Corporation of the Presiding Bishop, tax ID 87-0234341."},
+    {"source_type": "denomination_report", "query": "https://www.churchofjesuschrist.org/learn/church-donations-and-resources", "result": "blocked", "date": "2026-12-24", "note": "Page failed to load for text-only reader. Used the General Handbook ch. 34 instead."},
+    {"source_type": "denomination_report", "query": "https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits", "result": "found", "date": "2026-12-24", "note": "Budget allowance from general Church funds; buildings, maintenance, utilities paid centrally; excess funds returned."},
+    {"source_type": "denomination_report", "query": "https://www.churchofjesuschrist.org/study/ensign/2018/10/where-tithing-money-goes?lang=eng", "result": "found", "date": "2026-12-24", "note": "Tithing given locally, used by headquarters council, including building and maintaining meetinghouses."},
+    {"source_type": "denomination_report", "query": "https://newsroom.churchofjesuschrist.org/article/church-finances-and-a-growing-global-church", "result": "found", "date": "2026-12-24", "note": "Debt-avoidance principle; worldwide congregation count (2018). No per-congregation figures."},
+    {"source_type": "denomination_report", "query": "https://www.churchofjesuschrist.org/serve/caring/report/expenditures?lang=eng", "result": "found", "date": "2026-12-24", "note": "Worldwide 2025 total $1.58B; parent_body context only."},
+    {"source_type": "denomination_report", "query": "https://newsroom.churchofjesuschrist.org/blog/the-church-s-unpaid-clergy", "result": "found", "date": "2026-12-24", "note": "Local leaders unpaid."},
+    {"source_type": "denomination_report", "query": "https://churchofjesuschrist.org/study/manual/meetinghouse-facilities-handbook/principles-and-guidelines?lang=eng", "result": "found", "date": "2026-12-24", "note": "Meetinghouse space funded through the Meetinghouse Facilities Annual Plan."},
+    {"source_type": "denomination_report", "query": "https://www.churchofjesuschrist.org/church/news/an-inside-look-at-how-church-finances-fund-worldwide-efforts-to-love-god-and-neighbor?lang=eng", "result": "not_found", "date": "2026-12-24", "note": "Redirected to the newsroom home page; article not reached."},
+    {"source_type": "church_website", "query": "https://local.churchofjesuschrist.org/en/units/us/mo/lee-s-summit-3rd-ward", "result": "found", "date": "2026-12-24", "note": "Confirms meetinghouse address 451 SW 150 Hwy (Lee's Summit 3rd Ward meets here). No financial information published locally."},
+    {"source_type": "church_website", "query": "web search: \"451 SW 150 Hwy\" Lee's Summit Church of Jesus Christ of Latter-day Saints", "result": "found", "date": "2026-12-24", "note": "Only the ward page ties to this address; no local annual report, budget or finance page exists for Latter-day Saint wards."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25PRESIDING+BISHOP%25%27&outFields=*&f=json", "result": "not_found", "date": "2026-12-24", "note": "2 results, neither in Lee's Summit nor at this address (one is another denomination's). Not counted."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27451+%25150%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "Parcel 70-910-07-21-00-0-00-000, owner CORP OF PRES BISH OF CH OF JES CHRST LDS, market value $1,527,500 (2024), exempt. Earlier tries with 'SW 150' and '451 SW 150' found nothing because the county writes 'SW M 150 HWY'."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25PRES+BISH%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "1 result countywide: this parcel."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25JES%25CHR%25L%25D%25S%25%27+AND+situs_city=%27LEES+SUMMIT%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "2 results: this parcel, and a separate meetinghouse at 850 SE Church St (owner CHURCH OF JESUS CHRIST LDS, market value $4,557,500, 2024), not counted because it is a different address."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25LATTER%25%27&outFields=*&f=json", "result": "not_applicable", "date": "2026-12-24", "note": "Broad search; results were other denominations in Independence and unrelated owners. Narrowed to Lee's Summit above."},
+    {"source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/1/query?where=Name=%2770-910-07-21-00-0-00-000%27&outFields=Name&returnGeometry=true&outSR=4326&f=json", "result": "found", "date": "2026-12-24", "note": "Parcel outline used for church.location (average of corner points)."},
+    {"source_type": "county_assessor", "query": "Cass County, MO assessor", "result": "not_applicable", "date": "2026-12-24", "note": "Parcel is in Jackson County per the Jackson County record."},
+    {"source_type": "county_recorder", "query": "https://aumentumweb.jacksongov.org/", "result": "blocked", "date": "2026-12-24", "note": "Person-only name search form. Not attempted. On the to-do list (debt_total)."},
+    {"source_type": "building_permit", "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/", "result": "blocked", "date": "2026-12-24", "note": "Person-only (bot block for AI browsers). Not attempted. On the to-do list."},
+    {"source_type": "building_permit", "query": "web search: devservices.cityofls.net \"451 SW M 150\" OR \"Latter-day Saints\" OR \"Presiding Bishop\"", "result": "not_found", "date": "2026-12-24", "note": "No city plan or permit document for this address in search results."},
+    {"source_type": "building_permit", "query": "https://devservices.cityofls.net/Planning/GetFile/824029", "result": "not_applicable", "date": "2026-12-24", "note": "A 2023 plat for a different property on M-150 (1620 SW M 150 Hwy). Not this church."},
+    {"source_type": "ministrywatch", "query": "https://ministrywatch.com/ and web search site:ministrywatch.com Latter-day Saints", "result": "not_found", "date": "2026-12-24", "note": "No MinistryWatch profile for this church or the Latter-day Saints found; only a news tag page."},
+    {"source_type": "ecfa", "query": "https://ecfa.org/members", "result": "not_applicable", "date": "2026-12-24", "note": "Person-only search form; not attempted. Not added to the to-do list because membership would fill no field for a congregation whose money is held centrally."},
+    {"source_type": "news", "query": "web search: Lee's Summit Latter-day Saints meetinghouse \"150 Highway\" OR \"M-150\" church building news", "result": "not_found", "date": "2026-12-24", "note": "No news about this meetinghouse's money or building."},
+    {"source_type": "news", "query": "https://www.aol.com/articles/mormon-church-owns-tons-land-112700957.html", "result": "not_applicable", "date": "2026-12-24", "note": "About ~4,000 acres of vacant land in Lee's Summit owned by Property Reserve Inc, a Church subsidiary. Not tied to this meetinghouse; not counted."},
+    {"source_type": "news", "query": "web search: \"Lee's Summit\" \"Latter-day Saints\" news 2025 OR 2026 meetinghouse stake", "result": "not_found", "date": "2026-12-24", "note": "Only stake leadership announcements; nothing about this meetinghouse's money."},
+    {"source_type": "news", "query": "https://www.kctv5.com/video/2026/11/15/lees-summit-church-give-thanksgiving-meals-100-families/", "result": "not_applicable", "date": "2026-12-24", "note": "Page body does not name the church; not used."},
+    {"source_type": "integrator_case_study", "query": "web search: \"Lee's Summit\" Latter-day Saints meetinghouse sound system OR AV install OR \"Church Production\"", "result": "not_found", "date": "2026-12-24", "note": "Results were other Lee's Summit churches."},
+    {"source_type": "integrator_case_study", "query": "web search: site:churchproduction.com \"Latter-day Saints\" meetinghouse", "result": "not_found", "date": "2026-12-24", "note": "Nothing about this building."},
+    {"source_type": "faa_registry", "query": "https://registry.faa.gov/AircraftInquiry", "result": "not_applicable", "date": "2026-12-24", "note": "Any aircraft would belong to headquarters, not this meetinghouse; other_assets is held centrally."},
+    {"source_type": "other", "query": "https://nominatim.openstreetmap.org/search (451 SW 150 Hwy) and US Census geocoder", "result": "not_found", "date": "2026-12-24", "note": "Nominatim refused automated reading; Census geocoder had no match. Used the county parcel outline instead."}
+  ],
+  "manual_lookups": [
+    {
+      "field": "capital_projects",
+      "url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "finds": "Building permits the city approved for this meetinghouse (work done and stated job values)",
+      "steps": "Open the page, choose permit search by address, type 451 SW M 150 (try 451 SW 150 Hwy if nothing comes up), tap Search, open each permit.",
+      "write_down": "Each permit: number, date issued, work description, job value if shown",
+      "why": "Person only: the city's permit site blocks AI browsers. A permit is an approval, not a cost.",
+      "minutes": 5
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Whether there is any loan (deed of trust) on this meetinghouse and whether it was paid off",
+      "steps": "Choose name search, type CORP OF PRES BISH (then CORPORATION OF THE PRESIDING BISHOP), set From 1990 and To today, tap Search. Open deeds of trust that mention parcel 70-910-07-21 or 451 SW M 150.",
+      "write_down": "Each deed of trust: date, lender type, amount; and any release date. Or 'none found'",
+      "why": "Person only: the county's deed site turns automated readers away.",
+      "minutes": 8
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude (claude-opus-5-5), text-only browsing",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Money fields held centrally by the Corporation of the Presiding Bishop (EIN 87-0234341, no 990); 1 parcel at 451 SW M 150 Hwy, Jackson County 2024 market value $1,527,500 (exempt); debt and permits left for a person."
+    }
+  ],
+  "last_updated": "2026-12-24"
+}

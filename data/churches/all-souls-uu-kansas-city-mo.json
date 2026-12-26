@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "slug": "all-souls-uu-kansas-city-mo",
+  "church": {
+    "name": "All Souls Unitarian Universalist Church",
+    "legal_name": "All Souls Unitarian Church of Kansas City",
+    "denomination": "Unitarian Universalist Association",
+    "street_address": "4501 Walnut St, Kansas City, MO 64111",
+    "city": "Kansas City",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 39.045823,
+      "lng": -94.584972
+    },
+    "website": "https://allsoulskc.org/",
+    "ein": "44-0562042",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. Also checked without result: tax filings, foundation grant lists, ECFA and news."
+    },
+    "contributions": {
+      "status": "sourced",
+      "value": 7000,
+      "year": 2024,
+      "minimum": true,
+      "period": "Calendar year 2024",
+      "sources": [
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+          "title": "Greater Kansas City Community Foundation, 2024 Form 990, Schedule I, line 48",
+          "accessed": "2026-12-25",
+          "quote": "All Souls Unitarian Universalist Church 4501 Walnut Kansas City, MO 64111 44-0562042 501(c)(3) 7,000 Religion-Related"
+        }
+      ],
+      "note": "Only what one community foundation paid the church in 2024, so far below total giving. These are mostly donors' gifts sent through the foundation. Its 2025 list has no line for this church; it lists only recipients of more than $5,000. The church's own giving total may be on its website, which turns automated readers away."
+    },
+    "other_income": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. The county gives one of its two parcels only a partial exemption, but no source here says why."
+    },
+    "giving_outside_total": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. Also checked without result: tax filings, foundation grant lists, ECFA and news."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. No split of outside giving was found elsewhere."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. No split of outside giving was found elsewhere."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. No cost for community programs was found elsewhere."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. The church files no public tax return that would list grants."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "blocked_url": "https://secure.uua.org/congregation/download-csv.php?year=2024",
+      "note": "The Unitarian Universalist Association publishes yearly tables by congregation. They weren't opened: its main site blocks Claude's coding agent by name, and the table site posts no rules of its own. Whether the tables show money paid by each congregation isn't confirmed."
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. Also checked without result: tax filings, foundation grant lists, ECFA and news."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. Only a total would be recorded here, never one person's pay."
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. Also checked without result: tax filings, foundation grant lists, ECFA and news."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. No installer story, job post or equipment permit was found by web search."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. No project cost was found in news or trade press. A magazine story on a restored Kansas City church is about Westport Presbyterian, not this one."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 5696200,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25ALL+SOULS+UNIT%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing ALL SOULS UNIT",
+          "accessed": "2026-12-25",
+          "quote": "ALL SOULS UNITARIAN CHURCH 4500 WARWICK BLVD 4680000; ALL SOULS UNITARIAN CHURCH OF KANSAS CIT 4509 WALNUT ST 1016200"
+        }
+      ],
+      "note": "County market value, tax year 2024: 4,680,000 for 4500 Warwick Blvd (exempt, E09 Religious) + 1,016,200 for 4509 Walnut St (partly exempt, E10, taxable value 28,224) = 5,696,200. The county lists both as church use. The two parcels are next to each other on the block of the church's public address, 4501 Walnut St."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25ALL+SOULS+UNIT%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing ALL SOULS UNIT",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Searched owner names containing ALL SOULS or UNITARIAN, the address 4501 Walnut (no parcel uses it), and every parcel in the same county block. Other counties were not searched."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "note": "The church's own site may have it, but its robots rules turn away all automated readers, so an AI can't read it. A person can. The aircraft registry was not searched: its page says that using it means agreeing to monitoring."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "The county parcel data names no mortgage company for either parcel, which doesn't prove there is no loan. The county's deed site turns automated readers away."
+    }
+  },
+  "parent_body": {
+    "name": "Unitarian Universalist Association",
+    "relation": "The church's denomination. The county lists the congregation itself as owner of its property. The association publishes yearly tables by congregation, which this run did not open."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990 (All Souls Unitarian; All Souls; Unitarian; all MO)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No match in Kansas City. Three All Souls entries are St. Louis-area churches or trusts."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=440562042",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No record under the EIN from the foundation grant list. ProPublica's page for it says Not Found too."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2024, line 48: 7,000, with this church's address and EIN 44-0562042."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Same foundation, 2025. No line with ALL SOULS or 4501 WALNUT. The Shawnee Mission church listed is a different congregation."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://allsoulskc.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: 'User-agent: * Disallow: /' covers the whole site. Two of its pages had loaded in the same step, before this file was read. No figure or statement here comes from them, and its linked files were not opened."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://allsoulschurch.org/",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "All Souls Unitarian in Tulsa, OK. A different church; its finance files fill the search results."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "web search: All Souls Unitarian Universalist Kansas City annual report, budget",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Results are the Tulsa, New York, Washington and Indianapolis churches."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.uua.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the denomination's robots file blocks Claude-Code and ClaudeBot by name. No page of the site was opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://secure.uua.org/congregation/download-csv.php?year=2024",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened. This host has no robots file, but the same owner blocks this AI on its main site, so the tables are left to a person."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25ALL+SOULS+UNIT%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Taxable_Value_Total,Exemption,tax_year,landuse_cd_descr,mtgco_name&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2 parcels, 4,680,000 + 1,016,200, tax year 2024. No mortgage company named. The host has no robots file."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcel layer: situs_address LIKE '4501 WALNUT%'; owner_info LIKE '%UNITARIAN%'; parcel_number LIKE '30-520-13%'",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "No parcel uses 4501 Walnut. No further parcel for this church."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: robots rules turn automated readers away, per the sources directory. Not opened."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name: All Souls)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: MinistryWatch All Souls Unitarian Kansas City",
+      "result": "not_found",
+      "date": "2026-12-25"
+    },
+    {
+      "source_type": "news",
+      "query": "web searches: All Souls Unitarian Kansas City with building, renovation, donation, grant, loan, campaign, KCUR, Flatland, Star",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No story with figures about this church's money."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.kcur.org/classical-kc-spotlight/2023-05-04/kansas-citys-all-souls-church-uses-music-as-an-ally-in-the-fight-against-youth-suicide",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "About this church. No dollar amounts."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "web search: All Souls Kansas City architect, lighting, audio, solar",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The Retrofit magazine story found is about Westport Presbyterian Church."
+    },
+    {
+      "source_type": "candid",
+      "query": "web search result pages from data brokers (revenue guesses)",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not opened and not used: they give guesses, not records."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.kcmo.gov/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Not opened. Two runs the same day found the city's permit pages refuse automated readers. A permit alone fills no figure."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Page opened, not searched: its notice says that using it means agreeing to monitoring. Left to a person."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4501+Walnut+St%2C+Kansas+City%2C+MO+64111&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Map point for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "revenue_total",
+      "url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "finds": "The church's income, giving, spending, staff pay and building costs",
+      "steps": "Look through the site for the newest budget, annual report, treasurer's report or annual meeting papers. Skip anything marked for members only.",
+      "write_down": "Year; total income; pledges and gifts; rent; total spending; total staff pay; building costs; money given to other groups; dues to the denomination",
+      "why": "Person only: the site's robots rules turn automated readers away.",
+      "minutes": 10
+    },
+    {
+      "field": "other_assets",
+      "url": "https://allsoulskc.org/members/board-committees-teams/board-trustees/",
+      "finds": "The endowment and any building loan",
+      "steps": "On the church's site, look for a balance sheet or an endowment report. Skip anything marked for members only.",
+      "write_down": "Endowment balance and its date; cash; any loan balance",
+      "why": "Person only: the church's site rules turn automated readers away.",
+      "minutes": 5
+    },
+    {
+      "field": "denominational_giving",
+      "url": "https://secure.uua.org/congregation/download-csv.php?year=2024",
+      "finds": "What the denomination publishes about this congregation each year",
+      "steps": "Open the file and find All Souls in Kansas City, MO. Check the city: several churches share the name. Try newer years if the page offers them.",
+      "write_down": "Year, and each column heading with its number for this row",
+      "why": "Person only: the denomination's main site blocks this AI by name.",
+      "minutes": 4
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Loans on the church's property and whether they were paid off",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search the name ALL SOULS UNITARIAN from 1960 to today. Look for deeds of trust and releases.",
+      "write_down": "Each deed of trust: date, lender, amount; and the date of any release",
+      "why": "Person only: the county's deed site turns automated readers away.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/",
+      "finds": "What sound, screen, lighting and camera equipment the church uses",
+      "steps": "Search for All Souls Unitarian Universalist Kansas City and check it is the Walnut St church. Watch a few minutes of a recent service and count the equipment you can see. Don't note anything about people.",
+      "write_down": "Number of camera angles, screens, stage lights, speakers and mixing desks",
+      "why": "Person only: YouTube's terms bar automated readers.",
+      "minutes": 8
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. 3 of 18 figures: county property value and parcels, and one foundation's 2024 payment. The church's own site and its denomination's site turn this AI away, so most figures need a person."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "slug": "the-summit-church-lees-summit-mo",
+  "church": {
+    "name": "The Summit Church",
+    "legal_name": "The Summit Church of Lees Summit",
+    "denomination": "None stated today; United Methodist until 2023",
+    "street_address": "3381 NW Chipman Rd, Lee's Summit, MO 64081",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 38.927886,
+      "lng": -94.446761
+    },
+    "website": "https://www.thesummit.church/",
+    "ein": "44-0579859",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "blocked",
+      "note": "No budget or income statement is published. The church says it holds a budget vote at a yearly conference (next year's was set for November 8, 2026), but the budget is not on its website. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read. Giving alone is under contributions.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 2200000,
+      "year": 2024,
+      "period": "'Annual giving' as stated in a fall 2024 campaign overview; exact 12 months not given",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+          "title": "The Summit Church, Waymakers Capital Campaign Overview (fall 2024), page 2",
+          "accessed": "2026-12-25",
+          "quote": "Our current debt represents 1.75 times our annual giving of $2.2m"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://projects.propublica.org/nonprofits/full_text/202503169349309125/IRS990ScheduleI",
+          "title": "Truman Heartland Community Foundation, Form 990 for 2024, Schedule I, line 174",
+          "accessed": "2026-12-25",
+          "quote": "THE SUMMIT CHURCH (LEE'S SUMMIT UNITED METHODIST CHURCH) 3381 NW CHIPMAN RD ... 44-0579859 501(C)3 0 25,400 GENERAL SUPPORT"
+        },
+        {
+          "type": "irs_form_990",
+          "url": "https://www.growyourgiving.org/wp-content/uploads/2025/12/990-GKCCF-2024.pdf",
+          "title": "Greater Kansas City Community Foundation, Form 990 for 2024, Schedule I (PDF page 170)",
+          "accessed": "2026-12-25",
+          "quote": "THE SUMMIT CHURCH 3381 NW CHIPMAN ROAD LEE'S SUMMIT, MO 64081 44-0579859 25,000 RELIGION-RELATED"
+        }
+      ],
+      "note": "The church's own rounded figure. It does not say whether campaign gifts are included. The same page gives debt of $4,400,000 as 1.75 times giving, but 4.4 / 2.2 is 2.0, so either the ratio or one of the figures is loose. Two community foundations separately report paying this church 25,400 and 25,000 in 2024. Those are part of giving, not on top of it, and they confirm the church's EIN and address."
+    },
+    "other_income": {
+      "status": "blocked",
+      "note": "No other income is published. The church runs a ticketed yearly fundraiser, The Big Give, but does not say what it brings in. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read. Land sales are described under property_value.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 200000,
+      "year": 2019,
+      "minimum": true,
+      "period": "'Each year', as stated in December 2019",
+      "sources": [
+        {
+          "type": "other",
+          "url": "https://www.newswire.com/news/local-church-pays-nearly-19-000-in-lunch-debt-for-lees-summit-school-21057288",
+          "title": "The Summit Church press release on Newswire.com, December 2019",
+          "accessed": "2026-12-24",
+          "quote": "The Summit Church spends over $200,000 each year to reach out to people in the community and around the world."
+        }
+      ],
+      "note": "The church's own description, from 2019, given as 'over', so shown as 'at least'. It is seven years old and no newer total was found. It does not say what is counted. The newer $60,000 under grants and the 2019 lunch-debt gift under direct aid may overlap with it, so do not add them. Republishing terms unclear."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church names mission partners, some of them abroad, but gives no separate missions amount. Checked its website, campaign overview, blog, The Big Give page, the 2019 press release and the grant lists of two community foundations. Giving to outside groups in the metro and abroad is reported as one figure under grants_to_orgs."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 18950.28,
+      "year": 2019,
+      "minimum": true,
+      "period": "One special offering, December 14-15, 2019",
+      "sources": [
+        {
+          "type": "other",
+          "url": "https://www.newswire.com/news/local-church-pays-nearly-19-000-in-lunch-debt-for-lees-summit-school-21057288",
+          "title": "The Summit Church press release on Newswire.com, December 2019",
+          "accessed": "2026-12-24",
+          "quote": "The proceeds of that offering provided the $18,950.28 needed to pay the lunch debt for every student in the district."
+        }
+      ],
+      "note": "From 2019: one gift that cleared school lunch debts for families across the Lee's Summit school district. It is not a yearly total, and nothing newer was found. The church also describes help with rent, utilities, food and Christmas gifts, with no amounts. This gift may be inside the $200,000 under total given back, so do not add it. Republishing terms unclear."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church publishes counts but no costs. For the year before its September 2026 fundraiser it lists 25,787 summer lunches, 167 families served by a mobile food pantry, 808 Thanksgiving grocery boxes, two transitional-housing apartments sponsored, and Christmas gifts for 129 families. Checked its website, blog, campaign overview, press release and local news. No cost was estimated from the counts."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 60000,
+      "year": 2026,
+      "minimum": true,
+      "period": "'The past year' before the September 12, 2026 Big Give event",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/biggive",
+          "title": "The Summit Church, The Big Give",
+          "accessed": "2026-12-25",
+          "quote": "Give Over $60,000 to Non-Profit Organizations in the Kansas City Metro & Around The World"
+        }
+      ],
+      "note": "Given as 'over $60,000', so shown as 'at least'. This is money raised through one fundraiser. The church may give more to outside groups from its regular budget. It includes groups abroad, so part of it could count as missions."
+    },
+    "denominational_giving": {
+      "status": "blocked",
+      "note": "The church states no denomination today, so there may be no current payments. Its campaign overview says it borrowed $700k in 2023 to pay the exit fee to its previous denomination, and that $719,491 of that debt was still owed in fall 2024. That was a one-time fee, so it is noted here and not entered as yearly giving. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "expenses_total": {
+      "status": "blocked",
+      "note": "No spending total is published by the church. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "note": "No total for staff pay is published by the church. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "facilities_costs": {
+      "status": "blocked",
+      "note": "No yearly building cost is published by the church. It was a United Methodist church until 2023, so the Missouri Conference's yearly journals and UMData may list this line for years up to about 2022. The conference website refuses AI readers and UMData's terms bar automated readers, so neither was read.",
+      "blocked_url": "https://www.moumethodist.org/conferencejournals"
+    },
+    "production_tech": {
+      "status": "blocked",
+      "note": "No amount spent is published. The church's fall 2024 campaign set a goal of $600,000 to upgrade technology in its main worship room, which is a target and not spending, so it is listed only under campaigns. City building permits may show past work, but the city's permit site blocks AI browsers.",
+      "blocked_url": "https://cityview2.iharriscomputer.com/leessummitmoportal/"
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 12000000,
+      "year": 2017,
+      "minimum": true,
+      "period": "Phase one of the new campus, planned from 2013 and opened June 3, 2017",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+          "title": "The Summit Church, Waymakers Capital Campaign Overview (fall 2024), page 2",
+          "accessed": "2026-12-25",
+          "quote": "a 2013 capital campaign was completed to provide the necessary down payment to secure phase one construction costs of $12 million"
+        }
+      ],
+      "note": "From 2017. The church's own rounded figure for phase one only. It reads like the cost at the time of financing, and no final cost was found. Shown as 'at least' because a later 10,000 square foot chapel and office addition, paid for with the 2018 sale of the downtown campus, and renovations of the children's, student and lobby areas have no published cost."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 9413900,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%273381+NW+CHIPMAN%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel record 62-320-99-10-00-0-00-000, 3381 NW Chipman Rd, tax year 2024",
+          "accessed": "2026-12-25",
+          "quote": "\"tax_year\":\"2024\" ... \"Comm_Impr\":8947300 ... \"Comm_Land\":466600 ... \"Market_Value_Total\":9413900"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+          "title": "The Summit Church, Waymakers Capital Campaign Overview (fall 2024), page 2",
+          "accessed": "2026-12-25",
+          "quote": "Our campus is valued at $15,000,000 with over $10,000,000 in equity."
+        }
+      ],
+      "note": "County market value: 8,947,300 buildings + 466,600 land. It was 7,874,000 in 2022. The church's own fall 2024 value is $15,000,000 for 43 acres, with no method given. The county value is used because it is a public record. The church's fall 2024 overview mentions a pending property sale, so today's value may differ. The county still lists the owner under the church's former United Methodist name; the address and mailing address match."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%273381+NW+CHIPMAN%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel record, search by street address, tax year 2024",
+          "accessed": "2026-12-25",
+          "quote": "\"owner_info\":\"THE UNITED METHODIST CHURCH OF LEES SUMM\""
+        }
+      ],
+      "note": "Searched the county table by street address, by owner names with SUMMIT CHURCH and METHODIST, and by mailing address. The table is for 2024, before a property sale the church described as pending. The former downtown campus was sold in 2018. Parcels in other counties were not searched."
+    },
+    "other_assets": {
+      "status": "no_public_source",
+      "note": "No balance sheet, cash or savings figure is published. The FAA registry shows no aircraft under the names Summit Church or The Summit Church (searched Dec 24, 2026)."
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 1490000,
+      "year": 2026,
+      "period": "As of June 30, 2026",
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/blog/oc4xj3qy4fdk2wdu6vimdfuuhnpdme",
+          "title": "The Summit Church blog, 159 Years of Faithfulness (August 2026)",
+          "accessed": "2026-12-25",
+          "quote": "As of June 30, 2026, our debt is $1.49 million."
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+          "title": "The Summit Church, Waymakers Capital Campaign Overview (fall 2024), page 4",
+          "accessed": "2026-12-25",
+          "quote": "our current debt stands at $4,419,536. That includes $3,700,045 in long-term debt and $719,491 in disaffiliation debt."
+        }
+      ],
+      "note": "Down from $4,419,536 in fall 2024. That overview expected 'just over $1.3m' from a pending property sale to go toward the debt. The 2026 post says debt was $3.5 million when the campaign began, which is lower than the overview's figure; the gap is not explained. The church aims to clear the debt by December 2027."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Waymakers",
+      "goal": 3750000,
+      "period": "3 years; public launch January to February 2025",
+      "parts": [
+        {
+          "label": "Debt retirement",
+          "goal": 3000000,
+          "purpose": "Pay off building debt and the loan taken to leave the denomination"
+        },
+        {
+          "label": "Upgrade worship technology",
+          "goal": 600000,
+          "purpose": "New graphics, sound, screens and paint in the main worship room"
+        },
+        {
+          "label": "Enhance chapel experience",
+          "goal": 150000,
+          "purpose": "Paint, lighting, seating and sound in the chapel"
+        }
+      ],
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+          "title": "The Summit Church, Waymakers Capital Campaign Overview (fall 2024), page 3",
+          "accessed": "2026-12-25",
+          "quote": "Debt Retirement $3,000,000; Enhance Chapel Experience $150,000; Upgrade Worship Technology $600,000; Priority Needs $3,750,000"
+        }
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "8 listed (5 real, 3 demo). This church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?ein=440579859",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Registered as The Summit Church of Lees Summit, EIN 44-0579859. No Form 990 on file."
+    },
+    {
+      "source_type": "other",
+      "query": "Look-alike check: 'Summit Church' in Missouri and nationally",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Rejected: The Summit Church in Durham NC; Summit Church in Rogersville MO; Summit Park Church and Summit Woods Baptist in Lee's Summit; Lee's Summit Community Church."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thesummit.church/ (about, give, events, blog and campaign pages)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One campus with an auditorium and a chapel. No denomination stated. No budget or annual report published."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thesummit.church/s/Cigis-Copy-of-Waymakers-Capital-Campaign-Overview.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Pages 1 to 4 read. Annual giving, debt, campus value, building cost, past campaigns, exit from the denomination and campaign goals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thesummit.church/blog/oc4xj3qy4fdk2wdu6vimdfuuhnpdme",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Debt as of June 30, 2026 and target date to clear it."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thesummit.church/biggive",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Over $60,000 to nonprofits in the past year, and counts of meals and boxes."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.thesummit.church/events/all-church-conference",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Announces a vote on the 2027 budget on November 8, 2026. The budget is not posted."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%273381+NW+CHIPMAN%25%27&outFields=*&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One parcel, market value 9,413,900, tax year 2024, exempt as religious. Owner shown under the former United Methodist name."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Jackson County parcels, owner name with SUMMIT CHURCH, then METHODIST, whole county",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "None under SUMMIT CHURCH. Only the Chipman Road parcel matches under METHODIST."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the county deed site's rules for automated readers (its robots file) turn them away. Opened before that rule was noticed; nothing from it is used here. On the to-do list."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202503169349309125/IRS990ScheduleI",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Truman Heartland Community Foundation 2024: 25,400 to this church. Name line also gives Lee's Summit United Methodist Church. EIN and address match."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://www.growyourgiving.org/wp-content/uploads/2025/12/990-GKCCF-2024.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2024: 25,000 to this church. EIN and address match."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.moumethodist.org/conferencejournals",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Missouri Conference journals. The site refuses AI readers, so they were not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.umdata.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Opens in a browser, but its terms of service (updated July 2024) bar any robot or automated access and limit republishing its content, so no church figures were read."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "ECFA member, The Summit Church Lee's Summit",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Member search for Summit: The Summit Church in Durham, NC is listed, a different church. This one is not."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "MinistryWatch, The Summit Church Lee's Summit",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Web search found no profile for this church."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.kshb.com/news/local-news/lees-summit-church-pays-off-every-student-lunch-debt-in-the-lees-summit-school-district",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the station's terms bar robots and copying its articles. Opened before those terms were read; nothing from it is used here."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.prnewswire.com/news-releases/local-church-pays-nearly-19-000-in-lunch-debt-for-lees-summit-school-district-300977867.html",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: PR Newswire's terms bar robots and republishing. Opened before those terms were read. The church's own copy on Newswire.com is used instead."
+    },
+    {
+      "source_type": "news",
+      "query": "The Summit Church Lee's Summit: lawsuit, budget, sale, construction cost",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No other local story with money figures. Zoning lawsuit stories are about the Durham NC church."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "City permit search is a form for a person. One city file seen, a 2017 public works inspection for the campus, has no dollar value."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "The Summit Church Lee's Summit architect, builder, audio and video installer",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Architect and builder pages describe the campus and the 2020 addition with no cost. No audio or video installer page found."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_found",
+      "date": "2026-12-24",
+      "note": "Searched by name in a browser for SUMMIT CHURCH and THE SUMMIT CHURCH: no aircraft. Current names only."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.newswire.com/news/local-church-pays-nearly-19-000-in-lunch-debt-for-lees-summit-school-21057288",
+      "result": "found",
+      "date": "2026-12-24",
+      "note": "The church's own press release from December 2019, issued through Newswire.com, with its yearly outreach figure. Its rules don't bar automated reading of releases, and don't say whether they may be republished."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "revenue_total",
+      "url": "https://www.umdata.org/",
+      "finds": "Yearly figures from when it was United Methodist",
+      "steps": "Tap Search, choose churches, type Lee's Summit and pick Missouri. Look for the church at 3381 NW Chipman Rd (it may be listed as Lee's Summit or The Summit). Open it and look for financial figures.",
+      "write_down": "Name each amount exactly as the table labels it, with its year",
+      "why": "Person only: the site's terms bar automated readers, and bar publishing its figures without written approval from the denomination's finance office (GCFA).",
+      "minutes": 5
+    },
+    {
+      "field": "expenses_total",
+      "url": "https://www.moumethodist.org/conferencejournals",
+      "finds": "Income, spending, staff pay and payments to the denomination, up to about 2022",
+      "steps": "Open the 2023 journal, then 2022. Find 'Statistics' in the contents, then the church tables. Look under Lee's Summit for Summit or Lee's Summit, not Grace, Aldersgate or Woods Chapel.",
+      "write_down": "Name each amount exactly as the table labels it, with its year",
+      "why": "Person only: the conference website tells AI readers to stay out. One table could fill several empty figures.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://cityview2.iharriscomputer.com/leessummitmoportal/",
+      "finds": "Permits for the campus, including stage, sound or screen work",
+      "steps": "Open the permit search and enter 3381 NW Chipman. Open each building or electrical permit from 2015 on.",
+      "write_down": "Permit number, year, work described and job value. A job value is an approval, not the final cost.",
+      "why": "Person only: the city's permit site blocks AI browsers.",
+      "minutes": 8
+    },
+    {
+      "field": "property_value",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "What land the church sold after fall 2024, and what it kept",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search party names beginning with THE SUMMIT CHURCH. Open any plat or deed from 2025 on.",
+      "write_down": "Date, which lots were sold, acres, and any price printed on the deed (Missouri deeds often leave it out)",
+      "minutes": 6,
+      "why": "Person only: the site's rules turn automated readers away. It is free and needs no account."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Giving, debt, building cost and campaign goals come from the church's own campaign overview and blog; property comes from county records. Denomination statistics from before 2023 are blocked to AI readers."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "Rechecked every source against script 1.6. The two 2019 figures now cite the church's own release on Newswire.com. County deed records were left out, because that site's rules turn automated readers away. FAA registry and ECFA member search checked: nothing found."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

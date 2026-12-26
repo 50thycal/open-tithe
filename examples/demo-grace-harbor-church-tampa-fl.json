@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "slug": "demo-grace-harbor-church-tampa-fl",
+  "demo": true,
+  "church": {
+    "name": "Grace Harbor Church (demo)",
+    "denomination": "Southern Baptist",
+    "city": "Tampa",
+    "region": "FL",
+    "country": "US",
+    "location": {
+      "lat": 27.9506,
+      "lng": -82.4572
+    },
+    "website": "https://example.org/graceharbor",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "contributions": {
+      "status": "sourced",
+      "value": 1320000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://example.org/acp/2024/grace-harbor",
+          "title": "Annual Church Profile 2024 (demo)",
+          "accessed": "2026-12-22",
+          "quote": "Total undesignated receipts: $1,320,000"
+        }
+      ]
+    },
+    "denominational_giving": {
+      "status": "sourced",
+      "value": 79200,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://example.org/acp/2024/grace-harbor",
+          "accessed": "2026-12-22",
+          "quote": "Cooperative Program: $79,200"
+        }
+      ]
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 6250000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/hcpa/search?owner=grace-harbor",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://example.org/hcpa/search?owner=grace-harbor",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    "missions_giving": {
+      "status": "missing"
+    },
+    "revenue_total": {
+      "status": "missing"
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "Grace Harbor Church Tampa",
+      "result": "not_found",
+      "date": "2026-12-22"
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "owner name GRACE HARBOR",
+      "result": "found",
+      "date": "2026-12-22"
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Annual Church Profile lookup",
+      "result": "found",
+      "date": "2026-12-22"
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "demo-user",
+      "agent": "ChatGPT",
+      "protocol_version": "1.0",
+      "kind": "research",
+      "date": "2026-12-22",
+      "summary": "Started: property and denomination report only."
+    }
+  ],
+  "last_updated": "2026-12-22",
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://example.org/recorder-search",
+      "steps": "Search grantor GRACE HARBOR CHURCH, document type Deed of Trust; copy the loan amount of any recorded since 2015.",
+      "why": "search form needs a full browser"
+    }
+  ]
+}

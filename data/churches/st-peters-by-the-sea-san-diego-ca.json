@@ -1,0 +1,760 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-peters-by-the-sea-san-diego-ca",
+  "church": {
+    "name": "St. Peter's by the Sea Lutheran Church",
+    "legal_name": "St. Peter's by the Sea Lutheran Church of San Diego, California",
+    "denomination": "Evangelical Lutheran Church in America (Pacifica Synod)",
+    "street_address": "1371 Sunset Cliffs Blvd, San Diego, CA 92107",
+    "city": "San Diego",
+    "region": "CA",
+    "country": "US",
+    "location": {
+      "lat": 32.735629,
+      "lng": -117.25534
+    },
+    "website": "https://stpetersbythesea.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1030511,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 27",
+          "accessed": "2026-12-25",
+          "quote": "Total Revenues 383,082.59"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 29",
+          "accessed": "2026-12-25",
+          "quote": "Preschool: Total Revenues 662,982.53"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 14, 30 and 31",
+          "accessed": "2026-12-25",
+          "quote": "Income For Distribution 5,790.08; 5,860.04; 5,873.64; 5,881.52; Donation for Sanctuary Remodel 3,000.00"
+        }
+      ],
+      "note": "Whole church, with its preschool. Gifts 285,588 + other income 744,923. The preschool brought in 662,983 of it, so the church without the preschool took in 367,528. The church prints two totals: 383,083 for the church and 662,983 for the preschool. The first counts 60,000 paid by the preschool and 3,530 moved from the building fund, both left out here. Added: endowment income, building fund interest, and gifts to special funds. About 12,580 more came into small special funds that the report doesn't explain, so this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 285588,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 27",
+          "accessed": "2026-12-25",
+          "quote": "Total Offerings 266,150.23"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 30",
+          "accessed": "2026-12-25",
+          "quote": "Donation for Sanctuary Remodel 3,000.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-25",
+          "quote": "YTD Receipts: OBEF 6,757.06; TACO 649.64; Designated - Outside Orgs 6,523.37"
+        }
+      ],
+      "note": "Offerings 266,150 + a gift for the sanctuary remodel 3,000 + gifts passed on to charities and the endowment 14,523 + gifts to outreach funds 1,465 + memorial gifts 450. About 12,580 of other special fund receipts (music, coffee, tuition help and others) isn't counted, because the report doesn't say how much of it was gifts. No tuition is in this figure. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 744923,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 29",
+          "accessed": "2026-12-25",
+          "quote": "Tuition 647,644.08; Total Revenues 662,982.53"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 27",
+          "accessed": "2026-12-25",
+          "quote": "Facility Use 6,631.91; Verizon 22,997.17; Parking Lot 16,800.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 14 and 30",
+          "accessed": "2026-12-25",
+          "quote": "Income For Distribution 5,790.08; 5,860.04; 5,873.64; 5,881.52; Interest earned 3,819.79; 1,312.60"
+        }
+      ],
+      "note": "Preschool income 662,983 (tuition 647,644) + endowment income 23,405 + cell antenna rent 22,997 + parking lot rent 16,800 + building use 6,632 + building fund interest 5,132 + vacation Bible school 862 + other 6,111. The endowment income is what the church calls income for distribution, paid out in 2025; part of it is a fixed 4% yearly payout from an investment fund. Leaves out investment gains and the 60,000 the preschool pays the church. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 29944,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "These stewardship opportunities added up to $62,259 in 2025!"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Synod Benevolence $28,923"
+        }
+      ],
+      "note": "The church's own giving total, 62,259, less 32,315 sent to its denomination. It covers gifts from the operating budget, the endowment and special funds, and members' gifts passed on through the church. Made up of grants 15,321, missions 1,808, the homeless shelter 1,545, direct aid 6,124, and 5,146 listed as other needs or not itemized. School supplies, donated food and Christmas gifts have no value given. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 1808,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 20",
+          "accessed": "2026-12-25",
+          "quote": "Navajo Evangelical Lutheran Ministry $ 1808"
+        }
+      ],
+      "note": "A mission school in the Navajo Nation. Gifts to relief programs of the national Lutheran church, 3,392, are under Sent to denomination. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 6124,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Joseph's Storehouse $724"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-25",
+          "quote": "4905 Joseph's Storehouse: YTD Expenses 724.34; Ending Balance 6,652.82"
+        }
+      ],
+      "note": "College scholarships for members 5,400 + emergency help for people in the local community 724, paid from a fund the pastor can use. The emergency help was 3,298 in 2024. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 1545,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-25",
+          "quote": "4942 Interfaith Shelter Costs: YTD Expenses 1,544.72"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 20",
+          "accessed": "2026-12-25",
+          "quote": "provided temporary housing at our church for two weeks in March plus monetary donation"
+        }
+      ],
+      "note": "The church's costs for the Interfaith Shelter Network, which houses recently homeless people at the church. It was 5,783 in 2024. The giving list shows 1,877 for homeless outreach, which also covers a second program. Volunteer time and building use aren't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 15321,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 20",
+          "accessed": "2026-12-25",
+          "quote": "Ocean Beach Loaves and Fishes $8757; Agape San Diego Project $1282; Community Support $565; (LRCC) $200"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Third Avenue Charitable Organization (TACO) $2949; Immigration/Migrant Ministries: $1368"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-25",
+          "quote": "Showers of Blessing-All Souls' Episcopal Church 200.00"
+        }
+      ],
+      "note": "Ocean Beach food pantry 8,757 + Third Avenue meals and services 2,949 + refugee and migrant groups 1,368 + campus ministry and housing 1,282 + other local services 565 + Lutheran camps 200 + a homeless outreach program 200. Includes members' gifts passed on through the church. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 32315,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 27",
+          "accessed": "2026-12-25",
+          "quote": "5000 Synod Benevolence 28,923.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "We provide 11% of our Pledge and Plate and memorial/estate donations to our Synod."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "ELCA Ministries $3392 (World Hunger, Disaster Response, Leaders training, Good Gifts Program)"
+        }
+      ],
+      "note": "Sent to the Pacifica Synod 28,923 + relief and training programs of the national church, the Evangelical Lutheran Church in America, 3,392 = 32,315. The church counts both inside its own giving total of 62,259; here they are kept apart. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 966821,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses 364,477.87"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 29",
+          "accessed": "2026-12-25",
+          "quote": "Preschool: Total Expenses 619,608.06; Shared Cost Contribution 60,000.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 14, 30 and 31",
+          "accessed": "2026-12-25",
+          "quote": "Sanctuary Remodel: Total Expenses 8,610.50; endowment Totals 5,790.08; 5,860.04; 5,873.64; 5,881.52"
+        }
+      ],
+      "note": "Whole church, with its preschool. Church 364,478 + preschool 619,608, less 60,000 the preschool pays the church = 924,086. Plus sanctuary remodel 8,611, endowment grants 17,554 and special funds for outreach and other charities 16,571. Without the remodel work it is 958,210. The preschool's share is 559,608 after the 60,000. Left out: 39,902 of other special fund payments, because the report doesn't say which are spending and which are moves between funds. 19,185 of that is preschool building upkeep. Parts are rounded. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 738648,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 29",
+          "accessed": "2026-12-25",
+          "quote": "Preschool Salary 432,750.16; Employer Payroll Taxes 35,773.47; Health Benefits 28,312.27; Workers Comp Ins 9,213.69"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 27",
+          "accessed": "2026-12-25",
+          "quote": "Church Health Benefits 17,071.32; Employer Payroll Taxes 6,788.01"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Church staff 232,598 + preschool staff 506,050. Covers pay, housing allowance, pension, health cover, payroll taxes and workers' compensation. Leaves out payroll service fees (5,090), substitute musicians and worship leaders (1,705), other preschool staffing costs (2,117), training and mileage. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 85791,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-25",
+          "quote": "Total Building and Maintenance 69,133.81"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 29",
+          "accessed": "2026-12-25",
+          "quote": "Carpet Cleaning 200.00; Facility Expenses 16,457.14"
+        }
+      ],
+      "note": "Church 69,134 + preschool 16,657. Covers insurance, power, water, trash, repairs, cleaning, grounds and 206 of property tax. No loan payments. The 60,000 the preschool pays the church toward shared costs is left out, so nothing is counted twice. Leaves out 19,185 from a preschool upkeep fund that may have been spent or moved. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 10117,
+      "year": 2021,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2021_Annual_Report.pdf",
+          "title": "2021 annual report, page 30",
+          "accessed": "2026-12-25",
+          "quote": "Video/Streaming: YTD Receipts 10,128.98; YTD Expenses 10,117.21"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2021_Annual_Report.pdf",
+          "title": "2021 annual report, page 21",
+          "accessed": "2026-12-25",
+          "quote": "Synod Technology Grant which enabled $10,000 worth of technological upgrades for Live-streaming"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2021_Annual_Report.pdf",
+          "title": "2021 annual report, page 14, endowment",
+          "accessed": "2026-12-26",
+          "quote": "Camera & Audio EQ for Services 1,239.62; 1,119.36; 800"
+        }
+      ],
+      "note": "From 2021: what the church spent on video and streaming equipment, mostly from a 10,000 grant by its synod. At least, because it is one purchase and not the value of everything the church has. Its endowment set aside another 3,159 that year for camera and audio equipment, which isn't added because the report doesn't show it being spent. The 2022 to 2025 reports show only about 212 more. Republishing terms unclear.",
+      "period": "Calendar year 2021",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 8611,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 30",
+          "accessed": "2026-12-25",
+          "quote": "Studio E Architects-progress payments 8,210.50; Forum facilitator fee 400.00; Total Expenses 8,610.50"
+        },
+        {
+          "type": "church_website",
+          "url": "https://stpetersbythesea.org/extra/latest_net/TheFishermansNet.pdf?date=DEC",
+          "title": "Newsletter, December 2026 and January 2027, page 3",
+          "accessed": "2026-12-25",
+          "quote": "Year-to-Date 2026: Sanctuary Remodel: Expenses $38,837.94"
+        }
+      ],
+      "note": "Early planning for a new sanctuary: architects 8,211 and a meeting facilitator 400. Another 38,838 was spent from January to October 2026, not counted here. The church estimates the whole project at 3,679,499; that is a plan, not money spent. On December 31, 2025 it had 260,190 set aside for it. Small door and lock repairs (3,530) are in Building and upkeep. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 1154084,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.sdarcc.gov/content/arcc/home/divisions/assessor/secured-assessment-roll-search.html",
+          "title": "San Diego County Assessor, 2026 roll, parcel 448-342-22-00, 1371 Sunset Cliffs Blvd",
+          "accessed": "2026-12-25",
+          "quote": "Land: $718,003; Improvements: $436,081; Total Assessed Value: $1,154,084; Exemptions: $1,142,544"
+        }
+      ],
+      "note": "The county's assessed value: land 718,003 and buildings 436,081. It is probably far below market value, because California limits yearly increases to 2% unless a property is sold or built on, and the church has owned this land for decades. All but 11,540 is exempt from tax. The site covers the church, preschool and parking, about 1.1 acres by the city's count. Republishing terms unclear.",
+      "period": "As of January 1, 2026"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.sdarcc.gov/content/arcc/home/divisions/assessor/secured-assessment-roll-search.html",
+          "title": "San Diego County Assessor, 2026 roll, parcel 448-342-22-00",
+          "accessed": "2026-12-25",
+          "quote": "1371 SUNSET CLIFFS BLVD SAN DIEGO CA 92107 448-342-22-00"
+        },
+        {
+          "type": "other",
+          "url": "https://www.sandiego.gov/sites/default/files/2025-02/item-3-pc-report-pc-25-005-dish-sunset-cliffs.pdf",
+          "title": "City of San Diego Planning Commission report PC-25-005, PDF pages 43 and 44",
+          "accessed": "2026-12-25",
+          "quote": "PROPERTY OWNER: ST. PETERS BY THE SEA LUTHERAN CHURCH; PARCEL NUMBER: 448-342-22-00"
+        }
+      ],
+      "note": "One parcel in two pieces: the church block and a parking lot across the alley. City plans for a cell antenna name the church as owner and show the same parcel number on both. The county doesn't show owner names online, so land the church might own elsewhere couldn't be searched for. No church-owned house is mentioned in its 2025 report. Republishing terms unclear.",
+      "period": "2026 assessment roll"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1401815,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 26",
+          "accessed": "2026-12-25",
+          "quote": "Total Assets $ 750,509.80"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-25",
+          "quote": "Endowment Fund Assets: Totals 9/30/25 $ 651,305.63"
+        }
+      ],
+      "note": "Cash and savings 750,510 at December 31, 2025 + endowment fund 651,306 at September 30, 2025, the newest date given for it. The church's balance sheet lists only bank and savings accounts, not its land or buildings, and leaves the endowment out. The endowment is run by a committee of the church, not a separate charity. The cash includes 365,740 in building funds and 88,207 held for the preschool. Parts are rounded. Republishing terms unclear.",
+      "period": "December 31, 2025; endowment at September 30, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+          "title": "2025 annual report, page 26",
+          "accessed": "2026-12-25",
+          "quote": "Total Liabilities 0.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://stpetersbythesea.org/sites/default/files/2016_Annual_Report.pdf",
+          "title": "2016 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "Our construction loan of $100,000 was paid in full in October 2016."
+        },
+        {
+          "type": "church_website",
+          "url": "https://stpetersbythesea.org/deeper-and-wider/",
+          "title": "Deeper and Wider campaign page, financing question",
+          "accessed": "2026-12-25",
+          "quote": "keeping the loan at no more than $1.6 million"
+        }
+      ],
+      "note": "The church's balance sheet shows nothing owed at December 31, 2025, and the older reports read, back to 2016, say the same. Its last loan, 100,000 for a remodeled hall, was paid off in October 2016, and its 2025 spending shows no loan payments. The balance sheet lists only bank and savings accounts, and county loan records weren't searched, so this rests on the church's word. It plans a construction loan of up to 1,600,000 for a new sanctuary. Republishing terms unclear.",
+      "period": "At December 31, 2025"
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Deeper and Wider",
+      "goal": 1750000,
+      "period": "Three-year commitments, from fall 2026",
+      "raised": {
+        "status": "no_public_source",
+        "note": "Pledged isn't received. By October 18, 2026 the church had 29 early commitments totaling 1,387,000. A final total was due on December 6, 2026 and isn't posted. The sanctuary fund took in 127,652 from January to October 2026, but the church doesn't say how much of it was campaign money."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://stpetersbythesea.org/news/we-are-on-our-way",
+          "title": "We are on our way",
+          "accessed": "2026-12-25",
+          "quote": "29 early commitments totaling $1,387,000 towards our goal of $1,750,000"
+        },
+        {
+          "type": "church_website",
+          "url": "https://stpetersbythesea.org/deeper-and-wider/",
+          "title": "Deeper and Wider campaign page",
+          "accessed": "2026-12-25",
+          "quote": "Total construction estimate $3,679,499"
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "Evangelical Lutheran Church in America, Pacifica Synod",
+    "relation": "The church's denomination and regional body. The congregation owns its property and keeps its own books. The property would pass to the synod only if the congregation closed."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "30 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=St+Peters+by+the+Sea&state=CA",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Only match is an Episcopal church in Morro Bay, a different church."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=St+Peters+Lutheran&state=CA",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Four matches in Modesto, Lodi and Clovis. None is this church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: ELCA congregation report giving, St. Peter's by the Sea, Pacifica Synod",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No figures for this church came up. The ELCA's site offers totals by synod. The church's own report gives what it sent."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: by the Sea)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch or ECFA, St. Peter's by the Sea Lutheran Church, San Diego",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Open to all readers except admin, search and login pages. Footer says all rights reserved; no reuse terms seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address 1371 Sunset Cliffs Blvd confirmed."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/annual-reports",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Annual reports for 2016 to 2025, public."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2025_Annual_Report-v2_0.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Pages 14, 15, 20, 21 and 26 to 31 read by eye; the rest as text. Its audit committee is made of members; there is no outside audit."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2024_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Fund page 31 read by eye. No equipment purchase."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2023_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Read as text. No liabilities, no equipment purchase."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/Annual%20Report%202022%20WEB%20VERSION%20w%20FINANCIALS_0.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Fund page 29 read by eye: 111.77 spent on video."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2021_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Fund page 30 read by eye: streaming equipment. No liabilities."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2020_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Read as text. No liabilities at the end of 2019 or 2020."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/sites/default/files/extra/constitution/StPetersConstitution-2018.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Read as text. The preschool is an integrated auxiliary of the church; the endowment is held by a church committee."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/deeper-and-wider/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Campaign for a new sanctuary: benchmarks, cost estimate and loan plan."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/news/we-are-on-our-way",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Early commitments as of October 18, 2026."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/news/advent-and-updates",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The campaign total was to be announced on December 6, 2026. No amount given."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/extra/latest_net/TheFishermansNet.pdf?date=DEC",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Newsletter for December 2026 and January 2027. Page 3, the treasurer's figures to October 2026, read by eye."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/bulletins",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Only the December 24, 2026 bulletin is posted. No money figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://stpetersbythesea.org/history",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Land and building history. No current loans."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.sdarcc.gov/content/arcc/home/divisions/assessor/secured-assessment-roll-search.html",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "No sign-in or terms to accept. An earlier look by address found nothing; searching the parcel number 448-342-22-00 worked. The site shows no owner names."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.sandiego.gov/sites/default/files/2025-02/item-3-pc-report-pc-25-005-dish-sunset-cliffs.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "City report on a cell antenna at the church. Its plans give the owner and parcel number."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis-public.sandiegocounty.gov/arcgis/rest/services/sdep_warehouse/PARCELS_ALL/MapServer",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the county's parcel map service asks for a sign-in. Not needed after the parcel was found."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: St. Peter's by the Sea Lutheran, Ocean Beach, sanctuary, shelter, grant, cell tower",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "A 2015 OB Rag story on the parish hall renovation gives no cost. A 2022 San Diego Reader profile gives no figures."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (1371 Sunset Cliffs Blvd, San Diego, CA 92107)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Exact match for the map point."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://stpetersbythesea.org/sites/default/files/2016_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Page 18: the last loan was paid in full in October 2016. The 2018 report shows no liabilities either."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "campaigns",
+      "url": "https://stpetersbythesea.org/news",
+      "finds": "The final total pledged to the new sanctuary campaign",
+      "steps": "Open the newest articles and the newsletter. Look for the total announced on December 6, 2026.",
+      "write_down": "The total pledged, any amount received, the date and the link",
+      "why": "Browser AI or person: it wasn't posted on December 25, 2026.",
+      "minutes": 3
+    },
+    {
+      "field": "production_tech",
+      "url": "https://stpetersbythesea.org/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Watch a recent Sunday service from the link on the home page, or visit. Count cameras, screens, projectors, speakers and stage lights.",
+      "write_down": "The count of each and the date",
+      "why": "Person only: the videos are on YouTube, which bars automated access.",
+      "minutes": 10
+    },
+    {
+      "field": "debt_total",
+      "url": "https://www.sdarcc.gov/",
+      "finds": "Whether any loan is recorded against the church's property since 2016",
+      "steps": "Read the site's rules first. Then open the county's official records search. Look up ST PETERS BY THE SEA LUTHERAN CHURCH as an owner, from 2016 to today, and look for deeds of trust and their releases.",
+      "write_down": "The date, amount and kind of lender for each loan, and whether a release is listed. If there are none, write that.",
+      "why": "These records weren't searched in the first run.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. All 18 figures found. Most come from the church's own 2025 annual report and include its preschool; property is from the county. The stage and camera figure is one 2021 purchase, not everything the church has."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,695 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-congregational-columbus-oh",
+  "church": {
+    "name": "First Congregational Church, United Church of Christ",
+    "legal_name": "First Congregational Church of Columbus Ohio",
+    "denomination": "United Church of Christ",
+    "street_address": "444 E Broad St, Columbus, OH 43215",
+    "city": "Columbus",
+    "region": "OH",
+    "country": "US",
+    "location": {
+      "lat": 39.96363,
+      "lng": -82.988837
+    },
+    "website": "https://www.first-church.org/",
+    "ein": "31-4394163",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "estimated",
+      "value": 2310024,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 51 (file page 54)",
+          "accessed": "2026-12-25",
+          "quote": "Total Revenues $ 1,092,238.53"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "Total Restricted Net Assets $585,155.27 $1,553,771.67 $845,277.52 $1,293,649.42"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 17 (file page 20)",
+          "accessed": "2026-12-25",
+          "quote": "Total All: Spending Actual 245,059.42; Gifts and Bequests 44,105.20"
+        }
+      ],
+      "note": "The church publishes two separate tables and no single total: 1,092,239 for operations and 1,553,772 for money given for set purposes. Added together they count some money twice, so this is a combined figure. It includes 770,554 that came in for building projects, a one-time peak. Not included: endowment investment gains (621,142), because the report mixes gains on paper with real ones. Not audited: the church lists an outside review as still to be done. Republishing terms unclear.",
+      "low": 2262557,
+      "high": 2357491,
+      "period": "January 1 to December 31, 2025",
+      "method": "Operating income 1,092,238.53 less three transfers from the church's own funds (24,389.51 + 46,780.00 + 26,713.56) = 994,355.46. Set-purpose income 1,553,771.67 less money that is a move from the church's own endowment (trustee accounts 116,225.83; West Lot 30,000; park 24,000; flowers 1,591.98; library 1,296.35) and less pledges paid early for 2026 (61,627.02) = 1,319,030.49. Plus gifts made to the endowment 44,105.20. High = 2,357,491. Low takes off another 94,934: the rest of the endowment's yearly payout, in case it was also booked as income in a second fund. The value is the midpoint."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 1005016,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 51 (file page 54)",
+          "accessed": "2026-12-25",
+          "quote": "Total Pledges & Gifts $ 831,539.74"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 26 (file page 29)",
+          "accessed": "2026-12-25",
+          "quote": "Annual Totals $ 70,523.76 $ 133,455.57"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 17 (file page 20)",
+          "accessed": "2026-12-25",
+          "quote": "Total All: Gifts and Bequests 44,105.20"
+        }
+      ],
+      "note": "Pledges and gifts 831,539.74 + special mission offerings 133,455.57 + gifts and bequests to the endowment 44,105.20, less two offerings that are in both lists (Knight Perry 1,506.00 and Legacy Fund 2,578.80) = 1,005,015.71. At least, because 770,554 came in for building projects and the report doesn't split it between gifts and grants. The church's preservation page names a 250,000 grant, a 350,000 community grant and an anonymous 200,000 gift, without dates. Also left out: 61,627 of 2026 pledges paid early. Republishing terms unclear.",
+      "minimum": true,
+      "period": "January 1 to December 31, 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 292416,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 51 (file page 54)",
+          "accessed": "2026-12-25",
+          "quote": "Total USE OF BUILDING & FACILITIES $ 115,794.93; 40255 Interest 23,993.36; 40286 Gifts via The Columbus Foundation 21,862.38"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "80701 Parking Lot West-Revenue 129,600.59"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 46 (file page 49)",
+          "accessed": "2026-12-25",
+          "quote": "CCAD currently provides $95,760 in annual offset payments for its secondary use of 133 parking spaces"
+        }
+      ],
+      "note": "Building use, weddings and north parking lot 115,794.93 + west parking lot 129,600.59 + interest 23,993.36 + money through The Columbus Foundation 21,862.38 + fundraising 229.05 + other 936.00 = 292,416.31. The building line includes a property tax refund. At least, because grants for the building project aren't split from gifts, and the concert fund (76,028) mixes gifts with other income. Money drawn from the church's own endowment is left out. Republishing terms unclear.",
+      "minimum": true,
+      "period": "January 1 to December 31, 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 148805,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57,58 (file page 60, 61)",
+          "accessed": "2026-12-25",
+          "quote": "Total Missions 48,014.68 144,895.42 145,469.97 47,440.13"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 27 (file page 30)",
+          "accessed": "2026-12-25",
+          "quote": "Total amount distributed: $49,766.19"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 54 (file page 57)",
+          "accessed": "2026-12-25",
+          "quote": "50525 B.R.E.A.D. $ 500.00"
+        }
+      ],
+      "note": "Added up from the church's own lines: grants to groups 59,944.84 + direct aid 49,766.19 + community programs 31,639.56 + overseas relief 7,454.60 = 148,805.19. The report's own missions total is 145,469.97. The difference: this figure takes out 11,831.90 of national church offerings (shown under Sent to denomination) and 7,970.80 of small lines that are internal or unclear, and adds aid paid from the endowment. At least, because 12,708 paid from the church's mission and social concerns endowments may be extra. Republishing terms unclear.",
+      "minimum": true,
+      "period": "January 1 to December 31, 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 7455,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57 (file page 60)",
+          "accessed": "2026-12-25",
+          "quote": "80014 World Central Kitchen 1,405.80; 80030 UCC-Church World Service 3,316.80"
+        }
+      ],
+      "note": "Overseas and disaster relief: Church World Service 3,316.80 + a partner charity in India 2,732.00 + World Central Kitchen 1,405.80 = 7,454.60. The report shows no support for individual missionaries. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 49766,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 27 (file page 30)",
+          "accessed": "2026-12-25",
+          "quote": "Utilities in disconnect: $27,706.19; Total amount distributed: $49,766.19; Families helped: 491"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57 (file page 60)",
+          "accessed": "2026-12-25",
+          "quote": "80050 Good Samaritan 14,663.57 25,750.82 28,272.26 12,142.13"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 17 (file page 20)",
+          "accessed": "2026-12-25",
+          "quote": "Good Samaritan Fund 451,826.18 22,067.26 22,067.26"
+        }
+      ],
+      "note": "The Good Samaritan program: help with utility bills, grocery cards, bus passes and ID documents for 491 families. The finance table shows only 28,272.26. Another 22,067.26 was paid from the program's endowment, which the finance table doesn't show. The two add up to 50,339.52, within 573 of the program's own total, which is used here. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 31640,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57 (file page 60)",
+          "accessed": "2026-12-25",
+          "quote": "80000 Bethlehem On Broad Street-Church 18,717.33; 80066 Laundry Love 5,411.18; 80040 Faith Mission Fund 2,678.64; 84029 Largest Table 2,194.42; 80218 Unsheltered Support 1,494.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 58 (file page 61)",
+          "accessed": "2026-12-25",
+          "quote": "80140 First Serves 1,143.99"
+        }
+      ],
+      "note": "Christmas Day meal and gifts 18,717.33 + free laundry nights 5,411.18 + shelter meals 2,678.64 + weekly lunches 2,194.42 + support for people without shelter 1,494.00 + service days 1,143.99 = 31,639.56. The Christmas program also passes some money on to other charities; the report doesn't say how much. Staff time and building use aren't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 59945,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57 (file page 60)",
+          "accessed": "2026-12-25",
+          "quote": "84030 ACLU Ohio Foundation 11,539.33; 84043 Just Bearing Hope 8,700.00; 80045 Gladden Community House Fund 5,698.80; 80003 BREAD 5,383.98"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 54 (file page 57)",
+          "accessed": "2026-12-25",
+          "quote": "50525 B.R.E.A.D. $ 500.00"
+        }
+      ],
+      "note": "Money passed to 25 outside groups, added up from the fund table, plus 500 from the operating budget. The largest: ACLU Ohio Foundation 11,539.33, Just Bearing Hope 8,700.00, BREAD 5,883.98, Gladden Community House 5,698.80, Sanctuary Nights 2,700.00. Left out as internal or unclear: Sacred Earth, Mama Bears, Other Missions, Columbus Pride, Downtowners and three small care lines (7,970.80 together). Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 56317,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 54 (file page 57)",
+          "accessed": "2026-12-25",
+          "quote": "50500 UCC - OCWM - Set Distribution $ 44,085.36; 50505 CUE Seminaries $ 400.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 57,58 (file page 60, 61)",
+          "accessed": "2026-12-25",
+          "quote": "80095 UCC-One Great Hour Of Sharing 4,271.00; 80085 UCC-Neighbors in Need 3,367.60; 80130 UCC-Christmas Fund 2,055.30; 80100 UCC-Strengthen the Church 1,768.00"
+        }
+      ],
+      "note": "To the United Church of Christ: its shared mission fund 44,085.36 + seminaries 600.00 + four national offerings 11,461.90 + hurricane relief 70.00 + extra gifts to the mission fund 100.00 = 56,317.26. The report lists the offerings under missions; they are counted only here. Church World Service, a refugee agency and a partner in India are also under the UCC heading but are separate groups, so they are in Given back. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "expenses_total": {
+      "status": "estimated",
+      "value": 1862887,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 56 (file page 59)",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $ 1,090,902.39"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "Total Restricted Net Assets $585,155.27 $1,553,771.67 $845,277.52 $1,293,649.42"
+        }
+      ],
+      "note": "The church publishes two separate tables and no single total: 1,090,902 for operations and 845,278 from money given for set purposes. This combines them without the transfers. It includes 164,457 for building projects, 77,632 for the Social Justice Park and what look like loan principal payments. Investment fees of 35,938 are left out. The church's own operating result was a surplus of 1,336. Not audited. Republishing terms unclear.",
+      "low": 1794241,
+      "high": 1931534,
+      "period": "January 1 to December 31, 2025",
+      "method": "Low: operations 1,090,902.39 + set-purpose spending 845,277.52 - 26,713.56 that is in both tables (major projects) - 115,225.83 leaving the trustee accounts, treated as all transfers = 1,794,240.52. High: puts the 115,225.83 back as real spending and adds 22,067.26 of aid paid straight from the endowment = 1,931,533.61. The truth is in between, because the trustee accounts hold both real spending and gifts passed on to the endowment. The value is the midpoint."
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 763231,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 52 (file page 55)",
+          "accessed": "2026-12-25",
+          "quote": "Total STAFF COMPENSATION $ 767,477.69"
+        }
+      ],
+      "note": "Pay, payroll tax, pension and insurance for ministers, office, building, music, education and communications staff. The church's own total is 767,478; this leaves out 4,247 of mileage and work costs paid back to staff. Year-end staff gifts from members (15,840) are separate. The 2026 budget is 843,587. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 291114,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 54,55 (file page 57, 58)",
+          "accessed": "2026-12-25",
+          "quote": "Total HOUSE & GROUNDS $ 122,647.40; 50055 General Liability Insurance $ 46,780.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "80311 Parking Lot West-Expenses 67,389.33; 80385 Property-Capital Campaign Expenses 54,297.05"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 46 (file page 49)",
+          "accessed": "2026-12-25",
+          "quote": "The new monthly mortgage payment is $9,910.03."
+        }
+      ],
+      "note": "Utilities, repairs, supplies, security and services 122,647.40 + insurance 46,780.00 + west parking lot 67,389.33 + west lot property account 54,297.05 = 291,113.78. The last two include the mortgage on the west lot; the report doesn't show interest and principal apart, and reading the 54,297.05 as mostly principal is an inference. Building staff pay (87,270) is in staff pay. Not included: 30,559 from a gift fund for the building, and building projects. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://opportunities.ucc.org/CustomerFTP/6265/Attachments/FIRST%20CONGREGATIONAL%20CHURCH.pdf",
+      "note": "No cost or value found for sound, light or camera gear. The church streams both Sunday services, and its 2025 report mentions a weekly sermon video and new security cameras, without amounts. The fund table has no equipment fund. One document was left unopened: the church's profile on a United Church of Christ job site. The denomination's main site turns AI readers away by name, so its other sites were left alone too."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 164457,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "80386 Preservation Grant Project (37.78) 619,553.62 162,000.05 457,515.79; Total Capital Projects 3,979.94 770,553.62 164,457.05 610,076.51"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.first-church.org/preservation/",
+          "title": "Preservation project page",
+          "accessed": "2026-12-25",
+          "quote": "The total cost of repairs has been set at $1 million."
+        }
+      ],
+      "note": "Spent in 2025: 162,000.05 on the first stage of restoring the church building and 2,457.00 on the north parking lot. Much more was due in 2026: the church set the project at 1 million for the rose window, front steps and stonework. Construction began July 20, 2026 and was planned to finish by the end of 2026; no 2026 spending is published yet. The Social Justice Park (77,632 in 2025) is separate, because the report doesn't say how much was building work. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 10444500,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/MapServer/0/query?where=OWNERNME1+LIKE+%27%25FIRST+CONGREGATIONAL%25%27&outFields=PARCELID,SITEADDRESS,OWNERNME1,PCLASS,TOTVALUEBASE&returnGeometry=false&f=json",
+          "title": "Franklin County, OH parcel layer, owner name containing FIRST CONGREGATIONAL",
+          "accessed": "2026-12-25",
+          "quote": "TRUSTEES FIRST CONGREGATIONAL CHURCH, 444 E BROAD ST, TOTVALUEBASE 6062600"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://audr-apps.franklincountyohio.gov/redir/Link/Parcel/01003478800",
+          "title": "Franklin County Auditor, parcel 010-034788, the church building",
+          "accessed": "2026-12-25",
+          "quote": "2026 Auditor's Appraised Value: Total 1,288,900 4,773,700 6,062,600"
+        }
+      ],
+      "note": "County appraised value, 2026, for 16 parcels. The church building at 444 E Broad St is 6,062,600. The other 15 are parking lots, the Social Justice Park and other land next to it, 4,381,900 together. The county appraises a 41,525 square foot stone church by its own method, so this isn't what it would cost to rebuild. 13 parcels are exempt from tax and three are classed as commercial parking lots (317,800 together). Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 16,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/MapServer/0/query?where=OWNERNME1+LIKE+%27%25FIRST+CONGREGATIONAL%25%27&outFields=PARCELID,SITEADDRESS,OWNERNME1,PCLASS,TOTVALUEBASE&returnGeometry=false&f=json",
+          "title": "Franklin County, OH parcel layer, owner name containing FIRST CONGREGATIONAL",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "All 16 are together, between E Broad St, Cleveland Ave, E Gay St and N Ninth St. The owner is written five ways, and the church building is under Trustees First Congregational Church, which the county's own owner search misses unless you start with Trustees. North Congregational (Henderson Rd) and the Congregational Church of Dublin are different churches and aren't counted. Other counties weren't searched. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 6117874,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 17 (file page 20)",
+          "accessed": "2026-12-25",
+          "quote": "12-31-2025 Endowment Balances $6,117,874.23"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 59 (file page 62)",
+          "accessed": "2026-12-25",
+          "quote": "Total Restricted Net Assets ... Ending Balance $ 1,293,649.42"
+        }
+      ],
+      "note": "The endowment at December 31, 2025: 4,259,116 limited to set purposes and 1,858,758 the trustees can direct. At least, because the church publishes no balance sheet, so its bank balance isn't known. The report also shows 1,293,649 left in set-purpose funds, including 610,077 for building projects. That is not added, because some of it nets off past spending on the west parking lot. Republishing terms unclear.",
+      "minimum": true,
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 1168132,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+          "title": "2025 annual report, printed page 46 (file page 49)",
+          "accessed": "2026-12-25",
+          "quote": "As of 12/31/25, the church owes $1,168,131.83."
+        }
+      ],
+      "note": "The mortgage on the west parking lot, bought in 2010 for 2.75 million. The interest rate went from 4 to 6 percent on January 1, 2026, for five years. The church expects to pay it off in 15 to 20 years. The lot's rent helps pay for it. The report mentions no other loan. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Preservation Grant Project campaign",
+      "goal": 200000,
+      "period": "Pledges due September 30, 2026; gifts encouraged by December 31, 2026",
+      "raised": {
+        "status": "no_public_source",
+        "note": "The church hasn't published how much the campaign raised. It is the last part of a 1,000,000 project; the church said in 2026 that it already had 800,000 from two grants and an anonymous gift."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.first-church.org/preservation/",
+          "title": "Preservation project page",
+          "accessed": "2026-12-25",
+          "quote": "church leaders have authorized a campaign to raise at least $200,000"
+        }
+      ]
+    }
+  ],
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?mode=permits&UseSearch=no&pin=01003478800&jur=025&taxyr=2026&LMparent=20",
+        "title": "Franklin County Auditor, permits for parcel 010-034788",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "note": "The county's copy of city permits for the church building only. It shows most without a permit number.",
+    "items": [
+      {
+        "address": "444 E Broad St",
+        "permit": "no permit number shown",
+        "issued": "2018-04-18",
+        "work": "Repoint outside stonework, restore windows, replace worn steel window supports",
+        "job_value": 630000,
+        "main": true
+      },
+      {
+        "address": "444 E Broad St",
+        "permit": "ALTC1801841",
+        "issued": "2018-08-27",
+        "work": "Remodel restrooms"
+      },
+      {
+        "address": "444 E Broad St",
+        "permit": "no permit number shown",
+        "issued": "1998-10-29",
+        "work": "Alterations",
+        "job_value": 225000
+      },
+      {
+        "address": "444 E Broad St",
+        "permit": "no permit number shown",
+        "issued": "1997-06-10",
+        "work": "Interior alterations",
+        "job_value": 200000
+      },
+      {
+        "address": "444 E Broad St",
+        "permit": "no permit number shown",
+        "issued": "1996-06-05",
+        "work": "New roof",
+        "job_value": 428700
+      }
+    ]
+  },
+  "parent_body": {
+    "name": "United Church of Christ",
+    "relation": "The church's denomination. The congregation governs itself, owns its property and publishes its own accounts. The denomination's site is closed to AI readers."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "30 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First+Congregational&state=OH",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "First Congregational Church Of Columbus Ohio, EIN 31-4394163. The other six results are in other cities."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/314394163",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Registered since June 1964. No Form 990, normal for a church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the file names Claude's reader and closes the whole site. Its giving lists and statistics were not opened. Not needed: the church's own report gives what it sent."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://opportunities.ucc.org/CustomerFTP/6265/Attachments/FIRST%20CONGREGATIONAL%20CHURCH.pdf",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: left alone because the denomination's main site turns AI readers away. This host has no robots file of its own. Came up in a search, not opened."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name: Congregational)",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Two results, neither this church."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: MinistryWatch First Congregational Church Columbus Ohio",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile found."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.first-church.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Open to readers except one internal file. No terms of use found."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.first-church.org/wp-content/uploads/2026/02/2025-Annual-Report-copy-use.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Main source, 65 pages. Finance pages 15 to 29 and 38 to 62 read as page images. Text readers stop at page 51, before the spending tables."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.first-church.org/wp-content/uploads/2025/01/2024-Annual-Report.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Older year. Its budget tables are stamped CONFIDENTIAL although the file is public, so no figures were taken from it."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.first-church.org/preservation/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Project cost, funding in hand, campaign goal and construction dates."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.first-church.org/wp-content/uploads/2026/08/church-grant-fundraising-general-appeal-final-1.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Confirms 800,000 in hand and 200,000 to raise. Amount raised not given."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Giving, About, Building and Grounds, Worship, Weddings, Help Desk, News, Justice and Mercy pages",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No budget, and no equipment cost. Services are streamed at 9 and 11 a.m."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/MapServer/0/query?where=OWNERNME1+LIKE+%27%25FIRST+CONGREGATIONAL%25%27&outFields=PARCELID,SITEADDRESS,OWNERNME1,PCLASS,TOTVALUEBASE&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "16 parcels. No robots file or terms on the county's map server."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://property.franklincountyauditor.com/_web/search/commonsearch.aspx?mode=owner (First Congregational)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "15 parcels. Misses the church building, which is under Trustees First Congregational Church. No robots file; accuracy disclaimer only."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Parcel layer: owner containing FIRST CONG or GLADDEN PARK, or tax bill sent to 444 E BROAD",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Same 16 parcels, nothing more."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?mode=permits&UseSearch=no&pin=01003478800&jur=025&taxyr=2026&LMparent=20",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The county's copy of city permits, to 2019. The 2026 work isn't on it yet."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "web searches: First Congregational Church Columbus Ohio with livestream, cameras, sound system, audio upgrade",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No installer or cost found."
+    },
+    {
+      "source_type": "news",
+      "query": "web searches: First Congregational Church Columbus Ohio with rose window, restoration, National Fund for Sacred Places, Columbus Foundation",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No news story with other figures about this church's money. One result was about a different historic building."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not opened: using it means agreeing to be monitored. Nothing suggests the church owns an aircraft."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=444+E+Broad+St%2C+Columbus%2C+OH+43215&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Address match."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://opportunities.ucc.org/CustomerFTP/6265/Attachments/FIRST%20CONGREGATIONAL%20CHURCH.pdf",
+      "finds": "Any cost given for sound, streaming or camera equipment",
+      "steps": "Open the PDF and search it for sound, stream, camera, video and technology.",
+      "write_down": "Each amount, what it paid for, the year and the page number",
+      "why": "Person only: the denomination's main site turns AI readers away.",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.first-church.org/worship/",
+      "finds": "What sound, light and camera equipment the church uses",
+      "steps": "On a visit or on the Sunday stream, count what you can see in the sanctuary.",
+      "write_down": "A count of cameras, speakers, microphones, screens and stage lights",
+      "why": "Person only: the stream is on YouTube, whose terms bar automated access.",
+      "minutes": 15
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Most figures come from the church's own 2025 annual report; property from the county. Total income and total spending are estimates that combine two tables the church publishes separately."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

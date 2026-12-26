@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "slug": "allen-chapel-ame-kansas-city-mo",
+  "church": {
+    "name": "Allen/St. John AME Church (Allen Chapel)",
+    "legal_name": "Allen Chapel A M E Church",
+    "denomination": "African Methodist Episcopal Church",
+    "street_address": "4125 Benton Blvd, Kansas City, MO 64130",
+    "city": "Kansas City",
+    "region": "MO",
+    "country": "US",
+    "location": {
+      "lat": 39.0511,
+      "lng": -94.54686
+    },
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2024,
+  "fields": {
+    "revenue_total": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No income figure was found."
+    },
+    "contributions": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. The Greater Kansas City Community Foundation's lists of grants over $5,000 for 2024 and 2025 don't name this church. Smaller gifts, and gifts through other foundations, could exist."
+    },
+    "other_income": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. Directories list a child care food program at this address (Allen-Chapel Child Care Food Program), with no amounts. Whether it still runs is not confirmed."
+    },
+    "giving_outside_total": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No outreach or missions total was found."
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No missions figure was found."
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No direct aid figure was found."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. A directory mentions community service, with no amounts."
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No gifts to other groups are published."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The AME Church asks each regional conference for a yearly General Budget amount, and publishes it per conference, not per church. This church's share was not found. The conference total is shown separately as context."
+    },
+    "expenses_total": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. The State Historical Society of Missouri holds this church's budgets and financial reports for 1974 to 1981 on paper, too old to use here."
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No pay total was found."
+    },
+    "facilities_costs": {
+      "status": "no_public_source",
+      "note": "The church's own website is no longer online, no Form 990 was found, and the denomination publishes no money figures per church. No yearly cost for utilities, insurance or upkeep was found."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.facebook.com/p/Allen-St-John-AME-100088814901351/",
+      "note": "No installer case study, job post or news story names any equipment. The church has a Facebook page, which was not opened because Facebook bars automated reading. A person can look there for pictures of the room."
+    },
+    "capital_projects": {
+      "status": "no_public_source",
+      "note": "No project cost was found. The church moved to this address in 1960. The city's permit pages turned the AI browser away, but permits don't show what was actually paid."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 185000,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%274125%25BENTON%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer, 4125 BENTON BLVD, owner ALLEN CHAPEL A M E CHURCH",
+          "accessed": "2026-12-25",
+          "quote": "\"Comm_Impr\":118700,\"Res_Impr\":0,\"Ag_Land\":0,\"Comm_Land\":66300,\"Res_Land\":0,\"Market_Value_Total\":185000"
+        }
+      ],
+      "note": "County market value, tax year 2024, the newest shown: 118,700 building + 66,300 land (about 1.3 acres). Same value in 2023; 148,000 in 2022. A county market value isn't a sale price or a cost to rebuild. The county layer shows no exemption and a taxable value of 59,200 for 2023 and 2024, but 0 for 2020 to 2022. Whether any tax was billed was not checked, and the layer may be out of date."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%274125%25BENTON%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer, 4125 BENTON BLVD",
+          "accessed": "2026-12-25"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25A+M+E+%25%27+OR+owner_info+LIKE+%27%25AFRICAN+METH%25%27+OR+owner_info+LIKE+%27%25A.M.E.%25%27+OR+owner_info+LIKE+%27%25+AME+CH%25%27&outFields=owner_info,parcel_number,situs_address,landuse_cd_descr,tax_year,Market_Value_Total,Taxable_Value_Total,Exemption,mtgco_name&f=pjson",
+          "title": "Jackson County, MO parcel layer, owner names with A M E, AME, A.M.E. or AFRICAN METHODIST",
+          "accessed": "2026-12-25"
+        }
+      ],
+      "note": "Searched the address, both church names, and every owner name with A M E, AME or African Methodist. Only the church building is listed under Allen Chapel, and nothing under Allen St. John or St. John AME. Land under a different name could be missed. Only Jackson County was searched."
+    },
+    "other_assets": {
+      "status": "blocked",
+      "blocked_url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "note": "No savings, investments or vehicles are published. The federal aircraft list was not searched, because its page says that using it means consenting to monitoring, which is left to a person."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Not looked up, which is not the same as no debt. Loans on the building would be in Jackson County's deed records, but that site's rules turn AI readers away. The county parcel layer names no mortgage company, which doesn't rule out a loan."
+    }
+  },
+  "parent_body": {
+    "name": "African Methodist Episcopal Church, Fifth Episcopal District, Midwest Conference",
+    "relation": "The regional conference this church belongs to. It collects the denomination's yearly budget from its churches. AME rules say local trustees hold church property in trust for the conference; the county lists the church itself as owner.",
+    "figures": [
+      {
+        "label": "General Budget amount asked of the Midwest Conference (2022 report)",
+        "value": 271503.84,
+        "year": 2022,
+        "covers": "All AME churches in the Midwest Conference together, not this church. Republishing terms unclear.",
+        "sources": [
+          {
+            "type": "denomination_report",
+            "url": "https://www.ame-church.com/reports/General_Board_Docs_2022/District%20Reports/2022%20Fifth%20District%20Report%20-%20COB%20-%20FINAL%20-%20rev.%206-20-22.pdf",
+            "title": "2022 Fifth District Report to the Council of Bishops, section 3",
+            "accessed": "2026-12-25",
+            "quote": "The amount of the General Budget Fund apportioned"
+          }
+        ]
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ame5.org/midwest-conference/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Identity: the AME district lists the church as Allen/St. John A.M.E. Church, 4125 Benton Boulevard, Kansas City, MO 64130. A separate Allen Chapel AME is at 3421 N 29th St, Kansas City, KS, and is not this church."
+    },
+    {
+      "source_type": "other",
+      "query": "https://files.shsmo.org/manuscripts/kansas-city/K0820.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "State Historical Society of Missouri. Organized 1863, moved to 4125 Benton in 1960. Paper files include budgets and reports for 1974 to 1981; only the list is online."
+    },
+    {
+      "source_type": "propublica",
+      "query": "OpenTithe 990 lookup, MO: Allen Chapel; African Methodist Episcopal Kansas City",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No entry for this church. The one match, Bethel AME (EIN 43-1406259), is a different church. No EIN was found for Allen Chapel."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/ (name search and full-text search)",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site's robots rules close its search pages. Its filing pages are open and were used."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202623189349303682/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2025, grants over $5,000. Searched for Allen, Benton and Methodist Episcopal. No line for this church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/full_text/202533189349314033/IRS990ScheduleI",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Greater Kansas City Community Foundation 2024. Searched for Allen, 4125 B and AME Church. No line for this church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ame-church.com/reports/General_Board_Docs_2022/District%20Reports/2022%20Fifth%20District%20Report%20-%20COB%20-%20FINAL%20-%20rev.%206-20-22.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "AME Fifth District report to the bishops, June 2022. Gives the General Budget per conference, not per church. Doesn't name this church. No terms seen in the report: republishing unclear."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ame5.org/wp-content/uploads/2025/10/2025-5thD-AC-Series-Booklet.pdf and the 2024 booklet",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Conference booklets for 2024 and 2025 name Allen St. John in committee lists. No money figures."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ame5.org/wp-content/uploads/2021/06/Technical-Manual-2021.pdf",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Says finance reports are given at the conference and filed with its secretary. No figures."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: AME Midwest Conference minutes, statistics or budget per church",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Only paper archives of older minutes came up."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%274125%25BENTON%25%27&outFields=*&f=json",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Parcel 31-330-29-62-00-0-00-000, owner Allen Chapel A M E Church. The data layer shows no terms of use. The other match, 4125 South Benton Ave, belongs to the city Land Bank."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25A+M+E+%25%27+OR+owner_info+LIKE+%27%25AFRICAN+METH%25%27+OR+owner_info+LIKE+%27%25A.M.E.%25%27+OR+owner_info+LIKE+%27%25+AME+CH%25%27&outFields=owner_info,parcel_number,situs_address,landuse_cd_descr,tax_year,Market_Value_Total,Taxable_Value_Total,Exemption,mtgco_name&f=pjson",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "All AME owner names in Jackson County. One parcel for Allen Chapel, none for Allen St. John or St. John AME."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://aumentumweb.jacksongov.org/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the site's robots rules turn automated readers away (checked in an earlier run, Dec 24, 2026). Not opened. On the to-do list."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.allenchapelkc.org/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The address directories give for this church now shows a parked-domain page. No current website was found."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://web.archive.org/ copy of allenchapelkc.org",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the archive could not be opened from here, so older pages were not read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.facebook.com/p/Allen-St-John-AME-100088814901351/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: Facebook's terms bar automated reading. Not opened. On the to-do list."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Searched Allen Chapel and Allen St. No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch Allen Chapel AME, Allen St. John AME",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: Allen Chapel AME and Allen St. John AME, Kansas City, Missouri: building, grant, loan, repair, donation, food pantry",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Stories found give no money figure for this church."
+    },
+    {
+      "source_type": "news",
+      "query": "https://martincitytelegraph.com/church-hill-one-of-kansas-citys-first-black-communities/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "History of the church and its earlier buildings at 10th and Charlotte. No costs."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.growyourgiving.org/wp-content/uploads/2025/01/Kansas-City-Regional-COVID-19-Response-and-Recovery-Fund-Final-Report.pdf",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "This church is not on the list of groups supported."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.kcmo.gov/city-hall/departments/city-planning-development/compass-kc-the-new-permitting-system",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the city site answered Access Denied in the browser. Permits would not fill a figure here."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web searches for the church's sound, lighting or building projects",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing names this church."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Stopped: the page says use means consent to monitoring. Nothing was searched. On the to-do list."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (4125 Benton Blvd, Kansas City, MO 64130)",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Coordinates for the address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "other_assets",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "finds": "Whether the church owns an aircraft",
+      "steps": "Read the notice on the page and go on only if you agree. Type ALLEN CHAPEL in Name and tap Submit. Then try ALLEN ST JOHN. Count only Kansas City, MO results.",
+      "write_down": "None found, or each aircraft's make, model and year",
+      "why": "Person only: the page says that using it means consenting to monitoring.",
+      "minutes": 3
+    },
+    {
+      "field": "contributions",
+      "url": "https://projects.propublica.org/nonprofits/",
+      "finds": "Foundation gifts to the church, listed in the foundations' tax returns",
+      "steps": "Choose the full-text search and pass the human check. Search \"Allen Chapel\" \"Kansas City\", then \"4125 Benton\". Keep only lines with the Benton Blvd address.",
+      "write_down": "Foundation name, tax year, amount and the page link, plus the church's EIN if shown",
+      "why": "Person only: the search shows a human check and its rules turn robots away.",
+      "minutes": 6
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.facebook.com/p/Allen-St-John-AME-100088814901351/",
+      "finds": "What sound, lighting and camera gear the church uses",
+      "steps": "Open the church's Facebook page. Look through photos and service videos for the front of the church. Note only equipment. Don't save pictures of people.",
+      "write_down": "Counts of cameras, screens, stage lights, speakers and mixing desks you can see",
+      "why": "Person only: Facebook's terms bar automated reading.",
+      "minutes": 8
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "Loans on the church building and whether they were paid off",
+      "steps": "Choose Official Public Records, then Search Real Estate Index. Search the name ALLEN CHAPEL, then ALLEN ST JOHN. Look for deeds of trust and releases for 4125 Benton.",
+      "write_down": "Each deed of trust: date, lender, amount; and the date of any release",
+      "why": "Person only: the county site's rules turn AI readers away.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First run. The church now appears as Allen/St. John AME. Two of 18 figures filled, both from the county: one parcel with a 2024 market value of $185,000. No income, giving or spending figure is public. Loans, aircraft and stage equipment are left to a person because those sites turn AI readers away or ask for consent."
+    }
+  ],
+  "last_updated": "2026-12-25"
+}

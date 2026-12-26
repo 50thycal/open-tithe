@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0",
+  "slug": "eastminster-presbyterian-dallas-tx",
+  "church": {
+    "name": "Eastminster Presbyterian Church",
+    "denomination": "Presbyterian Church (U.S.A.), Grace Presbytery",
+    "street_address": "6550 Samuell Blvd, Dallas, TX 75228",
+    "city": "Dallas",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 32.792442,
+      "lng": -96.695588
+    },
+    "website": "https://www.eastminsterdallas.org/",
+    "files_form_990": "unknown",
+    "attendance_estimate": 46
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 330045,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 11 (printed page 2, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Revenue $330,044.79 $278,602.00 $344,424.87"
+        }
+      ],
+      "note": "The church's own operating statement. At least, because it leaves out interest and dividends on most of its investments, and may leave out aid or grants for building work. In 2024 it was 344,425, including 40,068 left in a will. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 310045,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Total Offerings 310,044.55"
+        }
+      ],
+      "note": "The church's own line for regular offerings. At least, because smaller gifts for set purposes, such as 2,390 for helping families in need, are under Other income. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 20000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "4020 Rental Receipts 6,330.00"
+        }
+      ],
+      "note": "Rent 6,330.00 + money taken in by committees 5,235.39 + a breakfast program 2,839.90 + a fund for families in need 2,390.00 + office 2,230.00 + memorials and other small lines 974.95 = 20,000.24. Some of it is gifts. At least, because interest and dividends on most of its investments are outside this statement. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 22843,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file pages 16, 17 and 19 (finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5003 Pleasant Grove Food Pantry 2,700.00; 5011 Pastor's Discretionary Expense 4,467.53; 5464 Neighborhood Breakfast 13,368.34"
+        }
+      ],
+      "note": "Added up from the parts below, all from the church's own statement: missions 600.00 + direct aid 4,467.53 + community programs 14,074.96 + grants 3,700.00 = 22,842.49. At least, because special offerings passed on to charities are outside that statement. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 600,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5008 E. Dallas County Cluster-Guatemala Pastors 200.00; 5009 E. Dallas County Cluster-Guatemala Nutrition 400.00"
+        }
+      ],
+      "note": "Support for pastors (200) and a nutrition program (400) in Guatemala, sent through a group of East Dallas Presbyterian churches. At least, because a 329.18 line called mission programs isn't explained. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 4468,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5011 Pastor's Discretionary Expense 4,467.53"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 2 (printed page 1)",
+          "accessed": "2026-12-26",
+          "quote": "As the pastor, I had many opportunities to help families in need thanks to the Pastor's Discretionary Fund"
+        }
+      ],
+      "note": "Paid from the fund the pastor uses to help families in need: 4,467.53. Members gave 2,390 to it in 2025. A 526.83 line called special needs isn't explained, so it is left out. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 14075,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 19 (printed page 10, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5464 Neighborhood Breakfast 13,368.34; 5467 Christmas Outreach 706.62"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 7 (printed page 6)",
+          "accessed": "2026-12-26",
+          "quote": "For 52 Saturdays out of the year, the crew set up, prepared, served, and ministered to about 80 guests each Saturday."
+        }
+      ],
+      "note": "Free Saturday breakfast 13,368.34 + a Christmas event for residents of a nearby recovery house 706.62 = 14,074.96. Gifts and other money for the breakfast brought in 2,839.90. Volunteer time and use of the building aren't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 3700,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5003 Pleasant Grove Food Pantry 2,700.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 17 (printed page 8, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5012 Presbyterian Children's Homes and Services 1,000.00"
+        }
+      ],
+      "note": "Pleasant Grove Food Pantry 2,700 + Presbyterian Children's Homes and Services 1,000 = 3,700. At least: special offerings passed on to other charities (for example 1,245 collected on Mother's Day and Father's Day) are outside this statement, and so is 1,000 approved for Texas flood relief. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 13892,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 16 (printed page 7, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5001 General Mission 13,392.00; 5002 Theological Education Fund 500.00"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/6_-_june_-_2025_8x10.pdf",
+          "title": "June 2025 newsletter, page 12, Session highlights",
+          "accessed": "2026-12-26",
+          "quote": "Grace Presbytery received $651.66"
+        }
+      ],
+      "note": "General mission 13,392 + the denomination's seminary fund 500 = 13,892. The church's report doesn't spell out where general mission goes; reading it as the yearly payment to the Presbyterian Church (U.S.A.) is an inference. At least, because 652 of a special offering also went to its presbytery, outside this statement. The 2026 budget for the main payment is 4,800. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 319370,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 11 (printed page 2, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Expenses $319,370.31 $309,507.67 $273,547.09"
+        }
+      ],
+      "note": "The church's own operating statement. At least, because it leaves out building work: in 2025 the church put in a stairlift, a wheelchair lift, an access ramp and a kitchen ice maker, and its report gives no cost for them. The operating budget is 333,757 for 2026 and 348,616 (proposed) for 2027. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 137891,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 18 (printed page 9, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Total Payroll 140,052.72"
+        }
+      ],
+      "note": "Pay, housing, benefits and payroll taxes for all staff, most of them part-time. The church's own total is 140,053; this leaves out 2,162 of travel and training costs paid back to staff. Guest preachers and substitute musicians are not included. The 2026 budget is 145,246.97 and the proposed 2027 budget 149,766.12. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 97780,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 20 (printed page 11, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Total House & Property 97,779.71"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 20 (printed page 11, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5481 Insurance 42,172.00; Total Utilities 24,581.73"
+        }
+      ],
+      "note": "Insurance 42,172.00 + utilities, trash and alarm 24,581.73 + building maintenance 15,376.35 + grounds 15,289.63 + pest control 360.00 = 97,779.71. The custodian's pay is in staff pay. Building work in 2025 isn't included. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 3294,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 18 (printed page 9, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "5406 Audio Visual Equipment 3,294.00"
+        }
+      ],
+      "note": "What the church spent on audio and video equipment in 2025. At least, because it isn't the value of everything it has: the church streams its Sunday service and gives no total for its cameras, sound system or screens. Another 4,992.92 was set aside for audio and video improvements at the end of 2025 and is not counted. The organ and pianos aren't counted. Republishing terms unclear.",
+      "period": "January 1 to December 31, 2025",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://church-trends.pcusa.org/church/10817/financials/",
+      "note": "The church's 2025 report lists a stairlift, a wheelchair lift, an access ramp and a kitchen ice maker, with no cost. The denomination's site shows a yearly total for building work, but its terms ask for written permission to reuse its content, so the amount isn't repeated here. A person can open the page. In 2020 a state filing put a larger renovation at 800,000; that is an estimate made before the work, not a cost."
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://www.dallascad.org/SearchAddr.aspx",
+      "note": "Stopped: the county's search list shows the church's property at 6550 Samuell Blvd with a value of N/A, and the county's rules close its property detail pages to automated readers. The church carries its building and improvements on its own books at 1,007,217.92. That is a bookkeeping figure, not what the property is worth."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.dallascad.org/SearchOwner.aspx",
+          "title": "Dallas Central Appraisal District, search by owner name: EASTMINSTER",
+          "accessed": "2026-12-26",
+          "quote": "1 6550 SAMUELL BLVD DALLAS EASTMINSTER PRESBYTERIAN N/A COMMERCIAL"
+        }
+      ],
+      "note": "The church's site at 6550 Samuell Blvd. A search by street address finds the same single property. The church's history describes a 4.1 acre tract. A search for its former name, Calvary Presbyterian, found nothing. Only Dallas County was searched. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 405770,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 21 (printed page 12, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "Total Current Assets 59,098.09; Total Other Assets 346,671.77"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+          "title": "2025 annual report, file page 11 (printed page 2, finance section)",
+          "accessed": "2026-12-26",
+          "quote": "$275,428.99 $183,906.76 $109,565.29 $349,770.46"
+        }
+      ],
+      "note": "Bank accounts 39,098.09 + money market 20,000.00 + investments 329,770.46 + endowment 16,901.31 = 405,769.86. The report also gives the investments as 349,770.46: that figure includes the 20,000 money market. Not counted: 113,524.74 the church holds for a group of East Dallas churches. Investments are at market value. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://dallas.tx.publicsearch.us/",
+      "note": "Not settled, though nothing points to a loan. The December 31, 2025 balance sheet lists 27,921.50 of liabilities in two lines, and neither is a loan: 27,303.87 of grant and insurance money from 2021 water damage and 617.63 for a nursery remodel. No source says the church is debt-free. County loan records weren't read, because that site's rules turn Claude's reader away by name."
+    }
+  },
+  "parent_body": {
+    "name": "Presbyterian Church (U.S.A.)",
+    "relation": "The church's denomination. The congregation keeps its own books and is listed by the county as owner of its property."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "30 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Eastminster&state=TX",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No organization with this name in Texas. Normal for a church, which doesn't have to file. No EIN found."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Closes the site to one search-ranking bot only."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/church/10817/financials/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Has yearly money lines for this church (PIN 10817). Not used: PC(USA)'s terms ask for written permission to reproduce its content."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/church/10817/financials/5/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Four-year summary. Not used, for the same reason."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/page/technical-information-glossary/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "What each line covers. Investment expense is mainly money newly put into savings or investments."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name: Eastminster)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "web search: MinistryWatch Eastminster Presbyterian Church Dallas Texas",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile found."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.eastminsterdallas.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Closes seven pages, such as Worship, About Us and Contact. They were not opened. The PDFs and other pages are open. No terms of use found."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2025_annual_report_-_final.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Main source, 28 pages, read as page images. Address on the cover matches. Page numbers restart in the finance section, so file pages are given too."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.eastminsterdallas.org/uploads/1/0/8/2/108245779/2021_annual_report.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Older year, used to compare the balance sheet: the same two liability lines and no loan."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://www.eastminsterdallas.org/2027-proposed-budget.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2026 approved and 2027 proposed budgets. Actual 2025 results were used instead."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.eastminsterdallas.org/news--events.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "17 of the 18 newsletters listed, October 2024 to December 2026, checked for money items. Only the church's totals were taken. No cost for the lifts, ramp or video equipment."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.eastminsterdallas.org/history.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Former names: Calvary Presbyterian and Meneely Memorial Presbyterian, merged in 1984. No mortgage payoff mentioned."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Home, Stewardship 2027, Budget, Facilities, Money Matters pages",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links to the report and budget. No equipment cost or property value."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.dallascad.org/SearchAddr.aspx (6550 SAMUELL)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "One property, owner Eastminster Presbyterian, value N/A."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.dallascad.org/SearchOwner.aspx (EASTMINSTER, then CALVARY PRESB)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The same one property. Nothing under the former name."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.dallascad.org/ property detail page",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the site's robots file closes addresses that start with /Acct, which are the detail pages."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://dallas.tx.publicsearch.us/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the file names Claude's reader and closes the whole site."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://www.dallasopendata.com/resource/e7gq-4sah.json (street address 6550 SAMUELL)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No permits at this address in the city's open data set."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2021003686",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "State filing, November 2020: restrooms, lift, ramp and two canopies, estimated at 800,000. It gives the street number as 6650. Used in a note only."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "web search: Eastminster Presbyterian Church Dallas sound system, livestream, camera, organ",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nothing about this church. A trade story about an Eastminster church's sound mixer doesn't name Dallas, so it wasn't used."
+    },
+    {
+      "source_type": "news",
+      "query": "web search: Eastminster Presbyterian Dallas donation, pipe burst, tornado, grant, lawsuit",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No story about this church's money or property."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "https://registry.faa.gov/aircraftinquiry/Search/NameInquiry",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Not opened: using it means agreeing to be monitored. Nothing suggests the church owns an aircraft."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6550+Samuell+Blvd%2C+Dallas%2C+TX+75228&benchmark=Public_AR_Current&format=json",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Address match."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "property_value",
+      "url": "https://www.dallascad.org/SearchAddr.aspx",
+      "finds": "What the county says the church's property is worth",
+      "steps": "Type 6550 in Address Number and SAMUELL in Street Name, tap Search, then tap the blue address. Look for the 2026 improvement, land and market values.",
+      "write_down": "Improvement value, land value, total market value and the year. If it shows N/A or 0, write that.",
+      "why": "Person only: the county's rules close its detail pages to automated readers.",
+      "minutes": 4
+    },
+    {
+      "field": "debt_total",
+      "url": "https://dallas.tx.publicsearch.us/",
+      "finds": "Whether any loan is recorded against the church's property",
+      "steps": "Search EASTMINSTER PRESBYTERIAN. Look for deeds of trust and their releases, 1984 to today.",
+      "write_down": "Each deed of trust: date, lender and amount, and the date of any release",
+      "why": "Person only: the site's rules name Claude's reader and close the whole site.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/@eastminsterpresbyteriandal3341",
+      "finds": "What sound, light and camera equipment the church uses",
+      "steps": "Watch part of a recent Sunday service and count what you can see in the sanctuary.",
+      "write_down": "A count of cameras, speakers, microphones, screens and stage lights",
+      "why": "Person only: YouTube bars automated access.",
+      "minutes": 15
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 2025 figures come from the church's own annual report. Its denomination also publishes figures for it, but asks for permission to reuse them, so none are used. Property value, loans and building work are open."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

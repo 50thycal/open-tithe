@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-presbyterian-church-lees-summit-mo",
+  "church": {
+    "name": "First Presbyterian Church of Lee's Summit",
+    "denomination": "Presbyterian Church (U.S.A.), Heartland Presbytery",
+    "street_address": "1625 NW O'Brien Rd, Lee's Summit, MO 64081",
+    "city": "Lee's Summit",
+    "region": "MO",
+    "country": "US",
+    "location": { "lat": 38.918759, "lng": -94.40453 },
+    "website": "https://www.firstchurchls.org/",
+    "files_form_990": "no",
+    "attendance_estimate": 268
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 535163,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, First Presbyterian Church (PIN 9826), Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Total Income line, 2025. Reported by the church to PC(USA) in its Session Annual Statistical Report. 2024: 553,479; 2023: 428,018; 2022: 457,205 (four-year summary at /financials/5/)."
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 511612,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Regular Contribution line, 2025 (2024: 536,913). Bequests and Capital Building Funds lines were 0 in 2024 and 2025; PC(USA) says a zero can mean not reported. Reported by the church to its denomination."
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 23551,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Investment Income 16,812 + Other Income 6,739 = 23,551 (2025). Subsidy Aid 0. Check: 511,612 + 16,812 + 6,739 = 535,163 Total Income. Reported by the church to its denomination."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 18565,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Local Mission 14,382 + Other Mission 4,183 = 18,565 (2025). For 2024 the same lines were 36,962 + 5,825 = 42,787. Per Capita is excluded (it is in denominational_giving). Reported by the church to its denomination."
+    },
+    "missions_giving": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "No source splits given-back money into missions, direct aid, community programs and grants. Church Trends gives only Local Mission and Other Mission (used together in giving_outside_total). Church website, About page and the April 2023 newsletter have no missions amounts. The church's older site has a page for its governing board's reports, which could show this, but it doesn't answer and nobody has read it yet."
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "No source breaks out direct aid. Checked Church Trends financials, the church website and the April 2023 newsletter. The church's older site has a page for its governing board's reports, which could show this, but it doesn't answer and nobody has read it yet."
+    },
+    "community_programs": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "No source breaks out community program costs. Checked Church Trends financials, the church website, the April 2023 newsletter and a news search. The church's older site has a page for its governing board's reports, which could show this, but it doesn't answer and nobody has read it yet."
+    },
+    "grants_to_orgs": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "No source breaks out grants to local charities. Checked Church Trends financials, the church website and the April 2023 newsletter. The church's older site has a page for its governing board's reports, which could show this, but it doesn't answer and nobody has read it yet."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 13130,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Per Capita line, 2025 (2024: 12,127). Per capita goes to the presbytery and higher PC(USA) councils. Reported by the church in its Session Annual Statistical Report, not a record of money received."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 547280,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "denomination_report",
+          "url": "https://church-trends.pcusa.org/church/9826/financials/",
+          "title": "PC(USA) Church Trends, Year At A Glance: Financials",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "2025: Local Program 515,585 + Local Mission 14,382 + Other Mission 4,183 + Per Capita 13,130 + Capital Expenditures 0 = 547,280. The church's own total, 550,371, also counts 3,091 of investment expense. Its 2024 total, counted that way, was 553,527. Reported by the church to its denomination."
+    },
+    "staff_compensation_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "No personnel line in any source opened. Church Trends' four-year summary has a Personnel row with no values; Local Program (515,585 in 2025) includes staff pay but is not split. The church's older site (fpcls.org, with a Session page) did not answer, and its Wayback copy was blocked for this reader. The church files no Form 990."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 20758,
+      "minimum": true,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fpcls.nucleus.church/download/ab313a8a607b32361a2848b1da3737bb850683a5.pdf",
+          "title": "First Press newsletter, April 2023 (summary of March 21, 2023 Session meeting)",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Partial: the yearly insurance premium after the 2023 renewal (deductible raised to save 2,563), as reported in the church newsletter. Utilities, maintenance, cleaning and grounds are not published. Church Trends' Facilities row is empty."
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://www.firstchurchls.org/what-to-expect",
+      "note": "No AV integrator case study, job post or news story names this church's sound, lighting or camera gear (web searches checked). The photo method needs someone to look at photos without people in them; text-only browsing cannot see images. The church has a traditional Main Sanctuary and a contemporary Worship Hall (church history page)."
+    },
+    "capital_projects": {
+      "status": "blocked",
+      "blocked_url": "https://www.fpcls.org/session/",
+      "note": "Church Trends lists Capital Expenditures 0 and Capital Building Funds 0 for 2024 and 2025 (PC(USA) says a zero can mean not reported). No construction-company page, news story or campaign page about recent building work was found. The current building dates from 1997 (church history page). City permit portal not opened (person only); permits would not fill this field by themselves. The church's older site has a page for its governing board's reports, which could show this, but it doesn't answer and nobody has read it yet."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 3046300,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25FIRST+PRESBYTERIAN%25%27&outFields=*&f=json",
+          "title": "Jackson County, MO parcel layer (ArcGIS JSON), owner FIRST PRESBYTERIAN CHURCH",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Market value total for parcel 62-130-01-03-00-0-00-000 (1625 NW OBRIEN RD), tax year 2024: land 1,876,700 + improvements 1,169,600. Taxable 0, exemption E09 Religious. Same value in 2023; 2,437,000 in 2021-2022. About 6.4 acres, land use CHURCH."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2024,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25PRESBY%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Exemption,tax_year&f=json",
+          "title": "Jackson County, MO parcel layer, owner name containing PRESBY",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "note": "Owner searches FIRST PRESBYTERIAN and PRESBY, and situs search OBRIEN, found one parcel for this church. A FIRST PRESBYTERIAN CHURCH parcel at 101 N Pleasant St belongs to the Independence church and is not counted. Cass County (south Lee's Summit) not searched; the church's address is in Jackson County."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 47595,
+      "minimum": true,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fpcls.nucleus.church/download/ab313a8a607b32361a2848b1da3737bb850683a5.pdf",
+          "title": "First Press newsletter, April 2023",
+          "accessed": "2026-12-24"
+        }
+      ],
+      "period": "Cash in bank as of February 28, 2023",
+      "note": "Partial: cash in bank only (current liabilities 7,743 reported alongside). The church also holds investments (2025 investment income 16,812 on Church Trends; the newsletter reports investment gains and losses) but no investment balance is published."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://aumentumweb.jacksongov.org/",
+      "note": "Church Trends has no debt line. The county parcel record shows no mortgage company. Recorder of Deeds documents (deeds of trust and releases) need a name search form (person only)."
+    }
+  },
+  "parent_body": {
+    "name": "Heartland Presbytery, Presbyterian Church (U.S.A.)",
+    "relation": "The church's presbytery. Receives per capita; PC(USA) publishes the church's own Session Annual Statistical Report figures on Church Trends. Holds no local money or land for the church in any record found."
+  },
+  "search_log": [
+    { "source_type": "other", "query": "https://opentithe.vercel.app/api/churches", "result": "not_found", "date": "2026-12-24", "note": "4 churches listed (1 real, 3 demo); this church is not on the site under any name." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=First%20Presbyterian%20Church%20of%20Lee%27s%20Summit&state=MO", "result": "not_found", "date": "2026-12-24" },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=First%20Presbyterian%20Church&state=MO", "result": "not_applicable", "date": "2026-12-24", "note": "15 Missouri results, none in Lee's Summit. Rejected look-alikes." },
+    { "source_type": "propublica", "query": "https://opentithe.vercel.app/api/lookup/990?q=Presbyterian%20Lees%20Summit&state=MO", "result": "not_found", "date": "2026-12-24" },
+    { "source_type": "propublica", "query": "https://projects.propublica.org/nonprofits/search?q=First+Presbyterian+Church+Lees+Summit", "result": "blocked", "date": "2026-12-24", "note": "Site refuses automated readers; the OpenTithe lookup covers the same data." },
+    { "source_type": "irs_form_990", "query": "https://apps.irs.gov/app/eos/", "result": "blocked", "date": "2026-12-24", "note": "Needs JavaScript. Would give EIN and registration only, no field figures, so not on the to-do list." },
+    { "source_type": "candid", "query": "https://www.guidestar.org/profile/43-1149705", "result": "not_applicable", "date": "2026-12-24", "note": "Surfaced in search; it is a different Lee's Summit church (a United Methodist church)." },
+    { "source_type": "other", "query": "web search: \"First Presbyterian Church\" \"Lees Summit\" 64081 grant \"Schedule I\" OR foundation grants 990; and \"First Presbyterian Church\" \"Lee's Summit\" EIN", "result": "not_found", "date": "2026-12-24", "note": "No foundation grant line naming this church found. GrantWatch profile 597725 is a Fargo, ND church (rejected look-alike). EIN not found." },
+    { "source_type": "church_website", "query": "https://www.firstchurchls.org/", "result": "found", "date": "2026-12-24", "note": "Address and giving link; no finance, budget, missions or annual report pages." },
+    { "source_type": "church_website", "query": "https://www.firstchurchls.org/about-us", "result": "found", "date": "2026-12-24", "note": "Confirms Presbyterian Church (USA). No figures." },
+    { "source_type": "church_website", "query": "https://fpcls.nucleus.church/about-us", "result": "found", "date": "2026-12-24", "note": "History: organized 1857; current building completed 1997. No current figures." },
+    { "source_type": "church_annual_report", "query": "https://fpcls.nucleus.church/download/ab313a8a607b32361a2848b1da3737bb850683a5.pdf", "result": "found", "date": "2026-12-24", "note": "April 2023 newsletter with Session summary: Feb 2023 income/expense YTD, cash in bank, insurance premium, per capita." },
+    { "source_type": "church_website", "query": "site:firstchurchls.org OR site:fpcls.nucleus.church budget OR \"annual report\" OR stewardship OR missions OR \"per capita\"; and \"fpcls.nucleus.church/download\" OR \"First Press\" budget personnel", "result": "not_found", "date": "2026-12-24", "note": "No other newsletters, budgets or annual reports indexed." },
+    { "source_type": "church_website", "query": "https://fpcls.nucleus.church/", "result": "blocked", "date": "2026-12-24", "note": "Old site. Tried again in a real browser: it says the site isn't here any more, so there is nothing to read." },
+    { "source_type": "church_website", "query": "https://www.fpcls.org/session/", "result": "blocked", "date": "2026-12-24", "note": "Older church domain did not answer; Wayback copy blocked for this reader. On the to-do list. Tried again in a real browser: still no answer." },
+    { "source_type": "denomination_report", "query": "https://pcusa.org/congregation/first-church-lees-summit-mo", "result": "found", "date": "2026-12-24", "note": "PC(USA) listing: Heartland Presbytery, links to Church Trends PIN 09826." },
+    { "source_type": "denomination_report", "query": "https://church-trends.pcusa.org/church/9826/financials/", "result": "found", "date": "2026-12-24", "note": "2025 and 2024 income and expense lines." },
+    { "source_type": "denomination_report", "query": "https://church-trends.pcusa.org/church/9826/financials/5/", "result": "found", "date": "2026-12-24", "note": "2022-2025 income, expenses, membership, attendance. Facilities, Mission, Personnel rows empty." },
+    { "source_type": "denomination_report", "query": "https://church-trends.pcusa.org/church/9826/overview/", "result": "found", "date": "2026-12-24", "note": "Membership 306, attendance 268 (2025)." },
+    { "source_type": "denomination_report", "query": "https://church-trends.pcusa.org/church/11486/overview/ and /church/9824/overview/", "result": "not_applicable", "date": "2026-12-24", "note": "Other Heartland churches (New Springs, Lee's Summit; Ward Parkway, Kansas City). Rejected." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25FIRST+PRESBYTERIAN%25%27&outFields=*&f=json", "result": "found", "date": "2026-12-24", "note": "1 parcel at 1625 NW OBRIEN RD; a second FIRST PRESBYTERIAN parcel at 101 N Pleasant St is the Independence church (rejected)." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=owner_info+LIKE+%27%25PRESBY%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Exemption,tax_year&f=json", "result": "found", "date": "2026-12-24", "note": "22 Presbyterian-owned parcels in the county; only one for this church." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=situs_address+LIKE+%27%25OBRIEN%25%27&outFields=owner_info,situs_address,parcel_number,Market_Value_Total,Exemption,tax_year&f=json", "result": "found", "date": "2026-12-24", "note": "Only church-owned parcel on O'Brien Rd for this church is 1625 NW OBRIEN RD. Private owners' parcels ignored." },
+    { "source_type": "county_assessor", "query": "https://jcgis.jacksongov.org/arcgis/rest/services/ParcelViewer/ParcelsAscendRelate/MapServer/2/query?where=parcel_number+%3D+%2762-130-01-03-00-0-00-000%27&outFields=*&returnGeometry=true&outSR=4326&f=json", "result": "found", "date": "2026-12-24", "note": "Value history 2020-2024, land use CHURCH, no mortgage company fields." },
+    { "source_type": "county_recorder", "query": "https://aumentumweb.jacksongov.org/", "result": "blocked", "date": "2026-12-24", "note": "Person only (name search form). Not opened. On the to-do list." },
+    { "source_type": "building_permit", "query": "https://cityview2.iharriscomputer.com/leessummitmoportal/", "result": "blocked", "date": "2026-12-24", "note": "Person only (bot block). Not opened. Permits fill no field by themselves, so not on the to-do list." },
+    { "source_type": "building_permit", "query": "https://devservices.cityofls.net/Planning/GetFile/953390", "result": "not_applicable", "date": "2026-12-24", "note": "City planning notice for a different property (100 NE Douglas St)." },
+    { "source_type": "integrator_case_study", "query": "web search: \"First Presbyterian\" \"Lee's Summit\" sanctuary sound system OR lighting OR livestream OR AV install OR organ", "result": "not_found", "date": "2026-12-24", "note": "No case study names this church. A Voss Lighting Lee's Summit page shows a different church (not_applicable)." },
+    { "source_type": "ecfa", "query": "https://ecfa.org/members", "result": "blocked", "date": "2026-12-24", "note": "Person only (search form). Not opened. Membership fills no field, so not on the to-do list." },
+    { "source_type": "ministrywatch", "query": "https://ministrywatch.com/?s=First+Presbyterian+Lee%27s+Summit", "result": "blocked", "date": "2026-12-24", "note": "Site refuses automated readers." },
+    { "source_type": "ministrywatch", "query": "web search: ministrywatch.com \"First Presbyterian Church\" Lee's Summit", "result": "not_found", "date": "2026-12-24", "note": "No MinistryWatch profile for this church in search results." },
+    { "source_type": "news", "query": "web search: \"First Presbyterian Church of Lee's Summit\" news building OR donation OR lawsuit OR loan OR pantry", "result": "not_found", "date": "2026-12-24", "note": "No story about this church's money or property. A Lee's Summit Tribune link redirected to an unrelated domain and was not followed." },
+    { "source_type": "other", "query": "web search: \"Lee's Summit\" \"First Presbyterian\" \"ministry information form\" OR \"church information form\" OR \"pastor nominating committee\" budget", "result": "not_found", "date": "2026-12-24", "note": "A job post on apcenet.org names the church but gives no pay or budget figures." },
+    { "source_type": "faa_registry", "query": "https://registry.faa.gov/AircraftInquiry", "result": "blocked", "date": "2026-12-24", "note": "Person only (name search form). Not opened; nothing suggests the church owns aircraft, so not on the to-do list." },
+    { "source_type": "other", "query": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1625+NW+OBrien+Rd%2C+Lees+Summit%2C+MO+64081&benchmark=Public_AR_Current&format=json", "result": "found", "date": "2026-12-24", "note": "Coordinates for the church address (Nominatim refused automated readers)." }
+  ],
+  "manual_lookups": [
+    {
+      "field": "staff_compensation_total",
+      "url": "https://www.fpcls.org/session/",
+      "finds": "The church's own Session reports or budget, which may show staff pay, building costs, investments, and how mission money is split",
+      "steps": "Open the page on your phone. If it loads, open the newest Session summary, budget or newsletter link. If it doesn't load, open https://www.firstchurchls.org/ and look for a newsletter or annual report link.",
+      "write_down": "Staff or personnel total, building/property total, any building project's cost, mission or local giving lines, investments balance; each with its year and the page link",
+      "why": "Person only: the church's older site wouldn't open for the AI.",
+      "minutes": 5
+    },
+    {
+      "field": "debt_total",
+      "url": "https://aumentumweb.jacksongov.org/",
+      "finds": "The church's building loans and whether they were paid off",
+      "steps": "Choose name search. Type FIRST PRESBYTERIAN CHURCH in Name, set From 1995 and To today, tap Search. Open results whose address or legal text mentions O'BRIEN or LEES SUMMIT; skip the Independence church.",
+      "why": "Person only: the county's deed site turns automated readers away.",
+      "write_down": "Each deed of trust: date, lender type, amount; and the date of any release",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.firstchurchls.org/what-to-expect",
+      "finds": "Sound, lighting and camera gear visible in the church's own photos of its Worship Hall and Main Sanctuary",
+      "steps": "Look at the church's photos of its worship spaces. Count each piece of equipment you can see.",
+      "why": "Person only: counting equipment takes a person's eye.",
+      "write_down": "How many speakers, stage lights, cameras, screens and mixing desks",
+      "minutes": 10
+    }
+  ],
+  "church_response": { "status": "none" },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude (claude-opus-5-5), text-only browsing",
+      "protocol_version": "1.5",
+      "kind": "research",
+      "date": "2026-12-24",
+      "summary": "First run. 2025 income, contributions, given back, per capita and spending from PC(USA) Church Trends (church-reported); one Jackson County parcel; staff pay, gear and debt blocked."
+    },
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "Changed five figures from no public source to source not open yet, because the church's older site hasn't been read."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: investment expense is out of spending."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

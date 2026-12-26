@@ -1,0 +1,39 @@
+name: Visit photos
+description: Photos of a church's stage, lighting or cameras to help estimate equipment value.
+title: "Photos: "
+labels: ["photos"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you upload:** no people in any photo (crop them out or take photos before or after a service), only areas open to the public,
+        never where the church asks visitors not to take photos, and no screens or papers showing names, prayer requests or giving records.
+        Photos that break these rules are deleted.
+  - type: input
+    id: church
+    attributes:
+      label: Church profile link (or name, city and state)
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date the photos were taken
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag the photos here. Say which area each one shows (stage, booth, sanctuary, lobby).
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirm
+      options:
+        - label: No people are visible in any photo.
+          required: true
+        - label: These areas were open to the public and photos were not prohibited.
+          required: true

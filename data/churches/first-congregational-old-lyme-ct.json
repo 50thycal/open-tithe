@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-congregational-old-lyme-ct",
+  "church": {
+    "name": "First Congregational Church of Old Lyme",
+    "denomination": "United Church of Christ",
+    "street_address": "2 Ferry Road, Old Lyme, CT 06371",
+    "city": "Old Lyme",
+    "region": "CT",
+    "country": "US",
+    "location": {
+      "lat": 41.313277,
+      "lng": -72.331274
+    },
+    "website": "https://fccol.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 803644.84,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 20",
+          "accessed": "2026-12-26",
+          "quote": "Total REVENUES $1,014,513.09; ENDOWMENT $134,556.00; CARRYOVER FROM PRIOR YEAR $76,312.25"
+        }
+      ],
+      "note": "The report's own total is 1,014,513.09. Taken out: 134,556.00 drawn from the church's own endowment and 76,312.25 carried over from 2024. Shown as 'at least' because gifts held in separate special-purpose accounts aren't in it. Those accounts took in 606,565.81, but the report doesn't say how much of that was new gifts and how much was money passing through. Investment gains are left out too: the endowment grew by 513,748 in the year, which the report describes as growth plus 25,000 of additions. Republishing terms unclear.",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 769795.88,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 20",
+          "accessed": "2026-12-26",
+          "quote": "Total PLEDGES & OFFERINGS $769,795.88"
+        }
+      ],
+      "note": "Pledges, plate offerings and other gifts to the yearly budget. Includes 30,000 from the Benevolent Society, a church group that raises money through sales and keeps its own accounts. Shown as 'at least' because gifts for special purposes go to separate accounts that the report doesn't break down. Republishing terms unclear.",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 33848.96,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 20",
+          "accessed": "2026-12-26",
+          "quote": "INTEREST & DIVIDENDS $9,030.65; BUILDING USAGE $25,993.80; ONLINE ADDITIONS ($1,175.49)"
+        }
+      ],
+      "note": "Added up: 9,030.65 interest and dividends + 25,993.80 for use of the building - 1,175.49 on a line called 'online additions'. Leaves out the endowment draw (134,556.00) and money carried over from 2024 (76,312.25), which aren't new income. Republishing terms unclear."
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 90715.97,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 24-25",
+          "accessed": "2026-12-26",
+          "quote": "Total MISSION EDUCATION FUND $2,000.00; Total DIRECT PARTNER SUPPORT $6,000.00; Total OUTREACH $42,453.97"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 27",
+          "accessed": "2026-12-26",
+          "quote": "Minister's Discretionary Fund $40,262"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 43",
+          "accessed": "2026-12-26",
+          "quote": "in total for the year 2025, over $290,000 in critical support was made possible"
+        }
+      ],
+      "note": "Added up from the four parts below: 10,000.00 + 40,262 + 2,953.97 + 37,500.00. Shown as 'at least' because it counts only money the report shows going out. The church's own count is higher: 'over $290,000' in the text and 314,428 in a table. Those also include a barn rebuild, the building fund, the denomination's share, money set aside, trips, and gifts received for special causes, about 57,000, without saying how much was paid out in the year. The Benevolent Society's own gifts to charities aren't counted here. Republishing terms unclear.",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 10000,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 24-25",
+          "accessed": "2026-12-26",
+          "quote": "Total MISSION EDUCATION FUND $2,000.00; Total DIRECT PARTNER SUPPORT $6,000.00; Total INTERNATIONAL SUPPORT $2,000.00"
+        }
+      ],
+      "note": "Added up: 2,000 mission education + 6,000 to partner groups + 2,000 international support. Shown as 'at least' because members also gave 35,247 toward two trips, and the report doesn't show what the church itself paid. Part of the given-back total. Republishing terms unclear.",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 40262,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 27",
+          "accessed": "2026-12-26",
+          "quote": "Minister's Discretionary Fund $40,262"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 43",
+          "accessed": "2026-12-26",
+          "quote": "Over the course of the past year this fund has dispersed a little over $40,000 to local families in need."
+        }
+      ],
+      "note": "The ministers' fund for local families in need. The table lists it as giving by members and friends; the text says the fund paid out 'a little over $40,000' in the year. Part of the given-back total. Republishing terms unclear."
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 2953.97,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 25",
+          "accessed": "2026-12-26",
+          "quote": "Total FCCOL PROJECTS $2,953.97"
+        }
+      ],
+      "note": "Church-run projects paid from the budget: 1,953.97 for meal center supplies + 1,000.00 for the diaper bank. Shown as 'at least' because members also gave 3,524 for the food pantry and 5,122 for the diaper bank, and the report doesn't show what those funds spent. Part of the given-back total. Republishing terms unclear.",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 37500,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 24-25",
+          "accessed": "2026-12-26",
+          "quote": "Total NEW LONDON REGION $25,750.00; Total MIDDLESEX COUNTY $3,250.00; Total CONGREGATION CONNECTIONS $8,500.00"
+        }
+      ],
+      "note": "Added up: 25,750 to groups in the New London area + 3,250 in Middlesex County + 8,500 to other groups, such as food banks. Paid from the church budget. The Benevolent Society's separate gifts aren't included. Part of the given-back total. Republishing terms unclear."
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 14203.25,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 24",
+          "accessed": "2026-12-26",
+          "quote": "UCC SUPPORT $14,203.25"
+        }
+      ],
+      "note": "Support for the United Church of Christ. The church counts it inside its 70,000 benevolence budget; here it's shown on its own and left out of the given-back total. Republishing terms unclear."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 897399.15,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 25",
+          "accessed": "2026-12-26",
+          "quote": "Total EXPENSES $924,860.69; LOAN REPAYMENT $22,118.76; 10% HOLDBACK $5,342.78"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 27",
+          "accessed": "2026-12-26",
+          "quote": "Total Short-Term EXCHANGE ACCOUNTS: Expenses $512,384.22"
+        }
+      ],
+      "note": "The report's own total is 924,860.69. Taken out: 22,118.76 repaid to the church's own endowment and 5,342.78 held back in reserve. Shown as 'at least' because it covers the yearly budget only. Separate special-purpose accounts spent another 512,384.22, not broken down, and the major maintenance account spent 78,527.58. Republishing terms unclear.",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 582233.22,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 21-25",
+          "accessed": "2026-12-26",
+          "quote": "Total MINISTERS $322,370.39; Total MINISTERS SUPPORT & SUPPLY $3,825.00; Total LAY EMPLOYEES $170,680.56; PAYROLL TAX $17,127.62"
+        }
+      ],
+      "note": "Added up: ministers 318,545.39 (their total of 322,370.39 less 3,825.00 for guest preachers and seminars) + office and building staff 170,680.56 + music and church school staff 73,542.65 + payroll tax 17,127.62 + workers' compensation insurance 2,337.00. Includes health cover, pensions, housing, and small car and phone allowances. The value of any church-owned housing isn't counted. Republishing terms unclear."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 167079.36,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 23",
+          "accessed": "2026-12-26",
+          "quote": "Total PROPERTY $177,217.61; MAJOR MAINTENANCE $10,138.25"
+        }
+      ],
+      "note": "The report's property total, 177,217.61, less 10,138.25 of major maintenance, which is counted under building projects. Covers heat, power, insurance, repairs, cleaning and grounds. The loan repayment to the church's own endowment, 22,118.76, isn't included. Republishing terms unclear."
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. The church's 2023 annual report (page 13) says the meetinghouse's audio and video system 'was completely upgraded', with no price. The accounts show only a small yearly line for broadcasting services: 905.00 in 2025. That is a running cost, not the value of the equipment. Annual reports for 2018 to 2025 were checked, and a web search found no installer's story."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 88665.83,
+      "year": 2025,
+      "period": "Calendar year 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 27",
+          "accessed": "2026-12-26",
+          "quote": "MAJOR MAINTENCE ESCROW: Expenses $78,527.58"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 23",
+          "accessed": "2026-12-26",
+          "quote": "MAJOR MAINTENANCE $10,138.25"
+        }
+      ],
+      "note": "Added up: 78,527.58 spent from the major maintenance account + 10,138.25 of major maintenance in the yearly budget. The report lists painting and repairs on the meetinghouse, bathrooms, walkways and work on a barn. Shown as 'at least' because 51,759 given for the barn is listed separately, and the report doesn't say whether that work was paid from this account. Republishing terms unclear.",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 6909900,
+      "year": 2024,
+      "period": "Town revaluation of October 1, 2024, the current values",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/oldlymect/Parcel.aspx?pid=2650",
+          "title": "Town of Old Lyme assessor's database, church parcel at 4 Lyme Street",
+          "accessed": "2026-12-26",
+          "quote": "Appraisal: 2024, Improvements $4,448,600, Land $352,600, Total $4,801,200"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/oldlymect/",
+          "title": "Town of Old Lyme assessor's database, start page",
+          "accessed": "2026-12-26",
+          "quote": "Current assessments represent 70% of full market value as of 10/1/2024."
+        }
+      ],
+      "note": "Appraised values from the October 1, 2024 revaluation: 4,801,200 for the church and 2,108,700 for three church-owned houses together. The houses' details are left out for privacy. The town's page labels a lower number 'Total Market Value' (3,360,900 for the church); that is the 70% used for tax. The same properties were appraised at 5,203,700 before the revaluation. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 4,
+      "year": 2026,
+      "period": "As listed on December 26, 2026",
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/oldlymect/",
+          "title": "Town of Old Lyme assessor's database, owner names",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "The church and three church-owned houses. The houses' details are left out for privacy. The South Lyme chapel linked to the church isn't counted: the town lists a separate owner, Union Chapel. Republishing terms unclear."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 4700460.89,
+      "year": 2025,
+      "period": "December 31, 2025",
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 17",
+          "accessed": "2026-12-26",
+          "quote": "Closing Value** $3,980,542 ... Includes $681,899 in restricted funds."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+          "title": "First Congregational Church of Old Lyme, Annual Report 2025, page 26",
+          "accessed": "2026-12-26",
+          "quote": "Total CURRENT ASSETS $719,918.89"
+        }
+      ],
+      "note": "Added up: endowment 3,980,542 + cash and short-term accounts 719,918.89. The endowment figure includes 681,899 in restricted funds. The church also reports a Preservation Fund of 652,108 for its buildings. That looks like part of those restricted funds, so it isn't added. The Benevolent Society's own 79,929.55 isn't included. Republishing terms unclear."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://recordhub.cottsystems.com/",
+      "note": "Not settled. No loan from an outside lender appears in the reports read, but none says the church is debt-free. The balance sheet for December 31, 2025 lists only 582.69 of payroll items owed, and it leaves out one known loan, so it can't prove there are no others. That loan is owed to the church's own endowment, so it isn't counted as debt: 189,155 borrowed in 2018 to pay off an outside loan, with four yearly payments of about 22,000 left (annual reports for 2018, page 41, and 2025, page 17). The town's deed records would show any mortgage, but the site that holds them turns automated readers away."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "30 churches listed. This one isn't among them."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First+Congregational+Church+of+Old+Lyme&state=CT",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No match. Also tried 'Old Lyme Congregational', 'Old Lyme' (first 15 of 109 results) and 'Benevolent Society Old Lyme'."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fccol.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers. Asks for 10 seconds between visits."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fccol.org",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Confirms 2 Ferry Road, with 4 Lyme Street as the map address. No reuse terms seen."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fccol.org/wp-content/uploads/Annual-Report-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Main source. Money pages 17 to 27 and page 43 read by eye."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fccol.org/wp-content/uploads/Final-Annual-Report-2024.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Used to compare years. No sound or video price."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fccol.org/wp-content/uploads/AnnualReport-2018.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Page 41: the 2018 loan from the endowment."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://fccol.org/annual-reports/ (2019 to 2023 reports)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Checked for sound and video costs and the loan. The text of the 2019, 2021 and 2022 files is garbled; only selected pages of 2021 and 2022 were read by eye. The 2023 report says the audio and video system was upgraded, with no price."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fccol.org/donate/ministry-outreach-funding/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "One yearly giving total, 910,238, with no year named. Not used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fccol.org/community-care/the-benevolent-society/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "A church group with its own accounts. No amounts."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.ucc.org/what-we-do/justice-local-church-ministries/cardd/statistics-and-reports/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the site's robots file names Claude's reader and closes the site to it. The list page was opened before that rule was read; no figures were taken. A person can open the per-church history."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.vgsi.com/oldlymect/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Found the church and three houses it owns. No robots file, terms page or sign-in. Only a copyright line seen."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://recordhub.cottsystems.com/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the town's land records are on this site, and its robots rules turn automated readers away. Found through the town's Land Records page."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Searched 'Congregational': two members, neither this church."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch \"First Congregational Church of Old Lyme\"",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: the church's name with White Elephant Sale, grant, loan, building, donation",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Local stories about the yearly sale. No money figure used from them."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: the church's name with sound, camera and livestream installation",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No installer's story."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Town of Old Lyme building permits",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No online permit search came up in a web search, and none was opened. Building spending comes from the church's own report."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://oldlyme-ct.gov/814/Land-Records",
+      "finds": "Any mortgage on the church's property, and whether it was paid off",
+      "steps": "Open the RecordHub link and choose Old Lyme. Search by name for CONGREGATIONAL CHURCH and FIRST CONGREGATIONAL CHURCH OF OLD LYME, from 2000 to today. Look for mortgages and releases.",
+      "write_down": "Each mortgage: date, lender, amount, and the date of any release. If there are none, write none found. Leave out house addresses",
+      "why": "Person only: the records site turns automated readers away.",
+      "minutes": 10
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://www.ucc.org/what-we-do/justice-local-church-ministries/cardd/statistics-and-reports/",
+      "finds": "Yearly giving and spending the church reported to its denomination",
+      "steps": "Under 11 Year History Reports, open Southern New England. Search the file for OLD LYME and read the newest year.",
+      "write_down": "Year; pledges and offerings; gifts to the denomination; local expenses; total spending",
+      "why": "Person only: the site's robots file closes it to Claude's reader.",
+      "minutes": 8
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/channel/UCHK-f6oqONi8JMRYO68-0AQ",
+      "finds": "What sound, screen and camera equipment the church uses",
+      "steps": "Watch a few minutes of one Sunday service. Count the equipment you can see. Don't note anything about people.",
+      "write_down": "Number of camera angles, screens, stage lights and speakers",
+      "why": "Person only: YouTube's terms bar automated readers.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.7",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. Money figures come from the church's 2025 annual report, read page by page. They cover the yearly budget, so several totals are marked at least. Property comes from the town's records. No price for sound and video equipment was found."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

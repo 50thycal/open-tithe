@@ -1,0 +1,189 @@
+{
+  "version": "1.0",
+  "groups": [
+    {
+      "id": "money_in",
+      "label": "Money in",
+      "blurb": "What the church takes in during the fiscal year."
+    },
+    {
+      "id": "given_back",
+      "label": "Given back",
+      "blurb": "Money that leaves the church to help people and groups outside it."
+    },
+    {
+      "id": "internal",
+      "label": "Spent inside",
+      "blurb": "Money the church spends on itself: staff, building, stage and media."
+    },
+    {
+      "id": "assets",
+      "label": "What it owns",
+      "blurb": "Property and other assets the church holds, and what it owes."
+    }
+  ],
+  "fields": [
+    {
+      "id": "revenue_total",
+      "group": "money_in",
+      "label": "Total income",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "All income for the fiscal year: giving, fees, rent received, school tuition, sales, interest and dividends. Investment gains and money drawn from the church's own savings are not income.",
+      "where": "Form 990 Part I line 12 if the church files one; otherwise the church's own annual report, budget or giving report."
+    },
+    {
+      "id": "contributions",
+      "group": "money_in",
+      "label": "Tithes and offerings",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "Donations from members and visitors (tithes, offerings, campaign gifts).",
+      "where": "Form 990 Part VIII line 1h; church annual report or 'state of the church' giving update; denomination statistical report."
+    },
+    {
+      "id": "other_income",
+      "group": "money_in",
+      "label": "Other income",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "School tuition, facility rental, bookstore or cafe sales, event fees, interest and dividends, and grants the church receives from foundations.",
+      "where": "Form 990 Part VIII; church annual report; school or preschool tuition pages."
+    },
+    {
+      "id": "giving_outside_total",
+      "group": "given_back",
+      "label": "Given back (total)",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "All money that leaves the church to help people and groups outside it in the year: missions, direct aid, free community programs and grants to charities, as one figure. This combined figure is the default. Fill the parts below only when a source breaks them out. Never add a combined line and its own parts together. Money sent to a denomination is not counted here.",
+      "where": "The mission or benevolence line in the church's report to its denomination or diocese (for example PC(USA) 'Local Mission' plus 'Other Mission'); the church's annual report or budget; Form 990 Part IX lines 1-3 if the church files one."
+    },
+    {
+      "id": "missions_giving",
+      "group": "given_back",
+      "label": "Missions",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "Money sent to missionaries, mission agencies and mission trips (trip spending paid by the church, not by participants). Part of Given back (total): fill it only when a source breaks this part out.",
+      "where": "Church missions page, missions budget, annual report; Form 990 Part IX line 1-3 (grants) and Schedule F for foreign grants."
+    },
+    {
+      "id": "benevolence",
+      "group": "given_back",
+      "label": "Direct aid",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "Help given straight to people: rent, utilities, groceries, medical bills, scholarships. Part of Given back (total): fill it only when a source breaks this part out.",
+      "where": "Annual report benevolence line; Form 990 Part IX line 2 (grants to individuals)."
+    },
+    {
+      "id": "community_programs",
+      "group": "given_back",
+      "label": "Community programs",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "Cost of programs open to the public at no charge: food pantry, clinic, tutoring, shelter, recovery groups. Part of Given back (total): fill it only when a source breaks this part out.",
+      "where": "Church outreach pages, annual report, partner charity reports, local news."
+    },
+    {
+      "id": "grants_to_orgs",
+      "group": "given_back",
+      "label": "Grants to local charities",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "Money given to outside charities that are not mission agencies (shelters, food banks, schools). Part of Given back (total): fill it only when a source breaks this part out.",
+      "where": "Annual report; Form 990 Schedule I; partner charity donor lists."
+    },
+    {
+      "id": "denominational_giving",
+      "group": "given_back",
+      "label": "Sent to denomination",
+      "unit": "usd_per_year",
+      "required": false,
+      "help": "Money sent to the church's denomination or network (apportionments, Cooperative Program, assessments, national church offerings). Shown separately because it is not direct community giving.",
+      "where": "Denomination annual statistical report or yearbook; church annual report."
+    },
+    {
+      "id": "expenses_total",
+      "group": "internal",
+      "label": "Total spending",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "Everything the church spent in the fiscal year.",
+      "where": "Form 990 Part I line 18; church annual report or budget."
+    },
+    {
+      "id": "staff_compensation_total",
+      "group": "internal",
+      "label": "Staff pay (total)",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "All salaries, housing allowances, benefits and payroll taxes added together. Guest preachers and outside contractors are not counted. Never list individual people's pay unless it appears on a public Form 990.",
+      "where": "Church budget or annual report (personnel line); Form 990 Part IX lines 5-9."
+    },
+    {
+      "id": "facilities_costs",
+      "group": "internal",
+      "label": "Building and upkeep",
+      "unit": "usd_per_year",
+      "required": true,
+      "help": "Mortgage or rent, utilities, insurance, maintenance, cleaning and grounds.",
+      "where": "Church budget (facilities/operations line); Form 990 Part IX lines 16, 20, 22."
+    },
+    {
+      "id": "production_tech",
+      "group": "internal",
+      "label": "Stage, lights and cameras",
+      "unit": "usd",
+      "required": true,
+      "help": "Value of sound, lighting, LED walls, cameras and streaming gear in the building. Usually an estimate from photos or public install news.",
+      "where": "Integrator case studies (AV install firms publish them), church job posts, news, or a count from the contributor's own photo, which is never shared; see the photo method in the agent protocol."
+    },
+    {
+      "id": "capital_projects",
+      "group": "internal",
+      "label": "Building projects (actual)",
+      "unit": "usd",
+      "required": false,
+      "help": "Money actually spent on new buildings, renovations or campuses. Campaign goals are not spending: they go in the separate campaigns list.",
+      "where": "Building permits (job valuation), construction-company project pages, annual reports, news. Goals from campaign pages go in campaigns, not here."
+    },
+    {
+      "id": "property_value",
+      "group": "assets",
+      "label": "Property value",
+      "unit": "usd",
+      "required": true,
+      "help": "Assessed or market value of all parcels the church owns, added together.",
+      "where": "County assessor or appraisal district parcel search by address and owner name; most list exempt church parcels with a value. Not without the main campus (house rule 8)."
+    },
+    {
+      "id": "property_parcels",
+      "group": "assets",
+      "label": "Parcels owned",
+      "unit": "count",
+      "required": true,
+      "help": "Number of parcels owned (campuses, parsonages, parking, land held).",
+      "where": "County assessor search by owner name, including variations of the church's legal name."
+    },
+    {
+      "id": "other_assets",
+      "group": "assets",
+      "label": "Other assets",
+      "unit": "usd",
+      "required": false,
+      "help": "Cash, investments, vehicles, aircraft, endowments.",
+      "where": "Form 990 Part X; annual report balance sheet. An aircraft search is a person's lookup, and a separate foundation's money goes in the note only (house rules 5 and 7)."
+    },
+    {
+      "id": "debt_total",
+      "group": "assets",
+      "label": "Debt",
+      "unit": "usd",
+      "required": false,
+      "help": "Mortgages, bonds and loans outstanding. A loan from the church's own fund is not counted.",
+      "where": "What is still owed: annual report or audit; Form 990 Part X line 26; ECFA profile (total liabilities); county recorder deeds of trust and releases; church bond offering documents."
+    }
+  ]
+}

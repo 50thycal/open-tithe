@@ -1,0 +1,589 @@
+{
+  "schema_version": "1.0",
+  "slug": "hill-country-bible-austin-tx",
+  "church": {
+    "name": "Hill Country Bible Church",
+    "legal_name": "Hill Country Bible Church of Austin",
+    "denomination": "Non-denominational",
+    "street_address": "12124 Ranch Rd 620 N, Austin, TX 78750",
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 30.461163,
+      "lng": -97.819422
+    },
+    "website": "https://www.hcbc.com/",
+    "ein": "74-2389215",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 9467000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 23 (page 25 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Tithes & offerings plus other income: 8,787,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 22 (page 24 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Community impact 422,000; church planting 79,000; global outreach 179,000"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=e0a0bc26-3c39-48c4-92a6-86018ecfe89b",
+          "title": "ECFA member profile, Hill Country Bible Church, Austin, TX",
+          "accessed": "2026-12-25",
+          "quote": "Total Revenue $15,750,525.00 $16,914,894.00 $15,427,977.00 (2023, 2024, 2025)"
+        }
+      ],
+      "note": "At least. Everyday (general) fund 8,787,000 + gifts for community impact 422,000, church planting 79,000 and global outreach 179,000. Another 54,000 in other gifts is left out because it may already be in the general fund, and income outside these funds isn't shown. The year before, from the church's full financial statements as given to ECFA, a group that checks church finances, total income was 15,427,977. The report doesn't explain the drop. A news story says the Steiner Ranch campus became its own church by September 2025. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 9199000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 22 (page 24 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Tithes & offering 8,465,000; total giving 9,199,000"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=e0a0bc26-3c39-48c4-92a6-86018ecfe89b",
+          "title": "ECFA member profile, Hill Country Bible Church, Austin, TX",
+          "accessed": "2026-12-25",
+          "quote": "Cash Donations $15,010,683.00 $15,843,047.00 $14,093,672.00 (2023, 2024, 2025)"
+        }
+      ],
+      "note": "Tithes and offerings 8,465,000 + community impact 422,000 + church planting 79,000 + global outreach 179,000 + other 54,000. Rounded to thousands by the church. The year before it was 14,093,672, from its full financial statements as given to ECFA. The report doesn't explain the drop. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 268000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 23 (page 25 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Tithes & offerings plus other income: 8,787,000"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 22 (page 24 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Tithes & offering 8,465,000; other 54,000"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=e0a0bc26-3c39-48c4-92a6-86018ecfe89b",
+          "title": "ECFA member profile, Hill Country Bible Church, Austin, TX",
+          "accessed": "2026-12-25",
+          "quote": "Other Revenue $739,842.00 $1,071,847.00 $1,334,305.00 (2023, 2024, 2025)"
+        }
+      ],
+      "note": "At least, worked out by subtraction. General fund income 8,787,000 less tithes and offerings 8,465,000 leaves 322,000. 54,000 of that may be the other gifts already counted under Giving received, so it is taken off. The report doesn't say what the income is or show any outside the general fund. The year before, other income was 1,334,305 in the full statements given to ECFA. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 1680362,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$753,472 given to global efforts; $452,311 given to church planting efforts"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$385,367 given to 23 partner ministries; $89,212 given to 115 families"
+        }
+      ],
+      "note": "Global efforts 753,472 + church planting 452,311 + partner ministries 385,367 + help for families 89,212. This is more than the general fund's Outreach spending (944,000), so part was likely paid from gifts for set purposes. The report doesn't say whether any of it covers the church's own staff or its training program for new church leaders. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 1205783,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$753,472 given to global efforts including 43 missionary partners"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$452,311 given to church planting efforts"
+        }
+      ],
+      "note": "Global efforts 753,472 + church planting 452,311, mostly in the Austin area. This is part of Given back, not extra. The report doesn't say how much covers staff or training inside the church. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 89212,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$89,212 given to 115 families through Hill Country's Benevolence Ministries"
+        }
+      ],
+      "note": "Part of Given back, not extra. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No dollar figure. The 2026 report counts 3,200 backpacks, Christmas gifts for 300 children and Thanksgiving meals for 500 families, with no cost. Gifts received for community impact were 422,000, but what was spent isn't shown."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 385367,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 19 (page 21 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "$385,367 given to 23 partner ministries"
+        }
+      ],
+      "note": "Part of Given back, not extra. The report gives no amount for each ministry. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church belongs to no denomination. In 1992 it started the Association of Hill Country Churches, a separate nonprofit. What the church gives it isn't published, and it may be inside the church planting figure."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 8716000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 23 (page 25 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Facilities 2,266,000; Adults & Family 1,989,000; Operations 1,525,000; Outreach 944,000; Weekends & Events 1,992,000"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=e0a0bc26-3c39-48c4-92a6-86018ecfe89b",
+          "title": "ECFA member profile, Hill Country Bible Church, Austin, TX",
+          "accessed": "2026-12-25",
+          "quote": "Total Expenses $15,219,222.00 $15,860,317.00 $14,949,635.00 (2023, 2024, 2025)"
+        }
+      ],
+      "note": "At least. General fund only: facilities 2,266,000 + weekends and events 1,992,000 + adults and family 1,989,000 + operations 1,525,000 + outreach 944,000. Spending from gifts for set purposes isn't shown. The year before, spending from all funds was 14,949,635 in the full statements given to ECFA. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "no_public_source",
+      "note": "The 2026 report has no line for pay; it is spread across the spending groups. The ECFA page gives only program (12,023,433) and administrative (2,926,202) totals for 2025. The church says it is audited every year, but no audit was found on its site. It has no Form 990 on file, normal for a church."
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 2266000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+          "title": "Impact Report, fiscal year 2026, printed page 23 (page 25 of the file)",
+          "accessed": "2026-12-25",
+          "quote": "Facilities 2,266,000 (26%)"
+        }
+      ],
+      "note": "General fund spending on facilities, 26% of that fund. The report doesn't say what is in it, so it may include staff pay. Republishing terms unclear.",
+      "period": "Church fiscal year ended August 31, 2026"
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No cost is published. A lighting maker's story from April 2017 says the main worship room has 114 Chroma-Q Inspire and 66 Inspire Mini house lights, with no price: https://acamericas.com/case-studies/hill-country-bible-church-uses-chroma-q-fixtures-to-inspire/"
+    },
+    "capital_projects": {
+      "status": "no_public_source",
+      "note": "No total for the last five years was found. Older: a local paper says the church finished an 8 million dollar building in Steiner Ranch in September 2019, later given to the church that campus became. A state filing estimated that work at 6,900,000. A search of state building filings showed no newer building work at the main campus."
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 43978412,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R372666",
+          "title": "Williamson Central Appraisal District, R372666, 12124 RR 620, 18.818 acres",
+          "accessed": "2026-12-25",
+          "quote": "2026 total market value $15,631,519"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R577605",
+          "title": "Williamson Central Appraisal District, R577605, 3400 Hatch Rd, 6.074 acres",
+          "accessed": "2026-12-25",
+          "quote": "2026 total market value $11,262,314"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R577604",
+          "title": "Williamson Central Appraisal District, R577604, 3300 Hatch Rd, 18.687 acres",
+          "accessed": "2026-12-25",
+          "quote": "2026 total market value $8,586,387"
+        }
+      ],
+      "period": "2026 tax year",
+      "note": "The county's 2026 market values for eight parcels owned by Hill Country Bible Church of Austin, all in Williamson County: 15,631,519 + 11,262,314 + 8,586,387 + 2,650,000 + 2,512,863 + 2,048,349 + 1,136,980 + 150,000. Two parcels carry buildings at an even 8,000,000 each, so those look like rough values. Hill Country Christian School, a separate nonprofit, shares the campus, so some value may be for school buildings. The Steiner Ranch site is left out: a local paper says it was given to Lakeview Bible Church. Republishing terms unclear."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 8,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R372666",
+          "title": "Williamson Central Appraisal District, R372666, 12124 RR 620, 18.818 acres",
+          "accessed": "2026-12-25",
+          "quote": "2026 total market value $15,631,519"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R055388",
+          "title": "Williamson Central Appraisal District, R055388, FM 1431, Round Rock",
+          "accessed": "2026-12-25",
+          "quote": "9.645 acres, 2026 total market value $2,650,000"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R542617",
+          "title": "Williamson Central Appraisal District, R542617, 2800 RM 1431",
+          "accessed": "2026-12-25",
+          "quote": "3.58 acres, 2026 total market value $150,000"
+        }
+      ],
+      "note": "Six at or next to the main campus, about 52.5 acres, and two vacant pieces on RM 1431 bought in March 2018, about 13.2 acres. Searched by owner name in Williamson and Travis counties. In Travis the only match was a separate church in Pflugerville. Other counties were not searched."
+    },
+    "other_assets": {
+      "status": "no_public_source",
+      "note": "No split of cash, savings or investments is published. ECFA gives one figure for everything the church owned at the end of its 2025 year, 43,644,127, which includes land and buildings, so it isn't counted here."
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://williamsoncountytx-web.tylerhost.net/",
+      "note": "Not settled, though nothing points to a loan. The church's About page says it built its campus \"while staying debt-free\", but the page has no date, and it takes two separate signs to show no debt. Its full financial statements, as given to ECFA, show 679,836 owed in all at the end of its 2025 year. That counts everything, such as unpaid bills, and doesn't say whether any of it is a loan. County loan records weren't read: the county clerk's site turned the AI away."
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "10 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Hill+Country+Bible+Church&state=TX",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Seven groups with a similar name. This one is EIN 74-2389215, with no Form 990 on file, normal for a church."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "No robots file. No reuse terms seen on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/visit",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "One location: 12124 Ranch Rd 620 N. The About page still mentions four campuses."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.hcbc.com/Content/ExternalSite/Assets/HCBC_Impact_Report_2026.pdf",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Impact Report for fiscal year 2026, linked from the Give page. Source of most figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/give",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Fiscal year ends August 31. General fund giving to October 2026: 1,171,000 against a budget of 1,200,000. Says it is audited yearly; no audit posted."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/about",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Says the campus was built while staying debt-free."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/stewardship",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Personal finance classes. No church figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/churchplanting",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Says it has helped plant 45 churches. No dollar figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.hcbc.com/2022/",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "An older annual report address that no longer opens."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-profile/?id=e0a0bc26-3c39-48c4-92a6-86018ecfe89b",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Income, spending, everything owned and everything owed for 2023, 2024 and 2025, from the church's financial statements. No reuse terms seen on the page."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/: Hill Country Bible Church",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Eight parcels owned by Hill Country Bible Church of Austin. Others belong to separate churches."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R372666",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "12124 RR 620, 18.818 acres: 15,631,519 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R577605",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "3400 Hatch Rd, 6.074 acres: 11,262,314 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R577604",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "3300 Hatch Rd, 18.687 acres: 8,586,387 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R055388",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "FM 1431, Round Rock, 9.645 acres, vacant: 2,650,000 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R427535",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Little Elm Trl, 4.22 acres: 2,512,863 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R427533",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "3300 Little Elm Trl, 3.261 acres: 2,048,349 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R427534",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Little Elm Trl, 1.478 acres: 1,136,980 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://search.wcad.org/Property-Detail/PropertyQuickRefID/R542617",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "2800 RM 1431, 3.58 acres, vacant: 150,000 for 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://travis.prodigycad.com/property-search: Hill Country Bible; 4310 N Quinlan Park",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Only a separate church in Pflugerville. The Steiner Ranch address gave no rows, so its owner wasn't confirmed."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://williamsoncountytx-web.tylerhost.net/",
+      "result": "blocked",
+      "date": "2026-12-25",
+      "note": "Williamson County Clerk deed records. The site turned the AI's browser away (error 403)."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB8808475",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Steiner Ranch building, 2018 to 2019, estimated 6,900,000. Now a separate church."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB8808259",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "School gym at the church's address, 2018 to 2019, estimated 6,000,000. Work for Hill Country Christian School, a separate nonprofit, so not counted."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB4804318",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Parking lot at 3300 Little Elm Trail, 2014 to 2015, estimated 804,000. More than ten years old, not counted."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026005579",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Work at One Mission Bible Church, late 2025, estimated 900,000. The filing names Hill Country Bible Church as owner; the county lists the land under One Mission. Not counted."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "City of Cedar Park building permits, official portal",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "The county lists the campus in Cedar Park's tax area, so Austin's open permit data doesn't cover it. No official public permit search was found."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.fourpointsnews.com/2025/09/21/hill-country-bible-becomes-lakeview-bible-church/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "The Steiner Ranch campus became Lakeview Bible Church and was given its building and land. No date or value for the transfer."
+    },
+    {
+      "source_type": "news",
+      "query": "Hill Country Bible Church Austin budget, lawsuit, sale, building",
+      "result": "not_found",
+      "date": "2026-12-25",
+      "note": "Nothing else on the church's money."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://acamericas.com/case-studies/hill-country-bible-church-uses-chroma-q-fixtures-to-inspire/",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "House lights installed, 2017. Counts only, no price."
+    },
+    {
+      "source_type": "propublica",
+      "query": "Association of Hill Country Churches, EIN 81-3624929",
+      "result": "found",
+      "date": "2026-12-25",
+      "note": "Separate nonprofit started by this church. Its own income (261,799 for the year to August 2025) is not counted."
+    },
+    {
+      "source_type": "candid",
+      "query": "GuideStar / Candid",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not opened: its terms bar AI reading."
+    },
+    {
+      "source_type": "faa_registry",
+      "query": "FAA aircraft registry",
+      "result": "not_applicable",
+      "date": "2026-12-25",
+      "note": "Not opened: its page says use means consent to monitoring. No sign of an aircraft in any source."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://williamsoncountytx-web.tylerhost.net/",
+      "finds": "Any building loans and whether they were paid off",
+      "steps": "Open the county clerk's official records search. Search the name HILL COUNTRY BIBLE CHURCH OF AUSTIN. Look for deeds of trust and releases.",
+      "write_down": "Each deed of trust: date, lender, amount; and the date of any release",
+      "why": "Person only: the county clerk's site turned the AI's browser away.",
+      "minutes": 10
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.hcbc.com/visit",
+      "finds": "What sound, lighting, screen and camera equipment is in the worship room",
+      "steps": "Visit the church. In the worship room, count the equipment you can see. No photos needed.",
+      "write_down": "A count of screens, projectors, cameras, stage lights, speakers and mixing desks",
+      "why": "Person only: no cost is published.",
+      "minutes": 15
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.6",
+      "kind": "research",
+      "date": "2026-12-25",
+      "summary": "First research run. Covers only the church at 12124 Ranch Rd 620 N, not the separate churches with a similar name or that it started. Income, giving and spending come from its 2026 Impact Report, which shows the general fund rather than every fund, so some totals are marked at least. Property comes from Williamson County."
+    },
+    {
+      "by": "OpenTithe maintainers",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "correction",
+      "date": "2026-12-26",
+      "summary": "Matched to script 1.8: debt is open again, because only one undated line says there is none."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}
