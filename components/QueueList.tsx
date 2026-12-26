@@ -3,9 +3,15 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { call, day, useAct, useLoad, useMe } from "./api";
+import { fits } from "@/lib/find";
+import { byPlace } from "@/lib/states";
 import RequestChurch from "./RequestChurch";
+import SortBy from "./SortBy";
 
-interface Req { id: string; name: string; city: string; region: string; claimed_by: string | null; claimed_until: string | null; checking: boolean }
+const SORTS = { newest: "Newest", oldest: "Waiting longest", name: "Name", state: "State" };
+type Sort = keyof typeof SORTS;
+
+interface Req { id: string; name: string; city: string; region: string; claimed_by: string | null; claimed_until: string | null; created_at: string; checking: boolean }
 
 export function requestState(r: Req): string {
   if (r.checking) return "Being checked";
@@ -17,9 +23,11 @@ export default function QueueList() {
   const router = useRouter();
   const { data, error, reload } = useLoad<{ requests: Req[] }>(me && me.mode !== "off" ? "queue" : null);
   const [q, setQ] = useState("");
+  const [sort, setSort] = useState<Sort>("newest");
   const { busy, error: actError, act } = useAct();
   if (me?.mode === "off") return <p className="card">Requests aren&apos;t switched on yet.</p>;
-  const list = (data?.requests ?? []).filter((r) => `${r.name} ${r.city} ${r.region}`.toLowerCase().includes(q.trim().toLowerCase()));
+  const list = (data?.requests ?? []).filter((r) => fits(q, r)).sort((a, b) =>
+    (sort === "newest" ? b.created_at.localeCompare(a.created_at) : sort === "oldest" ? a.created_at.localeCompare(b.created_at) : sort === "state" ? byPlace(a, b) : 0) || a.name.localeCompare(b.name));
   const take = (id: string) => {
     if (!me?.user) return router.push(`/account?next=${encodeURIComponent(`/queue/${id}`)}`);
     act(async () => { await call("queue/claim", { id }); router.push(`/queue/${id}`); });
@@ -27,7 +35,7 @@ export default function QueueList() {
   return (
     <>
       <RequestChurch onAdded={reload} />
-      <h2>Requested{data ? ` · ${data.requests.length}` : ""}</h2>
+      {data?.requests.length ? <SortBy title={`Requested · ${data.requests.length}`} options={SORTS} value={sort} onChange={setSort} /> : <h2>Requested{data ? " · 0" : ""}</h2>}
       {error && <p className="err-msg">{error}</p>}
       {actError && <p className="err-msg" role="alert">{actError}</p>}
       {!data && !error && <p className="muted small">Loading…</p>}

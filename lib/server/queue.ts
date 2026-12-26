@@ -1,4 +1,4 @@
-import { getEvery, isHidden } from "@/lib/data";
+import { getChurch, getEvery, isHidden } from "@/lib/data";
 import type { Db, Q, Row } from "./db";
 import type { User } from "./auth";
 import { limit, newId, Say, text, usState, webUrl } from "./util";
@@ -30,10 +30,21 @@ export async function listQueue(q: Q) {
 }
 export const showQueue = (l: Awaited<ReturnType<typeof listQueue>>) => ({ ...l, requests: l.requests.map(current) });
 
+/** Requests that aren't in the queue: still to be looked at, finished, or left out. Whoever asked may come back to the link. */
+const PAST = "select id, state, church_slug from requests where state <> 'open'";
+export const listPast = (q: Q) => q.query(`${PAST} order by created_at desc limit 2000`);
+/** What to tell someone who comes back. A typed-in name isn't repeated, because nobody has looked at it yet. */
+export async function past(r: Row | undefined) {
+  if (r?.state === "pending") return { past: "pending" };
+  const slug = r?.state === "done" && r.church_slug && !(await isGone(r.church_slug)) ? (r.church_slug as string) : null;
+  if (slug) return { past: "done", slug };
+  throw new Say("That request isn't in the queue any more.", 404);
+}
+const isGone = async (slug: string) => !(await getChurch(slug));
+
 export async function oneRequest(q: Q, id: string) {
   const [r] = await q.query(`select ${PUBLIC} from requests r left join users u on u.id = r.claimed_by where r.id = $1 and r.state = 'open'`, [id]);
-  if (!r) throw new Say("That request isn't in the queue any more.", 404);
-  return current(r);
+  return r ? current(r) : past((await q.query(`${PAST} and id = $1`, [id]))[0]);
 }
 
 /** Adds a church. One picked from the map search goes straight in; one typed by hand waits for a person to look at it. */
@@ -61,9 +72,9 @@ export async function addRequest(db: Db, visitor: string, body: Record<string, u
     || (c.lat != null && c.lng != null && metres({ lat: c.lat, lng: c.lng }, r.church.location) < 60)));
   if (known && (await isHidden(known.slug))) throw new Say("That church was taken off the site, so it can't be requested right now.");
   if (known) return { state: "known", slug: known.slug, name: known.church.name };
-  const queued = (await db.query("select name, city, osm_ref, state from requests where state in ('open','pending') and lower(region) = lower($1)", [c.region]))
+  const queued = (await db.query("select id, name, city, osm_ref, state from requests where state in ('open','pending') and lower(region) = lower($1)", [c.region]))
     .find((r) => (ref && r.osm_ref === ref) || key(r.name, r.city) === k);
-  if (queued) return { state: "queued" };
+  if (queued) return { state: "queued", id: queued.id };
 
   const state = ref ? "open" : "pending";
   const made = await db.query(

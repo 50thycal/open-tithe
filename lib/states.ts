@@ -26,3 +26,7 @@ export function typedState(typed: string, exact = false): string {
   const fits = findStates(typed);
   return !exact && fits.length === 1 ? fits[0] : "";
 }
+
+/** By state, then city. */
+export const byPlace = (a: { city: string; region: string }, b: { city: string; region: string }) =>
+  (STATES[a.region] ?? a.region).localeCompare(STATES[b.region] ?? b.region) || a.city.localeCompare(b.city);

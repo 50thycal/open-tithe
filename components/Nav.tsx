@@ -57,7 +57,7 @@ export default function Nav() {
       )}
       {me && me.mode !== "off" && (
         <Link href="/account" className="acct" aria-current={on("/account") ? "page" : undefined}>
-          {me.user ? <><b>{me.user.username}</b> · {me.user.points} pts</> : "Sign in"}
+          {me.user ? <><b>{me.user.username}</b><span> · {me.user.points} pts</span></> : "Sign in"}
         </Link>
       )}
     </header>

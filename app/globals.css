@@ -69,7 +69,9 @@ textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-siz
 code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; }
 pre { white-space: pre-wrap; background: #f1ede6; padding: 12px; border-radius: 10px; overflow-x: auto; }
 
-.acct { font-size: 0.92rem; text-decoration: none; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 18px; border-left: 1px solid var(--line); margin-left: 4px; }
+.acct > b { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.acct > span { flex: none; white-space: pre; }
+.acct { display: flex; min-width: 0; font-size: 0.92rem; text-decoration: none; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 18px; border-left: 1px solid var(--line); margin-left: 4px; }
 .share { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; padding: 6px 2px; margin-left: 4px; font: inherit; font-size: 0.95rem; color: var(--muted); cursor: pointer; }
 .share:hover { color: var(--ink); }
 .news { display: inline-flex; align-items: center; gap: 5px; background: var(--accent); color: #fff; border-radius: 999px; padding: 4px 10px; font-size: 0.86rem; font-weight: 600; text-decoration: none; white-space: nowrap; flex: none; }
@@ -120,6 +122,17 @@ textarea.prose { font: inherit; }
 .sortbar { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; align-items: end; margin-top: 8px; }
 .sortbar label { min-width: 0; }
 .sortbar select { height: 46px; margin-top: 4px; text-overflow: ellipsis; }
+.sorthead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.sorthead h2 { min-width: 0; }
+.sortby { position: relative; flex: none; font-size: 0.86rem; color: var(--accent); padding: 12px 0 12px 8px; margin: -12px 0; cursor: pointer; }
+.sortby span::after { content: "↕"; margin-left: 5px; }
+.sortby select { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; opacity: 0; cursor: pointer; }
+.sortby:focus-within { outline: 2px solid var(--accent); outline-offset: -6px; border-radius: 8px; }
+.findbox { margin: 16px 0; }
+.findbox label { display: block; font-weight: 700; margin-bottom: 6px; }
+.findbox > input { padding: 14px; border-color: var(--accent); }
+.findbox .row:first-child { margin-top: 10px; }
+.findbox .card { margin-top: 10px; }
 .flip { width: 46px; height: 46px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--accent); font: inherit; font-size: 1.15rem; font-weight: 600; cursor: pointer; }
 .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.15rem; font-weight: 700; background: #f1ede6; padding: 14px; border-radius: 10px; text-align: center; overflow-wrap: anywhere; }
 .seg { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }

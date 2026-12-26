@@ -150,7 +150,13 @@ for (const username of ["robin", "alex"]) {
 
 // Requests: typed-in ones wait for a reviewer.
 const name = `Test Chapel ${tag}`;
-assert.equal(ok(await visitor("queue/add", { name, city: "Omaha", region: "NE" })).state, "pending");
+const asked = ok(await visitor("queue/add", { name, city: "Omaha", region: "NE" }));
+assert.equal(asked.state, "pending");
+// Whoever asked can come back to its page at every stage, signed in or not. Nobody else learns a name that hasn't been looked at.
+const stages = async () => { const a = await visitor("queue/item?id=" + asked.id), b = await sam("queue/item?id=" + asked.id); assert.deepEqual(a, b); const { status, ...r } = a; assert.equal(status, 200); return r; };
+assert.deepEqual((await stages()), { past: "pending" });
+{ const again = ok(await visitor("queue/add", { name, city: "Omaha", region: "NE" })); assert.equal(again.state, "queued"); assert.equal(again.id, asked.id); }
+assert.equal((await visitor("queue/item?id=nothing")).status, 404);
 for (const region of ["", "Nebraska", "ZZ", "constructor"]) assert.equal((await visitor("queue/search", { name, city: "Omaha", region })).status, 400, `state "${region}"`);
 assert.equal((await visitor("queue/add", { name, city: "Omaha", region: "Nebraska" })).status, 400);
 assert.deepEqual(ok(await visitor("queue/search", { name, city: "Omaha", region: "NE" })).places, []);
@@ -161,6 +167,7 @@ assert.equal((await sam("review")).status, 404);
 assert.equal((await sam("review/decide", { id: "x", accept: true })).status, 404);
 const id = ok(await casey("review")).requests.find((r) => r.name === name).id;
 ok(await casey("review/request", { id, accept: true }));
+assert.equal(id, asked.id); assert.equal((await stages()).name, name);
 assert.equal((await visitor("queue/claim", { id })).status, 401);
 assert.equal(ok(await sam("queue/claim", { id })).claimed_by, `sam-${tag}`);
 assert.equal((await casey("queue/claim", { id })).status, 409);
@@ -175,7 +182,7 @@ assert.equal((await casey("queue/claim", { id })).status, 409);
     const { churches } = await (await fetch(`${BASE}/api/churches`)).json();
     const n = churches.length, found = churches.reduce((a, c) => a + c.figures_found, 0), total = churches.reduce((a, c) => a + c.figures_total, 0);
     const home = await plain("/"), list = await plain("/progress");
-    assert.ok(home.includes(`${n} churches started`) && home.includes(`${found} of ${total} figures found`), `the home page doesn't say ${n} and ${found} of ${total}: ${home.slice(0, 700)}`);
+    assert.ok(home.includes(`${n} churches started`) && home.includes(`${found} of ${total} figures found`) && home.includes(`${churches.filter((c) => c.figures_found === c.figures_total).length} with all figures found`), `the home page doesn't say ${n} and ${found} of ${total}: ${home.slice(0, 700)}`);
     assert.ok(list.includes(`${n} churches,`) && list.includes(`${found} of ${total} figures found`), `the progress page doesn't say ${n} and ${found} of ${total}`);
     return [n, found, total];
   };
@@ -288,6 +295,7 @@ assert.equal(live.status, 200);
 has(live, name);
 for (const p of ["/map", "/progress", "/api/churches"]) has(await page(p), slug);
 assert.ok(!ok(await visitor("queue")).requests.some((r) => r.id === id));
+assert.deepEqual((await stages()), { past: "done", slug });
 
 // Ideas: anyone can send one, signed in or not, and nobody else sees it before a reviewer shows it.
 const idea = (t) => `${t} ${tag}`;

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FindChurch from "@/components/FindChurch";
 import Footer from "@/components/Footer";
 import ShareButton from "@/components/ShareButton";
 import { getAll } from "@/lib/data";
@@ -7,7 +8,8 @@ import { progress } from "@/lib/progress";
 export const revalidate = 3600;
 
 export default async function Home() {
-  const p = progress(await getAll());
+  const all = await getAll(), p = progress(all);
+  const churches = all.filter((r) => !r.demo).map((r) => ({ slug: r.slug, name: r.church.name, city: r.church.city, region: r.church.region })).sort((a, b) => a.name.localeCompare(b.name));
   return (
     <main className="wrap home-page">
       <p className="eyebrow">The mission</p>
@@ -16,15 +18,15 @@ export default async function Home() {
         A lot of church money isn&apos;t. OpenTithe is an experiment in changing that: volunteers and their AIs gather what is
         already public about what a church takes in, gives back and spends on itself.
       </p>
+      <FindChurch churches={churches} />
       <div className="actions">
         <Link href="/map" className="btn">Open the map</Link>
-        <Link href="/queue" className="btn ghost">Request a church</Link>
         <ShareButton className="btn ghost" />
       </div>
 
       <Link href="/progress" className="tiles" aria-label="See progress">
         <span className="tile"><b>{p.churches}</b><span>churches started</span></span>
-        <span className="tile"><b>{p.finished}</b><span>finished</span></span>
+        <span className="tile"><b>{p.allFigures}</b><span>with all figures found</span></span>
         <span className="tile"><b>{p.figuresFound}</b><span>of {p.figuresTotal} figures found</span></span>
       </Link>
 

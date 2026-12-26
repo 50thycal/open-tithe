@@ -6,7 +6,7 @@ import { call, day, useAct, useLoad, useMe } from "./api";
 import CopyBox from "./CopyBox";
 import Submitter from "./Submitter";
 
-interface Req { id: string; name: string; city: string; region: string; website: string | null; claimed_by: string | null; claimed_until: string | null; checking: boolean }
+interface Req { id: string; name: string; city: string; region: string; website: string | null; claimed_by: string | null; claimed_until: string | null; checking: boolean; past?: "pending" | "done"; slug?: string }
 
 /** One requested church: take it, copy the prompt, send the result. */
 export default function QueueItem({ id, site }: { id: string; site: string }) {
@@ -16,6 +16,8 @@ export default function QueueItem({ id, site }: { id: string; site: string }) {
   const { busy, error: actError, act } = useAct();
   if (error) return <p className="card">{error} <Link href="/queue">Back to the queue</Link></p>;
   if (!r) return <p className="muted small">Loading…</p>;
+  if (r.past === "done") return <><h1>This one is on the site</h1><p>Someone finished the first report. <Link href={`/church/${r.slug}`}>See its figures</Link></p></>;
+  if (r.past === "pending") return <><h1>Waiting for a look</h1><p>A person looks at typed-in requests before they show in the queue. Keep this link and look again in a few days.</p></>;
   const mine = !!me?.user && r.claimed_by === me.user.username;
   const place = `${r.city}, ${r.region}`;
   const opts = { site, name: r.name, place };
@@ -26,6 +28,7 @@ export default function QueueItem({ id, site }: { id: string; site: string }) {
         {place}{r.website ? <> · <a href={r.website} target="_blank" rel="noopener noreferrer nofollow">website</a></> : null}
       </p>
       {r.checking && <p className="banner">A report for this church is being checked.</p>}
+      {!mine && !r.checking && <p>{r.claimed_by ? "Someone is working on it." : "Waiting for a volunteer to start."} <span className="muted">Did you ask for it? Keep this link and look again in a week or so. It leads to the figures once they&apos;re in.</span></p>}
       {!me?.user ? (
         <Link className="btn" href={`/account?next=${encodeURIComponent(`/queue/${id}`)}`}>Sign in to take it</Link>
       ) : !mine ? (

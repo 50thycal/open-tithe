@@ -82,6 +82,43 @@ assert.ok(made.ok, made.error);
 const id = `attach-${tag}`, db = new pg.Client({ connectionString: process.env.DATABASE_URL });
 await db.connect();
 await db.query("insert into requests (id, name, city, region) values ($1, $2, 'Omaha', 'NE')", [id, `Attach Test Church ${tag}`]);
+await db.query("insert into requests (id, name, city, region, created_at) values ($1, 'Aardvark Chapel', 'Tulsa', 'OK', now() - interval '3 days'), ($2, 'Zion Test Church', 'Mobile', 'AL', now() - interval '2 days')", [`old-${tag}`, `mid-${tag}`]);
+
+// At iPhone size: the home page finds a church however its name is typed, and offers the form when it isn't there.
+{
+  const go = async (path) => { await cmd("Page.navigate", { url: BASE + path }); await until(`${path} is ready`, () => run(`location.pathname === ${JSON.stringify(path)} && Object.keys(document.querySelector("main input, .side input") ?? document.querySelector("main button") ?? {}).some((k) => k.startsWith("__react"))`)); };
+  const fits = async (what) => assert.ok(await run(`document.documentElement.scrollWidth <= innerWidth`), `${what} is wider than the screen`);
+  const type = (v) => run(`(() => { const t = document.querySelector("#find-church"); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(t, ${JSON.stringify(v)}); t.dispatchEvent(new Event("input", { bubbles: true })); })()`);
+  const hits = () => run(`[...document.querySelectorAll(".findbox .row strong")].map((b) => b.innerText)`);
+  await go("/"); await fits("home");
+  for (const [v, want] of [["saint pauls lees summit", "St. Paul's Episcopal Church"], ["AUSTIN STONE", "The Austin Stone Community Church"], ["first presbyterian church of lee’s", "First Presbyterian Church of Lee's Summit"]]) {
+    await type(v); await until(`"${v}" finds ${want}`, async () => { const h = await hits(); return h.length === 1 && h[0].includes(want); });
+  }
+  await type("Nowhere Chapel"); await until("nothing fits", async () => (await text()).includes("isn't on the site yet")); await fits("home with no match");
+  assert.ok(await button("Request it"));
+  await until("the form has the name", () => run(`document.querySelector(".sheet input[type=text]")?.value === "Nowhere Chapel"`));
+
+  // Every part of the queue sorts by itself.
+  await go("/queue"); await fits("queue");
+  const part = (n) => run(`(() => { const h = document.querySelectorAll(".sorthead")[${n}], out = []; for (let e = h.nextElementSibling; e && !e.matches(".sorthead"); e = e.nextElementSibling) for (const r of e.matches(".row") ? [e] : e.querySelectorAll(".row")) out.push(r.innerText); return out; })()`);
+  const pick = (n, v) => run(`(() => { const s = document.querySelectorAll(".sorthead select")[${n}]; Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "value").set.call(s, ${JSON.stringify(v)}); s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
+  await until("three sorts", () => run(`document.querySelectorAll(".sorthead select").length === 3`));
+  const mine = async () => (await part(0)).filter((r) => /Aardvark|Zion Test|Attach Test/.test(r)).map((r) => r.slice(0, 4)).join();
+  for (const [v, want] of [["newest", "Atta,Zion,Aard"], ["oldest", "Aard,Zion,Atta"], ["name", "Aard,Atta,Zion"], ["state", "Zion,Atta,Aard"]]) { await pick(0, v); await until(`requests by ${v}`, async () => (await mine()) === want); }
+  assert.equal(new Set((await part(1)).map((r) => r.split("\n")[0])).size, 4, "the first four lookups repeat");
+  const mins = async () => (await part(1)).map((r) => Number(/(\d+) min/.exec(r)?.[1] ?? 99));
+  await pick(1, "short"); await until("shortest first", async () => { const m = await mins(); return m[0] <= 3 && m.every((x, i) => !i || x >= m[i - 1]); });
+  const figures = async () => (await part(2)).map((r) => Number(/(\d+) of/.exec(r)[1]));
+  const few = await figures(); assert.deepEqual(few, [...few].sort((a, b) => a - b));
+  await pick(2, "most"); await until("most first", async () => (await figures())[0] === few.at(-1));
+  await pick(2, "name"); await until("by name", async () => { const r = (await part(2)).map((x) => x.split("\n")[0]); return r.join() === [...r].sort((a, b) => a.localeCompare(b)).join(); });
+
+  // The map's list has one measure, fullest first.
+  await go("/map"); await until("the list shows", () => run(`document.querySelectorAll(".side .row").length > 20`));
+  const listed = await run(`[...document.querySelectorAll(".side .row")].map((r) => r.innerText)`);
+  const got = listed.map((r) => Number(/(\d+) of \d+ figures/.exec(r)?.[1] ?? 0));
+  assert.deepEqual(got, [...got].sort((a, b) => b - a)); assert.ok(!listed.join().includes("%"));
+}
 const took = await post("queue/claim", { id });
 assert.ok(took.ok, took.error);
 await open(`/queue/${id}`);

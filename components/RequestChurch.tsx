@@ -5,11 +5,11 @@ import { call, useAct } from "./api";
 import StateSelect from "./StateSelect";
 
 interface Place { osm_ref: string; name: string; city: string; region: string; street?: string }
-type Done = { state: "open" | "pending" | "queued" | "known"; slug?: string; name?: string };
+type Done = { state: "open" | "pending" | "queued" | "known"; slug?: string; name?: string; id?: string };
 
-export default function RequestChurch({ onAdded, start = false }: { onAdded: () => void; start?: boolean }) {
+export default function RequestChurch({ onAdded, onClose, start = false, name: first = "" }: { onAdded: () => void; onClose?: () => void; start?: boolean; name?: string }) {
   const [open, setOpen] = useState(start);
-  const [name, setName] = useState("");
+  const [name, setName] = useState(first);
   const [city, setCity] = useState("");
   const [region, setRegion] = useState("");
   const [found, setFound] = useState<Place[] | null>(null);
@@ -19,7 +19,7 @@ export default function RequestChurch({ onAdded, start = false }: { onAdded: () 
   const [done, setDone] = useState<Done | null>(null);
   const { busy, error, act } = useAct();
 
-  const close = () => { setOpen(false); setFound(null); setByHand(false); setDone(null); setName(""); setCity(""); setRegion(""); setSite(""); };
+  const close = () => { setOpen(false); setFound(null); setByHand(false); setDone(null); setName(""); setCity(""); setRegion(""); setSite(""); onClose?.(); };
   const add = (body: object) => act(async () => { setDone(await call<Done>("queue/add", { ...body, company: trap })); onAdded(); });
 
   if (!open) return <button className="btn" onClick={() => setOpen(true)}>Request a church</button>;
@@ -31,8 +31,12 @@ export default function RequestChurch({ onAdded, start = false }: { onAdded: () 
           {done.state === "open" && <p className="ok-msg">Added. It&apos;s in the queue for anyone to pick up.</p>}
           {done.state === "pending" && <p className="ok-msg">Sent. A person looks at typed-in requests before they show in the queue.</p>}
           {done.state === "queued" && <p>Someone already asked for that one. It&apos;s in the queue.</p>}
+          {done.id && <p>Keep the link to its page and look again in a week or so. It says when someone starts, then leads to the figures. Volunteers do this, so there&apos;s no set date.</p>}
           {done.state === "known" && <p>That one is already on the map: <Link href={`/church/${done.slug}`}>{done.name}</Link>.</p>}
-          <button className="btn ghost" onClick={() => { setDone(null); setFound(null); setByHand(false); setName(""); setCity(""); }}>Request another</button>
+          <div className="actions" style={{ margin: 0 }}>
+            {done.id && <Link href={`/queue/${done.id}`} className="btn">Open its page</Link>}
+            <button className="btn ghost" onClick={() => { setDone(null); setFound(null); setByHand(false); setName(""); setCity(""); }}>Request another</button>
+          </div>
         </div>
       ) : (
         <form onSubmit={(e) => {

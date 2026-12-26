@@ -109,7 +109,7 @@ export default function ChurchMap({
       fillColor: STAGE_COLOR[c.stage],
       fillOpacity: 0.95,
     });
-    m.bindTooltip(`${c.name} · ${c.completeness}% looked into · ${foundText(c.figures_found, c.figures_total)}`);
+    m.bindTooltip(`${c.name} · ${foundText(c.figures_found, c.figures_total)}`);
     m.on("click", () => onSelect?.(c.slug));
     m.addTo(layer);
   }
