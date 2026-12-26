@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0",
+  "slug": "nowthen-alliance-nowthen-mn",
+  "church": {
+    "name": "Nowthen Alliance Church",
+    "legal_name": "The Nowthen Christian and Missionary Alliance Church",
+    "denomination": "Christian and Missionary Alliance",
+    "street_address": "19653 Nowthen Blvd NW, Nowthen, MN 55303",
+    "city": "Nowthen",
+    "region": "MN",
+    "country": "US",
+    "location": {
+      "lat": 45.325871,
+      "lng": -93.470149
+    },
+    "website": "https://www.nowthenalliance.org/",
+    "ein": "23-7200869",
+    "files_form_990": "no",
+    "attendance_estimate": 200
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 920117,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Total Income 829,794",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "Total Designated Giving Contributions 90,323",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church prints 829,794. It lists another 90,323 given for set purposes on a separate page, so both are added. Includes 109,510 given to pay off the building loan, a one-time push: without it, 810,607. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 908625,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "General Operating Fund 708,792; Mortgage Principal Reduction 109,510",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "Total Designated Giving Contributions 90,323",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "General offerings 708,792 + gifts to pay off the building loan 109,510 + gifts for set purposes 90,323. Of the last amount, 55,343 was for the denomination's mission fund. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 11493,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Other Income 11,493",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "One line in the report, which doesn't say what it is made of. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 53258,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "During 2025 the funds in this account were disbursed to our Nowthen Missionaries.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "(41,354)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, women's day group report, page 17",
+          "accessed": "2026-12-26",
+          "quote": "CMA International Workers $3,264.00; International Workers supported through other organizations $6,040.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, women's evening group treasurer's table",
+          "accessed": "2026-12-26",
+          "quote": "Total Disbursements $532.30; Group Supplies $32.30",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "a check for the full amount students raised in the spring, over $2100.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Added up: missions 51,158 + a gift to a coffee ministry 2,100. Most of it, 41,354, was a one-time payout to missionaries of a gift left to the church in 2011. At least, because the report gives no paid amount for its aid fund (people gave 8,788 to it), for food and gifts to more than thirty local families, or for its monthly gifts to local ministries. Money for the denomination is counted separately. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 51158,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "During 2025 the funds in this account were disbursed to our Nowthen Missionaries.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "(41,354)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, women's day group report, page 17",
+          "accessed": "2026-12-26",
+          "quote": "CMA International Workers $3,264.00; International Workers supported through other organizations $6,040.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, women's evening group treasurer's table",
+          "accessed": "2026-12-26",
+          "quote": "Total Disbursements $532.30; Group Supplies $32.30",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "A 2011 gift paid out to missionaries in 2025: 41,354. The women's groups sent 9,304 + 500. Some of these missionaries serve with the denomination. The day group's table is headed 2024, but its offerings match the 2025 column on page 14 and its opening balance is the closing balance in the 2024 report. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "What was paid out isn't published. People gave 8,788 to the church's Benevolent Fund in 2025 (annual report, page 14), and the church says it helped more than thirty local families with food and gifts at Thanksgiving and Christmas, with no amount. Checked: the 2024 and 2025 annual reports, two bulletins and the church's website."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published. The church collects food for two local food shelves and lets two homeschool groups and civic groups use its building. Checked: the 2024 and 2025 annual reports, two bulletins and the church's website."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 2100,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "a check for the full amount students raised in the spring, over $2100.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Money raised by children for a coffee ministry the church partners with. The report says 'over $2100', so this is a minimum. It also says a Christmas party gave 'just under $5,000' to a local ministry; that isn't added because no exact amount is given. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 34348,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Denominational Assessments 34,348",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14, gifts received",
+          "accessed": "2026-12-26",
+          "quote": "C&MA Great Commission Fund 55,343",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The yearly assessments the church paid. At least, because people also gave 55,343 for the denomination's Great Commission Fund in 2025, and the report doesn't show what was paid on from it. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 946758,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Total Expense 822,903",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "Total Designated Giving Contributions 90,323",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "Designated Funds: Cash at Beginning of Year 11,586; Cash at End of Year 19,408",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 14",
+          "accessed": "2026-12-26",
+          "quote": "During 2025 the funds in this account were disbursed to our Nowthen Missionaries.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church prints 822,903. Added: 82,501 that left its funds for set purposes, and 41,354 paid to missionaries from a 2011 gift. The report doesn't list the 82,501 payment by payment. It is worked out from the funds' balance: 11,586 at the start of the year + 90,323 received - 19,408 at the end. Includes 84,245 of depreciation, which isn't cash: without it, 862,513. Not included: 178,048 used to pay off the building loan. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 469427,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Personnel 469,427",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "One total for all staff. The report doesn't list what is in it, such as benefits or payroll taxes. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 136612,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Maintenance & Insurance 97,592; Utilities 37,219; Interest on Building Loan 1,801",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Maintenance and insurance 97,592 + utilities 37,219 + loan interest 1,801. Left out: 178,048 of loan principal, paid when the church cleared its building loan in March 2025, and 84,245 of depreciation. The insurance may cover more than the building. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No price or value is published. The 2025 report mentions new speakers in the sanctuary and hopes for a new sound board in 2026, without costs. The balance sheet has one line for all furniture and equipment, 18,329 after depreciation. Checked: the 2024 and 2025 annual reports, the church's website and web searches for an installer."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "No Capital Improvements in 2025.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "Furniture and Equipment 0; Net Cash Used For Investing 0",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church says it made no capital improvements in 2025. It did replace two windows and its well that year. No cost is given for either, and they are probably inside maintenance. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://prtpublicweb.co.anoka.mn.us/search/commonsearch.aspx?mode=combined",
+      "note": "Stopped: Anoka County's property search asks visitors to press Agree, and its terms bar 'applications designed to mine, gather or extract data'. A person can look it up. The church's own books show its buildings and improvements at 1,280,234 after depreciation at the end of 2025. That isn't a market value."
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "blocked_url": "https://prtpublicweb.co.anoka.mn.us/search/commonsearch.aspx?mode=combined",
+      "note": "Stopped: Anoka County's property search asks visitors to press Agree, and its terms bar 'applications designed to mine, gather or extract data'. A person can look it up."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 157219,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "Cash In Bank 157,219",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Cash in the bank on December 31, 2025. Of it, 19,408 is held for set purposes. No investments are listed. Total assets, with the building at book value, were 1,466,367. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 3, minutes of April 10, 2025",
+          "accessed": "2026-12-26",
+          "quote": "The mortgage has been paid off and we are debt free.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Mortgage was paid in full in March, 2025.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 13, balance sheet, December 31, 2025",
+          "accessed": "2026-12-26",
+          "quote": "Building Loan: 178,048 (2024), blank (2025)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Two signs: the church says the loan was paid off in March 2025, and its balance sheet at the end of 2025 lists what it owes with no loan. Still listed: 43,881 of unpaid bills, 19,408 held for set purposes and 40,000 the church owes to its own camp scholarship fund. None of these is an outside loan. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=nowthen&state=MN",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The Nowthen Christian And Missionary Alliance Church, Nowthen, MN, EIN 23-7200869."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/237200869",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No Form 990: the page says it isn't required to file because the IRS lists it as a church. One 2011 Form 990-T (side income) is listed, not opened."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: Christian and Missionary Alliance per-church statistics, Great Commission Fund giving by church, North Central District",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Churches report yearly to the denomination, but no public figures by church turned up."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (Nowthen)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found. The denomination's North Central District is listed separately; its totals aren't this church's."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch \"Nowthen\" Alliance Church",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nowthenalliance.org/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No robots file (404). No terms or reuse page is linked from the pages read, only a copyright line."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nowthenalliance.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Address and phone. Also read: Give, Affiliations and Resources. No money figures on the pages themselves."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.nowthenalliance.org/resources/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links the 2025 annual report and the week's bulletin."
+    },
+    {
+      "source_type": "other",
+      "query": "https://s3.amazonaws.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The file host shows no rules that can be read (house rule 3). The church's own page links the report."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 annual report",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "20 pages, money tables read on the page. Nothing from its members' list is used. Some pages name missionaries and where they serve, members and donors: none are recorded here."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2024 annual report",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Used to check the opening balance of the women's day group. Same layout, figures for 2024."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Church bulletin, December 27, 2026",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Bulletin, December 27, 2026: no money totals."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Church bulletin, March 8, 2026",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Bulletin, March 8, 2026: no money totals. Food drive for two local food shelves."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://prtpublicweb.co.anoka.mn.us/search/commonsearch.aspx?mode=combined",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: a terms page with Agree and Disagree. It bars 'applications designed to mine, gather or extract data'. Nothing was pressed."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://anokacountymn.gov/4266/Property-Information",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "County deed records weren't searched: the church's own report settles the loan."
+    },
+    {
+      "source_type": "news",
+      "query": "Web searches: Nowthen Alliance Church with building, donation, mortgage, sound, permit, council, food shelf",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No story about the church's money or property."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Web search: Nowthen city council minutes, Alliance Church, 19653 Nowthen Blvd",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No permit or planning file naming the church turned up."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (19653 Nowthen Blvd NW, Nowthen, MN 55303)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "property_value",
+      "url": "https://prtpublicweb.co.anoka.mn.us/search/commonsearch.aspx?mode=combined",
+      "finds": "What the county says the church's land and buildings are worth",
+      "steps": "Read the terms and decide if you agree. Search the address 19653 Nowthen Blvd. Then search by owner, if offered: NOWTHEN CHRISTIAN, NOWTHEN ALLIANCE, CHRISTIAN & MISSIONARY.",
+      "write_down": "For each parcel: owner, estimated market value (not taxable value) and assessment year",
+      "why": "Person only: the county asks you to agree to terms that bar data-gathering programs.",
+      "minutes": 5
+    },
+    {
+      "field": "property_parcels",
+      "url": "https://prtpublicweb.co.anoka.mn.us/search/commonsearch.aspx?mode=combined",
+      "finds": "How many parcels the church owns",
+      "steps": "In the same search, count every parcel with the church as owner. If one is a house, count it but leave out its address.",
+      "write_down": "The number of parcels and the date",
+      "why": "Person only: the county asks you to agree to terms that bar data-gathering programs.",
+      "minutes": 3
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 13 of 18 figures found, all from the church's own 2025 annual report. Property is a lookup for a person. No published amount for direct aid paid, community programs or sound and video gear."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

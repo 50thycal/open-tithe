@@ -183,7 +183,7 @@ assert.equal((await casey("queue/claim", { id })).status, 409);
     assert.ok(!s.url && s.title && s.accessed, r.slug);
     const { html } = await page(`/church/${r.slug}`);
     assert.ok(html.includes(s.title.replace(/&/g, "&amp;").slice(0, 20)) && html.includes(r.church.name), r.slug);
-    assert.ok(!/docsdb|winter-business-meeting-packet|FPCSR_AnnualReport|72e2920e/.test(html + (await (await fetch(`${BASE}/api/churches/${r.slug}`)).text())), `${r.slug} still holds the address of a file it shouldn't link`);
+    assert.ok(!/docsdb|winter-business-meeting-packet|FPCSR_AnnualReport|72e2920e|18351\/uploaded/.test(html + (await (await fetch(`${BASE}/api/churches/${r.slug}`)).text())), `${r.slug} still holds the address of a file it shouldn't link`);
   }
   console.log(`works: ${kept.length} churches name a file without linking it`);
 }
