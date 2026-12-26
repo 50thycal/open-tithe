@@ -9,7 +9,7 @@ export default function TermsPage() {
       <h1>Terms</h1>
       <p className="muted" style={{ marginTop: 0 }}>Last changed December 26, 2026</p>
       <p>
-        OpenTithe is a free tool that anyone can use and volunteers fill in. It&apos;s an experiment: <b>every figure here is an estimate</b> pieced together from public sources, and
+        OpenTithe is a free, open source tool that anyone can use and volunteers fill in. It&apos;s an experiment: <b>every figure here is an estimate</b> pieced together from public sources, and
         it may be wrong, old or incomplete. Check the source before you rely on one.
       </p>
       <ul>
@@ -79,7 +79,7 @@ export default function TermsPage() {
         <summary>The site itself</summary>
         <div className="small">
           <p>
-            The site is free, and it comes as it is. It may change, break or close, and links lead to other people&apos;s sites. These terms may
+            The site is free, and it comes as it is. Its code is <a href="https://github.com/50thycal/open-tithe" target="_blank" rel="noopener noreferrer">open source</a>, so anyone can use, copy or change it. It may change, break or close, and links lead to other people&apos;s sites. These terms may
             change too; the date at the top says when they last did. What the site keeps about you is on the <Link href="/privacy">privacy page</Link>.
           </p>
         </div>

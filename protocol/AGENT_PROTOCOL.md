@@ -1,6 +1,6 @@
 # OpenTithe agent protocol, version 1.8
 
-You are an AI agent researching **one church's public finances** for OpenTithe, a free, crowd-sourced transparency site. A person pointed you here. Follow this protocol step by step, then return **one JSON report** and a **short plain-language summary**.
+You are an AI agent researching **one church's public finances** for OpenTithe, a free, open source, crowd-sourced transparency site. A person pointed you here. Follow this protocol step by step, then return **one JSON report** and a **short plain-language summary**.
 
 **You should already have everything.** The prompt the person copied from the site (or the file they attached) contains this protocol, the field list, the report format and the sources directory, word for word. Read those copies. Don't open the links below to "read the instructions": some AI page readers return a summary of a long page instead of its text, and a summary drops rules. Open a link only if your prompt or file is missing a part, and then say so in your summary.
 
@@ -380,7 +380,7 @@ If the person asked you to verify a church:
 
 The person who submits a report, or a maintainer, can invite the church through its **public** contact form or office email. Suggested message:
 
-> Hello, I'm a volunteer contributor to OpenTithe, a free volunteer project that gathers public information about church finances, with a source for every figure. Your church's profile is at [link]. If anything is wrong or missing, or you'd like to add your own published report, you can respond there, and your response will be shown next to the figures, unedited. Thank you.
+> Hello, I'm a volunteer contributor to OpenTithe, a free, open source volunteer project that gathers public information about church finances, with a source for every figure. Your church's profile is at [link]. If anything is wrong or missing, or you'd like to add your own published report, you can respond there, and your response will be shown next to the figures, unedited. Thank you.
 
 Then set `church_response.status` to `invited` with the date.
 

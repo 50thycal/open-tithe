@@ -14,7 +14,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
   return (
     <main className="wrap" style={{ maxWidth: 640 }}>
       <h1>Contact</h1>
-      <p className="muted" style={{ marginTop: 0 }}>OpenTithe is a free tool filled in by volunteers. Questions, corrections and churches&apos; own numbers are all welcome. Got an idea for the site? <Link href="/ideas">Suggest it</Link>.</p>
+      <p className="muted" style={{ marginTop: 0 }}>OpenTithe is a free, open source tool filled in by volunteers. Questions, corrections and churches&apos; own numbers are all welcome. Got an idea for the site? <Link href="/ideas">Suggest it</Link>.</p>
       <ContactForm churches={churches} church={one(p.church)} topic={one(p.topic)} />
       {address && <p className="small muted">Or email <a href={`mailto:${address}`}>{address}</a>.</p>}
       <h2>More information</h2>

@@ -9,7 +9,7 @@ export default function AboutPage() {
     <main className="wrap" style={{ maxWidth: 760 }}>
       <h1>How OpenTithe works</h1>
       <p>
-        OpenTithe is a free tool that anyone can use and volunteers fill in. It maps what churches take in, what they
+        OpenTithe is a free, <a href="https://github.com/50thycal/open-tithe" target="_blank" rel="noopener noreferrer">open source</a> tool that anyone can use and volunteers fill in. It maps what churches take in, what they
         give back to their communities, and what they spend on themselves. Anyone can point an AI at a church, follow one shared research protocol, and submit what it finds. Every
         figure links to where it came from.
       </p>

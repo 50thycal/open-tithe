@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   ...sharing("/og", "OpenTithe: money that serves the public good should be public knowledge"),
   title: "OpenTithe — an experiment in church money transparency",
   description:
-    "A free tool for seeing where church money goes. Volunteers and their AIs piece together estimates from public sources, and every figure shows where it came from.",
+    "A free, open source tool for seeing where church money goes. Volunteers and their AIs piece together estimates from public sources, and every figure shows where it came from.",
   applicationName: "OpenTithe",
   icons: {
     icon: [
