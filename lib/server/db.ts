@@ -81,6 +81,9 @@ async function seedPreview(q: Q) {
   await q.query(
     "insert into messages (id, kind, topic, name, email, subject, body) values ('exm1','form','church','Example Office','office@example.org','From the contact form','This is a made-up message so you can see how one looks.')",
   );
+  await q.query(
+    "insert into messages (id, kind, topic, church_slug, name, subject, body) values ('exm2','form','correction','woods-chapel-umc-lees-summit-mo','Example Reader','A figure is wrong','This is a made-up correction so you can see how one looks.')",
+  );
   await q.query("insert into ideas (id, title, detail, state) values ('exi1','Example: let me sort the queue by city','This is a made-up idea so you can see how one looks.','shown'), ('exi2','Example: show when each figure was last checked',null,'waiting')");
   await q.query("insert into users (id, username, pass_hash, recovery_hash) values ('exu1','demo-visitor','-','-'), ('exu2','demo-checker','-','-')");
   // Two reports to check. The first already has an AI's answer, so its results show without running one.

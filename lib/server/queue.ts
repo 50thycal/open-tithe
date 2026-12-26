@@ -1,4 +1,4 @@
-import { getAll } from "@/lib/data";
+import { getEvery, isHidden } from "@/lib/data";
 import type { Db, Q } from "./db";
 import type { User } from "./auth";
 import { limit, newId, Say, text, usState, webUrl } from "./util";
@@ -55,8 +55,9 @@ export async function addRequest(db: Db, visitor: string, body: Record<string, u
   }
 
   const k = key(c.name, c.city);
-  const known = (await getAll()).find((r) => !r.demo && (key(r.church.name, r.church.city) === k
+  const known = (await getEvery()).find((r) => !r.demo && (key(r.church.name, r.church.city) === k
     || (c.lat != null && c.lng != null && metres({ lat: c.lat, lng: c.lng }, r.church.location) < 60)));
+  if (known && (await isHidden(known.slug))) throw new Say("That church was taken off the site, so it can't be requested right now.");
   if (known) return { state: "known", slug: known.slug, name: known.church.name };
   const queued = (await db.query("select name, city, osm_ref, state from requests where state in ('open','pending') and lower(region) = lower($1)", [c.region]))
     .find((r) => (ref && r.osm_ref === ref) || key(r.name, r.city) === k);

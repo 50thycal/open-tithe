@@ -1,4 +1,4 @@
-import { getChurch } from "@/lib/data";
+import { getAny } from "@/lib/data";
 import type { Db, Q, Row } from "./db";
 import { MailError, mailOn, publicAddress, readInbox, sendMail } from "./mail";
 import { email, limit, newId, Say, text } from "./util";
@@ -12,7 +12,7 @@ export async function contact(db: Db, visitor: string, body: Record<string, unkn
   if (msg.length < 10) throw new Say("Write a little more, so it's clear what you mean.");
   const from = email(body.email);
   const name = text(body.name, 100, "your name");
-  const slug = typeof body.church === "string" && (await getChurch(body.church)) ? body.church : null;
+  const slug = typeof body.church === "string" && (await getAny(body.church)) ? body.church : null;
   await limit(db, `contact:${visitor}`, 5, 3600);
   await limit(db, "contact:all", 300, 86400);
   await db.query("insert into messages (id, kind, topic, church_slug, name, email, subject, body) values ($1,'form',$2,$3,$4,$5,$6,$7)",
@@ -32,7 +32,7 @@ export async function saveDraft(db: Db, body: Record<string, unknown>) {
   const to = email(body.to, true);
   const subject = text(body.subject, 200, "the subject", true).replace(/\s+/g, " ");
   const msg = text(body.message, 10000, "the message", true);
-  const slug = typeof body.church === "string" && (await getChurch(body.church)) ? body.church : null;
+  const slug = typeof body.church === "string" && (await getAny(body.church)) ? body.church : null;
   const topic = body.invite === true && slug ? "invite" : null;
   const id = typeof body.id === "string" && body.id ? body.id : newId();
   const ok = await db.query(
@@ -47,6 +47,15 @@ export async function deleteDraft(q: Q, body: Record<string, unknown>) {
   await q.query("delete from messages where id = $1 and kind = 'out' and state = 'draft'", [String(body.id ?? "")]);
   return { ok: true };
 }
+
+/** Removes one message for good. A draft has its own button, and one that may still be going out has to be settled first. */
+export async function deleteMessage(q: Q, body: Record<string, unknown>) {
+  const gone = await q.query("delete from messages where id = $1 and state in ('new','read','sent') returning id", [String(body.id ?? "")]);
+  if (!gone.length) throw new Say("That message isn't there any more.", 404);
+  return { ok: true };
+}
+
+export const unread = async (q: Q): Promise<number> => (await q.query("select count(*)::int as n from messages where state = 'new' and kind in ('form','in')"))[0].n;
 
 /** Sends one saved draft, on a reviewer's press. Nothing on the site sends email by itself. */
 export async function sendDraft(db: Db, body: Record<string, unknown>) {
@@ -78,7 +87,7 @@ const backToDraft = (q: Q, id: string) => q.query("update messages set state = '
 async function markSent(q: Q, m: Row): Promise<{ ok: true; slug?: string }> {
   await q.query("update messages set state = 'sent' where id = $1", [m.id]);
   if (m.topic === "invite" && m.church_slug) {
-    const r = await getChurch(m.church_slug);
+    const r = await getAny(m.church_slug);
     if (r && !r.demo && (r.church_response?.status ?? "none") === "none") {
       const today = new Date().toISOString().slice(0, 10);
       const next = { ...r, church_response: { status: "invited", date: today }, last_updated: today };

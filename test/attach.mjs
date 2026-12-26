@@ -29,7 +29,7 @@ const cmd = (method, params = {}) => new Promise((ok, no) => { waiting.set(++n, 
 const run = async (expression) => { const r = await cmd("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? r.exceptionDetails.text); return r.result.value; };
 const box = () => run(`document.querySelector("textarea").value`);
 const text = () => run(`document.querySelector("main").innerText`);
-const button = (label) => run(`(() => { const b = [...document.querySelectorAll("main button")].find((b) => b.innerText.trim() === ${JSON.stringify(label)}); b?.click(); return !!b; })()`);
+const button = (label) => run(`(() => { const b = [...document.querySelectorAll("main button")].find((b) => b.innerText.trim() === ${JSON.stringify(label)} && !b.disabled); b?.click(); return !!b; })()`);
 const open = async (path) => {
   await cmd("Page.navigate", { url: BASE + path });
   await until(`${path} is ready`, () => run(`location.pathname === ${JSON.stringify(path.split("?")[0])} && !!document.querySelector("textarea") && Object.keys(document.querySelector("textarea")).some((k) => k.startsWith("__react"))`));
@@ -149,7 +149,45 @@ assert.ok(await button("×")); await openReport();
 assert.ok(!(await text()).includes("Run the AI check again"), "an answer about the older version still shows");
 assert.ok(await button("Put it on the site"));
 await until("it's on the site", async () => (await db.query("select status from submissions where id = $1", [waits])).rows[0].status === "accepted");
+
+// A new message shows in the top bar, opens from there, and asks once before it's deleted.
+const words = `Desk message ${tag}`;
+await db.query("insert into messages (id, kind, topic, church_slug, name, subject, body) values ($1, 'form', 'correction', 'austin-stone-austin-tx', $2, 'A figure is wrong', $3)", [`msg-${tag}`, `Reader ${tag}`, words]);
+await cmd("Page.navigate", { url: `${BASE}/progress` });
+await until("the count shows in the top bar", () => run(`(() => { const a = document.querySelector("header .news"); a?.click(); return !!a; })()`));
+await says(`Reader ${tag}`);
+assert.ok(await summary(`Reader ${tag}`)); await says(words);
+await until("it's marked as read", async () => (await db.query("select state from messages where id = $1", [`msg-${tag}`])).rows[0].state === "read");
+assert.ok(await button("Delete")); await says("Delete this message for good?");
+assert.equal((await db.query("select 1 from messages where id = $1", [`msg-${tag}`])).rows.length, 1);
+for (const b of ["Keep it", "Delete", "Delete it"]) await until(`the button "${b}" shows`, () => button(b));
+await until("it's gone", async () => (await db.query("select 1 from messages where id = $1", [`msg-${tag}`])).rows.length === 0 && !(await text()).includes(`Reader ${tag}`));
+
+// Hiding a church, starting from its own page.
+await cmd("Page.navigate", { url: `${BASE}/church/austin-stone-austin-tx` });
+await until("the church page offers it", () => run(`(() => { const a = [...document.querySelectorAll("main a")].find((a) => a.innerText === "Hide this page"); a?.click(); return !!a; })()`));
+await says("It leaves the map");
+assert.equal(await run(`document.querySelector("main select").value`), "austin-stone-austin-tx");
+await until("the button shows", () => button("Hide it")); await says("Hidden · 1"); await says("Show again");
+// Going to the home page by its link, without a reload, shows the new count too.
+const shown = () => run(`document.querySelector('main a[href="/progress"]')?.innerText.replace(/\\s+/g, " ") ?? ""`);
+const homeSays = (n) => until(`the home page says ${n} churches`, async () => (await shown()).startsWith(`${n} churches started`));
+const toHome = async (n) => { await run(`document.querySelector("header .brand").click()`); await homeSays(n); await run(`history.back()`); await says("Hide a church"); };
+const now = (await (await fetch(`${BASE}/api/churches`)).json()).count;
+await toHome(now);
+assert.equal((await fetch(`${BASE}/church/austin-stone-austin-tx`)).status, 404);
+await until("the button is free", () => button("Show again")); await says("Hidden · 0");
+await toHome(now + 1);
+// And so does Back, to a home page seen before the change.
+await run(`fetch("/api/v1/review/hide", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slug: "austin-stone-austin-tx", hide: true }) }).then((r) => r.status)`);
+await cmd("Page.navigate", { url: `${BASE}/` }); await homeSays(now);
+await until("the account link opens", () => run(`(() => { const a = document.querySelector("header .acct"); a?.click(); return !!a; })()`));
+await until("the desk link opens", () => run(`(() => { const a = document.querySelector('main a[href^="/review"]'); a?.click(); return !!a; })()`));
+await until("the tab opens", () => button("Hide a church"));
+await until("the button is there", () => button("Show again")); await says("Hidden · 0");
+await run(`history.go(-2)`); await homeSays(now + 1);
+assert.equal((await fetch(`${BASE}/church/austin-stone-austin-tx`)).status, 200);
 await db.end();
 
-console.log("Sharing works. Attaching works on the submit page, a claimed church's page and the review desk.");
+console.log("Sharing works. Attaching works on the submit page, a claimed church's page and the review desk. The message count, deleting a message and hiding a church work from the page.");
 process.exit(0);

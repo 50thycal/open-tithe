@@ -78,6 +78,18 @@ for (const p of ["/", "/church/austin-stone-austin-tx"]) for (const l of ['href=
   assert.equal((await fetch(`${BASE}/og/no-such-church`)).status, 404);
 }
 
+// Hiding a church takes it off every public place at once, and showing it again brings it all back.
+const everywhere = async (slug, want) => {
+  for (const p of [`/church/${slug}`, `/api/churches/${slug}`, `/og/${slug}`]) assert.equal((await fetch(BASE + p)).status, want ? 200 : 404, `${p} ${want ? "should show" : "should be gone"}`);
+  for (const p of ["/map", "/progress", "/queue", "/contact", "/submit", "/api/churches"]) {
+    const { html } = await page(p);
+    if (!want) assert.ok(!html.includes(slug), `${p} still has it`);
+    else if (p !== "/submit" && p !== "/queue") assert.ok(html.includes(slug), `${p} is missing it`);
+  }
+  assert.ok(want || !(await page("/review")).html.includes(slug), "the review page names it to everyone");
+};
+await everywhere("westside-family-church-lenexa-ks", false);
+
 // The state field: what typing brings up, and what counts as picked.
 assert.deepEqual(findStates("mis"), ["MS", "MO"]);
 assert.deepEqual(findStates("carolina"), ["NC", "SC"]);
@@ -152,6 +164,49 @@ ok(await casey("review/request", { id, accept: true }));
 assert.equal((await visitor("queue/claim", { id })).status, 401);
 assert.equal(ok(await sam("queue/claim", { id })).claimed_by, `sam-${tag}`);
 assert.equal((await casey("queue/claim", { id })).status, 409);
+
+// The hide switch belongs to reviewers. A hidden church can't be asked for or reported on, and its record is untouched.
+{
+  const hid = "westside-family-church-lenexa-ks", other = "woods-chapel-umc-lees-summit-mo";
+  const count = async () => { const d = await (await fetch(`${BASE}/api/churches`)).json(); assert.equal(d.count, d.churches.length); return d.count; };
+  // What a visitor reads on the home page and the progress page has to move with the public data, on the very next visit.
+  const counts = async () => {
+    const plain = async (p) => (await page(p)).html.replace(/<script[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+    const { churches } = await (await fetch(`${BASE}/api/churches`)).json();
+    const n = churches.length, found = churches.reduce((a, c) => a + c.figures_found, 0), total = churches.reduce((a, c) => a + c.figures_total, 0);
+    const home = await plain("/"), list = await plain("/progress");
+    assert.ok(home.includes(`${n} churches started`) && home.includes(`${found} of ${total} figures found`), `the home page doesn't say ${n} and ${found} of ${total}: ${home.slice(0, 700)}`);
+    assert.ok(list.includes(`${n} churches,`) && list.includes(`${found} of ${total} figures found`), `the progress page doesn't say ${n} and ${found} of ${total}`);
+    return [n, found, total];
+  };
+  const start = await counts();
+  const before = await count();
+  for (const [p, status] of [[visitor, 401], [sam, 404]]) {
+    assert.equal((await p("review/hidden")).status, status);
+    assert.equal((await p("review/hide", { slug: other, hide: true })).status, status);
+    assert.equal((await p("review/message-delete", { id: "x" })).status, status);
+  }
+  assert.deepEqual(ok(await casey("review/hidden")).hidden.map((h) => [h.slug, h.name, h.note]), [[hid, "Westside Family Church", "Hidden before the build"]]);
+  ok(await casey("review/hide", { slug: hid, hide: false }));
+  assert.deepEqual((await counts()).map((n, i) => n - start[i]), [1, 1, 18]);
+  await everywhere(hid, true);
+  assert.equal(await count(), before + 1);
+  assert.equal((await casey("review/hide", { slug: "no-such-church", hide: true })).status, 400);
+  const kept = await (await fetch(`${BASE}/api/churches/${other}`)).text();
+  ok(await casey("review/hide", { slug: other, hide: true, note: `reason ${tag}` }));
+  assert.deepEqual((await counts()).map((n, i) => n - start[i]), [0, 1 - 3, 0]);
+  await everywhere(other, false);
+  assert.equal(await count(), before);
+  const report = JSON.parse(readFileSync(`data/churches/${other}.json`, "utf8"));
+  assert.match((await sam("submit", { report })).error, /taken off the site/);
+  assert.match((await sam("queue/add", { name: report.church.name, city: report.church.city, region: "MO" })).error, /taken off the site/);
+  assert.ok(!JSON.stringify(ok(await visitor("lookups"))).includes(other));
+  assert.equal(ok(await casey("review/hidden")).hidden[0].username, "casey");
+  ok(await casey("review/hide", { slug: other, hide: false }));
+  assert.deepEqual((await counts()).map((n, i) => n - start[i]), [1, 1, 18]);
+  await everywhere(other, true);
+  assert.equal(await (await fetch(`${BASE}/api/churches/${other}`)).text(), kept);
+}
 
 // A report: checked by the real schema, credited to the sender, shown only after acceptance.
 const slug = `test-chapel-${tag}-omaha-ne`;
@@ -337,6 +392,21 @@ assert.match((await dana("lookups/add", { slug: "village-presbyterian-church-pra
 assert.equal(ok(await visitor("leaders")).leaders.find((l) => l.username === `sam-${tag}`).lookups, 2);
 
 // Mail: a draft goes out once, only on a reviewer's press, and marks the church as invited.
+// A new message shows a reviewer a count, nobody else, until it's opened. Deleting one removes it for good.
+{
+  const news = async () => ok(await casey("me")).user.messages, start = await news();
+  ok(await visitor("contact", { topic: "correction", church: "austin-stone-austin-tx", message: `Wrong figure ${tag}` }));
+  assert.equal(await news(), start + 1);
+  assert.equal(ok(await sam("me")).user.messages, undefined);
+  const find = async () => ok(await casey("review/messages")).messages.find((m) => m.body === `Wrong figure ${tag}`);
+  const m = await find();
+  assert.deepEqual([m.topic, m.church_slug, m.state], ["correction", "austin-stone-austin-tx", "new"]);
+  ok(await casey("review/read", { id: m.id }));
+  assert.equal(await news(), start);
+  ok(await casey("review/message-delete", { id: m.id }));
+  assert.equal(await find(), undefined);
+  assert.equal((await casey("review/message-delete", { id: m.id })).status, 404);
+}
 ok(await visitor("contact", { topic: "question", message: "How does this work?", email: "reader@example.org" }));
 const draft = { to: "office@example.org", church: slug, subject: "Your page", message: "Hello", invite: true };
 // Mail that was there before the site was connected stays out of the site.
@@ -344,6 +414,7 @@ await write({ from: "old@example.org", subject: "Older than the site", text: "Pr
 assert.equal((await sam("review/mail-check", {})).status, 404);
 assert.equal(ok(await casey("review/mail-check", {})).added, 0);
 const { id: mid } = ok(await casey("review/draft", draft));
+assert.equal((await casey("review/message-delete", { id: mid })).status, 404); // A draft has its own button.
 assert.equal((await sam("review/send", { id: mid, ...draft })).status, 404);
 assert.equal((await casey("review/send", { id: mid, ...draft, to: "other@example.org" })).status, 409);
 const sends = await Promise.all([casey("review/send", { id: mid, ...draft }), casey("review/send", { id: mid, ...draft })]);
@@ -392,5 +463,5 @@ assert.equal((await publicIdeas()).find((i) => i.title === idea("Named")).userna
 has(await page(`/church/${first.slug}`), "former-volunteer");
 assert.equal((await casey("delete-account", {})).status, 400);
 
-console.log("The whole path works: request, account, claim, report, check, points, page, ideas, lookups by hand, mail out, mail in, recovery, deletion.");
+console.log("The whole path works: request, account, claim, report, check, points, page, ideas, lookups by hand, hiding a church, new messages, mail out, mail in, recovery, deletion.");
 process.exit(0);

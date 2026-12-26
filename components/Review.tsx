@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { FIELD_BY_ID, FIELDS, SOURCE_LABEL, STATUS_LABEL } from "@/lib/catalog";
 import type { AiCheck } from "@/lib/reviewCheck";
@@ -158,15 +159,17 @@ function Compose({ draft, churches, canSend, done }: { draft: Partial<Msg>; chur
 
 const KIND = { form: "Contact form", in: "Email", out: "Sent" };
 
-function Messages({ churches }: { churches: ChurchPick[] }) {
+function Messages({ churches, changed }: { churches: ChurchPick[]; changed: () => void }) {
   const { data, error, reload } = useLoad<Mail>("review/messages");
   const [write, setWrite] = useState<Partial<Msg> | null>(null);
+  const [gone, setGone] = useState<string | null>(null);
+  const again = async () => { await reload(); await refreshMe(); changed(); };
   const { busy, error: actError, act } = useAct();
   const on = data?.mail_on;
   // Opening this tab is what looks in the mailbox; nothing runs in the background.
   useEffect(() => { if (on) act(async () => { 
     let r: { added: number; more?: boolean };
-    do { r = await call("review/mail-check", {}); if (r.added) await reload(); } while (r.more);
+    do { r = await call("review/mail-check", {}); if (r.added) await again(); } while (r.more);
   }); }, [on]); // eslint-disable-line react-hooks/exhaustive-deps
   if (error) return <p className="err-msg">{error}</p>;
   if (!data) return <p className="muted small">Loading…</p>;
@@ -181,7 +184,7 @@ function Messages({ churches }: { churches: ChurchPick[] }) {
       {actError && <p className="err-msg" role="alert">{actError}</p>}
       {data.messages.length === 0 && <p className="card">No messages yet.</p>}
       {data.messages.map((m) => (
-        <details key={m.id} className="nest" onToggle={(e) => { if ((e.target as HTMLDetailsElement).open && m.state === "new") call("review/read", { id: m.id }).catch(() => {}); }}>
+        <details key={m.id} className="nest" onToggle={(e) => { if ((e.target as HTMLDetailsElement).open && m.state === "new") call("review/read", { id: m.id }).then(again).catch(() => {}); }}>
           <summary><span>{m.state === "new" && <span className="dot" style={{ background: "var(--accent)", marginRight: 6 }} />}{m.kind === "out" ? `To ${m.email}` : m.name || m.email || "No name"}<span className="small muted"> · {m.subject}</span></span><span className="small muted" style={{ marginLeft: "auto", paddingRight: 8, whiteSpace: "nowrap" }}>{m.state === "draft" ? "Draft" : m.state === "sending" ? "Not confirmed" : day(m.sent_at ?? m.created_at)}</span></summary>
           <div className="small">
             <p className="muted">{KIND[m.kind]}{m.email ? ` · ${m.email}` : ""}{m.church_slug ? <> · <Link href={`/church/${m.church_slug}`}>{churches.find((c) => c.slug === m.church_slug)?.name ?? m.church_slug}</Link></> : null}</p>
@@ -192,8 +195,17 @@ function Messages({ churches }: { churches: ChurchPick[] }) {
                 <button className="btn sm" disabled={busy} onClick={() => act(async () => { await call("review/settle", { id: m.id, sent: true }); await reload(); })}>It went</button>
                 <button className="btn ghost sm" disabled={busy} onClick={() => act(async () => { await call("review/settle", { id: m.id, sent: false }); await reload(); })}>It didn&apos;t, keep the draft</button>
               </div>
+            </> : gone === m.id ? <>
+              <p><b>Delete this message for good?</b> It can&apos;t be brought back.{m.kind !== "form" && " The copy in the mailbox stays."}</p>
+              <div style={{ display: "flex", gap: 6 }}>
+                <button className="btn sm" disabled={busy} onClick={() => act(async () => { await call("review/message-delete", { id: m.id }); setGone(null); await again(); })}>Delete it</button>
+                <button className="btn ghost sm" onClick={() => setGone(null)}>Keep it</button>
+              </div>
             </> : m.state === "draft" ? <button className="btn ghost sm" onClick={() => setWrite(m)}>Open draft</button>
-              : m.kind !== "out" && m.email ? <button className="btn ghost sm" onClick={() => setWrite({ email: m.email, church_slug: m.church_slug, subject: /^re:/i.test(m.subject ?? "") ? m.subject : `Re: ${m.kind === "form" ? "your message to OpenTithe" : m.subject}` })}>Reply</button> : null}
+              : <div style={{ display: "flex", gap: 6 }}>
+                {m.kind !== "out" && m.email && <button className="btn ghost sm" onClick={() => setWrite({ email: m.email, church_slug: m.church_slug, subject: /^re:/i.test(m.subject ?? "") ? m.subject : `Re: ${m.kind === "form" ? "your message to OpenTithe" : m.subject}` })}>Reply</button>}
+                <button className="btn ghost sm" onClick={() => setGone(m.id)}>Delete</button>
+              </div>}
           </div>
         </details>
       ))}
@@ -229,16 +241,58 @@ function Ideas({ changed }: { changed: () => void }) {
   );
 }
 
+interface Hidden { hidden: { slug: string; name: string; place: string; note: string | null; username: string | null; at: string }[] }
+
+function Churches({ churches, first }: { churches: ChurchPick[]; first: string }) {
+  const { data, error, reload } = useLoad<Hidden>("review/hidden");
+  const [church, setChurch] = useState(first);
+  const [note, setNote] = useState("");
+  const preview = useMe()?.mode === "preview";
+  const { busy, error: actError, act } = useAct();
+  const router = useRouter();
+  useEffect(() => { if (first) setChurch(first); }, [first]);
+  if (error) return <p className="err-msg">{error}</p>;
+  if (!data) return <p className="muted small">Loading…</p>;
+  const off = new Set(data.hidden.map((h) => h.slug));
+  const set = (slug: string, hide: boolean) => act(async () => { await call("review/hide", { slug, hide, note }); setChurch(""); setNote(""); await reload(); router.refresh(); });
+  return (
+    <>
+      <div className="card form">
+        <label>Church<select value={off.has(church) ? "" : church} onChange={(e) => setChurch(e.target.value)}><option value="">Pick one</option>{churches.filter((c) => !off.has(c.slug)).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
+        {church && !off.has(church) && <>
+          <label>Reason<span className="muted small"> · optional, only reviewers see it</span><input type="text" value={note} onChange={(e) => setNote(e.target.value)} maxLength={500} /></label>
+          <p className="small muted" style={{ margin: 0 }}>It leaves the map, progress, counts, public data and link previews at once. Nothing is deleted, and you can show it again.{preview && " On this test copy, its page may still open."}</p>
+          <div className="actions" style={{ margin: 0 }}><button className="btn" disabled={busy} onClick={() => set(church, true)}>{busy ? "Hiding…" : "Hide it"}</button></div>
+        </>}
+      </div>
+      {actError && <p className="err-msg" role="alert">{actError}</p>}
+      <h2>Hidden · {data.hidden.length}</h2>
+      {data.hidden.map((h) => (
+        <div key={h.slug} className="row qrow">
+          <div><strong>{h.name}</strong><div className="small muted">{h.place} · hidden {day(h.at)}{h.username ? ` by ${h.username}` : ""}</div>{h.note && <div className="small" style={{ overflowWrap: "anywhere" }}>{h.note}</div>}</div>
+          <button className="btn ghost sm" disabled={busy} onClick={() => set(h.slug, false)}>Show again</button>
+        </div>
+      ))}
+    </>
+  );
+}
+
+const TABS = ["reports", "lookups", "requests", "ideas", "messages", "churches"] as const;
+type Tab = (typeof TABS)[number];
+const tabOf = (t: string | null): Tab => TABS.find((x) => x === t) ?? "reports";
+
 export default function Review({ churches }: { churches: ChurchPick[] }) {
   const me = useMe();
   const ok = !!me?.user?.reviewer;
   const { data, error, reload } = useLoad<List>(ok ? "review" : null);
-  const [tab, setTab] = useState<"reports" | "lookups" | "requests" | "ideas" | "messages">("reports");
+  const params = useSearchParams(), wanted = params.get("tab");
+  const [tab, setTab] = useState<Tab>(tabOf(wanted));
+  useEffect(() => { if (wanted) setTab(tabOf(wanted)); }, [wanted]);
   const [open, setOpen] = useState<string | null>(null);
   const { busy, error: actError, act } = useAct();
   if (!me) return <p className="muted small">Loading…</p>;
   if (!ok) return <p className="card">This page is for the people who check reports. <Link href="/account">Sign in</Link></p>;
-  const tabs = [["reports", "Reports", data?.reports.length], ["lookups", "Lookups", data?.lookups], ["requests", "Typed-in requests", data?.requests.length], ["ideas", "Ideas", data?.ideas], ["messages", "Messages", data?.unread]] as const;
+  const tabs = [["reports", "Reports", data?.reports.length], ["lookups", "Lookups", data?.lookups], ["requests", "Typed-in requests", data?.requests.length], ["ideas", "Ideas", data?.ideas], ["messages", "Messages", data?.unread], ["churches", "Hide a church", 0]] as const;
   return (
     <>
       <h1>Review desk</h1>
@@ -263,7 +317,8 @@ export default function Review({ churches }: { churches: ChurchPick[] }) {
         ))}
       </>}
       {tab === "ideas" && <Ideas changed={reload} />}
-      {tab === "messages" && <Messages churches={churches} />}
+      {tab === "messages" && <Messages churches={churches} changed={reload} />}
+      {tab === "churches" && <Churches churches={churches} first={params.get("church") ?? ""} />}
     </>
   );
 }

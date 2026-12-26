@@ -16,7 +16,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   return ogImage({
     title: r.church.name,
     sub: `${r.church.city}, ${r.church.region}`,
-    foot: `${found} of ${total} public money figures found. Every one is an estimate with its source.`,
+    foot: `${found} of ${total} figures found. Every one is an estimate with its source.`,
     share: found / total,
   });
 }

@@ -1,6 +1,6 @@
 # OpenTithe
 
-**Where does church money go?** A free tool that anyone can use and volunteers fill in: a crowd-sourced map of church finances built from public records. Anyone can point an AI (Claude, ChatGPT, any agent with web access) at a church; the AI follows one shared research protocol and returns a report where every figure carries its source and a clear label: public record, church's own report, estimate, or no public source.
+**Where does church money go?** A free, open source tool that anyone can use and volunteers fill in: a crowd-sourced map of church finances built from public records. Anyone can point an AI (Claude, ChatGPT, any agent with web access) at a church; the AI follows one shared research protocol and returns a report where every figure carries its source and a clear label: public record, church's own report, estimate, or no public source.
 
 Live site: https://opentithe.vercel.app
 
@@ -60,6 +60,7 @@ Everything the site uses has a free plan or no price at all. Without the setting
 | Queue, accounts, points, ideas, contact | `DATABASE_URL` | any Postgres, for example Neon's free plan (tables create themselves) |
 | Who checks reports | `data/reviewers.json` or `REVIEWERS` | each username with the time you gave it the role; only an account made before then has it, so a deleted name can't be taken over. In `REVIEWERS`, write `name@2027-01-31T18:00:00Z` |
 | Email to and from churches | `MAIL_USER`, `MAIL_APP_PASSWORD` | a separate Gmail account with an app password; use one made only for the project |
+| Takedowns | the review desk's "Hide a church" tab | a hidden church leaves every page, count, public file and link preview, and can be shown again |
 | Church search | on by default, `CHURCH_SEARCH=off` to stop it | OpenStreetMap |
 
 Never put any of these values in the repository.

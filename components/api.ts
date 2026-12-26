@@ -2,7 +2,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-export interface Me { mode: "live" | "preview" | "off"; user: { id: string; username: string; points: number; reviewer: boolean } | null }
+export interface Me { mode: "live" | "preview" | "off"; user: { id: string; username: string; points: number; reviewer: boolean; messages?: number } | null }
 
 // One shared copy of who is signed in, so the top bar and the page never disagree.
 let me: Me | null = null;
@@ -18,6 +18,12 @@ export function call<T = any>(path: string, body?: unknown): Promise<T> {
   return p;
 }
 
+// The browser keeps pages it has already shown for a few minutes. After one of these changes the public pages,
+// the next page opened has to come from the site again, or it would still show the old counts.
+const CHANGES_PAGES = /^(delete-account|lookups\/add|review\/(decide|find|hide|settle|send))$/;
+let changedPages = false;
+export const pagesChanged = () => changedPages;
+
 async function send<T>(path: string, body?: unknown): Promise<T> {
   let res: Response;
   try {
@@ -29,6 +35,7 @@ async function send<T>(path: string, body?: unknown): Promise<T> {
   // Signed out since the page loaded: show the sign-in link again instead of an error on every press.
   if (res.status === 401 && me?.user && path !== "login" && path !== "recover") { me = { ...me, user: null }; subs.forEach((f) => f()); }
   if (!res.ok) throw new Error(out?.error ?? "Something went wrong. Try again in a minute.");
+  if (body !== undefined && CHANGES_PAGES.test(path)) changedPages = true;
   return out as T;
 }
 

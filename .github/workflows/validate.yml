@@ -35,6 +35,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - run: node test/before-build.mjs
       - run: npm run build
       - name: Walk the whole path on a running copy
         run: |

@@ -3,6 +3,7 @@ import { revalidatePath } from "next/cache";
 import * as auth from "@/lib/server/auth";
 import { getDb, MODE, Off, type Db } from "@/lib/server/db";
 import * as finds from "@/lib/server/finds";
+import * as hidden from "@/lib/server/hidden";
 import * as ideas from "@/lib/server/ideas";
 import * as mail from "@/lib/server/messages";
 import * as queue from "@/lib/server/queue";
@@ -26,7 +27,7 @@ function refresh(slug?: string) {
 }
 
 const GET_: Record<string, (c: Ctx) => unknown> = {
-  me: (c) => ({ mode: MODE, user: c.user }),
+  me: async (c) => ({ mode: MODE, user: c.user?.reviewer ? { ...c.user, messages: await mail.unread(c.db) } : c.user }),
   queue: (c) => queue.listQueue(c.db),
   "queue/item": (c) => queue.oneRequest(c.db, c.params.get("id") ?? ""),
   leaders: async (c) => ({ leaders: await reports.leaders(c.db) }),
@@ -38,6 +39,7 @@ const GET_: Record<string, (c: Ctx) => unknown> = {
   "review/prompt": (c) => { reviewer(c); return reports.reviewPrompt(c.db, c.params.get("id") ?? ""); },
   "review/finds": (c) => finds.reviewFinds(c.db, reviewer(c)),
   "review/ideas": (c) => { reviewer(c); return ideas.allIdeas(c.db); },
+  "review/hidden": (c) => { reviewer(c); return hidden.listHidden(c.db); },
   "review/messages": (c) => { reviewer(c); return mail.listMessages(c.db); },
 };
 
@@ -62,6 +64,8 @@ const POST_: Record<string, (c: Ctx) => unknown> = {
   "review/find": async (c) => { const r = await finds.decide(c.db, reviewer(c), c.body); if (r.slug) refresh(r.slug); return { ok: true }; },
   "review/idea": (c) => { reviewer(c); return ideas.decideIdea(c.db, c.body); },
   "review/read": (c) => { reviewer(c); return mail.markRead(c.db, c.body); },
+  "review/message-delete": (c) => { reviewer(c); return mail.deleteMessage(c.db, c.body); },
+  "review/hide": async (c) => { const r = await hidden.setHidden(c.db, reviewer(c), c.body); refresh(r.slug); return { ok: true }; },
   "review/draft": (c) => { reviewer(c); return mail.saveDraft(c.db, c.body); },
   "review/draft-delete": (c) => { reviewer(c); return mail.deleteDraft(c.db, c.body); },
   "review/mail-check": (c) => { reviewer(c); return mail.checkMail(c.db); },

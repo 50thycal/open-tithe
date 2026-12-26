@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useMe } from "./api";
+import { useEffect } from "react";
+import { pagesChanged, refreshMe, useMe } from "./api";
 import ShareButton from "./ShareButton";
 
 const TABS = [
@@ -15,6 +16,27 @@ const TABS = [
 export default function Nav() {
   const path = usePathname() ?? "/";
   const me = useMe();
+  const reviewer = !!me?.user?.reviewer, news = me?.user?.messages ?? 0;
+  // A reviewer who comes back to an open tab sees what arrived meanwhile.
+  useEffect(() => {
+    if (!reviewer) return;
+    const look = () => { if (document.visibilityState === "visible") refreshMe(); };
+    document.addEventListener("visibilitychange", look);
+    return () => document.removeEventListener("visibilitychange", look);
+  }, [reviewer]);
+  // After a change to the public pages, the next link or Back loads the page in full instead of the browser's older copy.
+  useEffect(() => {
+    const click = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.("a");
+      if (!pagesChanged() || !a?.href || a.target || a.hasAttribute("download") || a.origin !== location.origin || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); e.stopPropagation();
+      location.assign(a.href);
+    };
+    const back = () => { if (pagesChanged()) location.reload(); };
+    window.addEventListener("click", click, true);
+    window.addEventListener("popstate", back);
+    return () => { window.removeEventListener("click", click, true); window.removeEventListener("popstate", back); };
+  }, []);
   const on = (href: string) => path === href || path.startsWith(href + "/");
   return (
     <header className="nav">
@@ -28,6 +50,11 @@ export default function Nav() {
         ))}
       </nav>
       <ShareButton className="share" />
+      {news > 0 && (
+        <Link href="/review?tab=messages" className="news" aria-label={`${news} new ${news === 1 ? "message" : "messages"}`}>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d={TABS[3].d} /></svg>{news}<span> new</span>
+        </Link>
+      )}
       {me && me.mode !== "off" && (
         <Link href="/account" className="acct" aria-current={on("/account") ? "page" : undefined}>
           {me.user ? <><b>{me.user.username}</b> · {me.user.points} pts</> : "Sign in"}

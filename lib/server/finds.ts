@@ -1,5 +1,5 @@
 import { FIELD_BY_ID } from "@/lib/catalog";
-import { getAll, getChurch } from "@/lib/data";
+import { getAll, getChurch, getEvery } from "@/lib/data";
 import { GEAR, KINDS, lookupsOf, MAX_ROWS, sameAnswer, type Answer, type FindRow, type Kind, type Lookup } from "@/lib/lookups";
 import { POINTS } from "@/lib/points";
 import type { User } from "./auth";
@@ -40,7 +40,8 @@ export async function states(q: Q, slug: string | null, user: User | null) {
     `select id, church_slug, lookup, status, checks, user_id, verified_at, shown, decided_by from finds
       where status in ('waiting','accepted') and ($1::text is null or church_slug = $1)`, [slug]);
   const out: Record<string, { state: State; mine: boolean; no: string }> = {};
-  for (const f of rows.filter((r) => !r.checks)) {
+  const shown = new Set((await getAll()).map((r) => r.slug));
+  for (const f of rows.filter((r) => !r.checks && shown.has(r.church_slug))) {
     const second = rows.find((r) => r.checks === f.id);
     const state = stateOf(f, second);
     const mine = !!user && (f.user_id === user.id || second?.user_id === user.id);
@@ -146,7 +147,7 @@ const pay = async (q: Q, userId: string | null, findId: string, reason: string) 
 
 /** Adds the church's name and the lookup's title for lists. */
 export async function named(rows: Row[]) {
-  const all = new Map((await getAll()).map((r) => [r.slug, r]));
+  const all = new Map((await getEvery()).map((r) => [r.slug, r]));
   return rows.map((f) => {
     const r = all.get(f.church_slug);
     const look = r && lookupsOf(r).find((l) => l.key === f.lookup);
@@ -165,7 +166,7 @@ export async function reviewFinds(q: Q, user: User) {
       where f.status = 'waiting' or (f.status = 'accepted' and f.checks is null and f.verified_at is null and not f.shown
         and not exists (select 1 from finds c where c.checks = f.id and c.status = 'waiting'))
       order by f.created_at limit 200`);
-  const all = new Map((await getAll()).map((r) => [r.slug, r]));
+  const all = new Map((await getEvery()).map((r) => [r.slug, r]));
   const list = (await named(rows)).map((f) => {
     const look = all.get(f.church_slug) && lookupsOf(all.get(f.church_slug)!).find((l) => l.key === f.lookup);
     return {

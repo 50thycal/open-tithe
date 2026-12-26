@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import AnswerView from "@/components/AnswerView";
 import CopyBox from "@/components/CopyBox";
 import FieldList from "@/components/FieldList";
+import HideLink from "@/components/HideLink";
 import Footer from "@/components/Footer";
 import PersonLookups from "@/components/PersonLookups";
 import ShareButton from "@/components/ShareButton";
@@ -311,6 +312,7 @@ export default async function ChurchPage({ params }: { params: Promise<{ slug: s
       <p className="small muted" style={{ marginTop: 24 }}>
         Something wrong? <Link href={write("correction")}>Report it</Link> ·{" "}
         <a href={`/api/churches/${r.slug}`} target="_blank" rel="noopener noreferrer">Raw JSON</a>
+        <HideLink slug={r.slug} />
       </p>
       <Footer />
     </main>

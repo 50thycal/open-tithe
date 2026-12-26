@@ -126,6 +126,13 @@ create table if not exists hits (
   n int not null,
   primary key (key, bucket)
 );
+-- Churches a reviewer took off the site. Their figures stay where they are, so showing one again brings it all back.
+create table if not exists hidden_churches (
+  slug text primary key,
+  note text,
+  hidden_by text references users(id) on delete set null,
+  at timestamptz not null default now()
+);
 create table if not exists settings (
   k text primary key,
   v text not null
