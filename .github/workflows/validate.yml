@@ -53,3 +53,4 @@ jobs:
           node test/e2e.mjs || { cat server.log; exit 1; }
           node test/attach.mjs || { cat server.log; exit 1; }
           node test/desk.mjs || { cat server.log; exit 1; }
+          node test/starts.mjs || { tail -50 server.log; exit 1; }

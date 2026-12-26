@@ -1,4 +1,4 @@
-// Created on first use, inside one transaction, so a new database needs no setup step.
+// Created on first use, inside one transaction, so a new database needs no setup step. Run again only when this text changes.
 // Every statement must stay safe to run again on a database that already has data.
 export const SCHEMA = `
 create table if not exists users (

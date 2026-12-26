@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import churches from "@/lib/generated/churches.json";
 import { lookupsOf, type Answer } from "@/lib/lookups";
 import type { ChurchReport } from "@/lib/types";
@@ -49,12 +50,38 @@ async function openPostgres(): Promise<Db> {
       }
     },
   };
-  await db.tx(async (q) => {
-    // Two servers starting at once must not both create the tables.
-    await q.query("select pg_advisory_xact_lock(7215501)");
-    await q.query(SCHEMA);
-  });
+  await setUp(db);
   return db;
+}
+
+const TABLES_NOW = createHash("sha256").update(SCHEMA).digest("hex");
+async function isSetUp(q: Q) {
+  const [t] = await q.query("select to_regclass('settings') is not null as there");
+  return t.there && (await q.query("select v from settings where k = 'schema'"))[0]?.v === TABLES_NOW;
+}
+
+/**
+ * Creates or updates the tables, but only when their description has changed since it was last done here.
+ * Doing it locks the tables for a moment, so doing it at every start would get in the way of people loading pages.
+ */
+async function setUp(db: Db) {
+  for (let tries = 1; !(await isSetUp(db)); tries++) {
+    try {
+      await db.tx(async (q) => {
+        // Servers starting together take turns, and only the first has anything to do.
+        await q.query("select pg_advisory_xact_lock(7215501)");
+        if (await isSetUp(q)) return;
+        // Whoever is reading goes first: give way before the database has to stop one of the two.
+        await q.query("set local lock_timeout = '400ms'");
+        await q.query(SCHEMA);
+        await q.query("insert into settings (k, v) values ('schema', $1) on conflict (k) do update set v = excluded.v", [TABLES_NOW]);
+      });
+    } catch (e) {
+      const busy = ["55P03", "40P01"].includes((e as { code?: string }).code ?? "");
+      if (!busy || tries >= 12) throw e;
+      await new Promise((r) => setTimeout(r, 100 + Math.random() * 300));
+    }
+  }
 }
 
 async function openMemory(): Promise<Db> {
