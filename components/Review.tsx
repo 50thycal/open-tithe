@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { FIELD_BY_ID, FIELDS, SOURCE_LABEL, STATUS_LABEL } from "@/lib/catalog";
 import type { AiCheck } from "@/lib/reviewCheck";
@@ -8,6 +8,7 @@ import { same } from "@/lib/same";
 import type { ChurchReport, FieldValue, Source } from "@/lib/types";
 import { AskAi, CheckSummary, Mark, ORDER, Said, type Verdict } from "./AiCheck";
 import type { Idea } from "./IdeaBox";
+import Manage from "./Manage";
 import ReviewFinds from "./ReviewFinds";
 import { call, day, refreshMe, useAct, useLoad, useMe } from "./api";
 
@@ -241,45 +242,9 @@ function Ideas({ changed }: { changed: () => void }) {
   );
 }
 
-interface Hidden { hidden: { slug: string; name: string; place: string; note: string | null; username: string | null; at: string }[] }
-
-function Churches({ churches, first }: { churches: ChurchPick[]; first: string }) {
-  const { data, error, reload } = useLoad<Hidden>("review/hidden");
-  const [church, setChurch] = useState(first);
-  const [note, setNote] = useState("");
-  const preview = useMe()?.mode === "preview";
-  const { busy, error: actError, act } = useAct();
-  const router = useRouter();
-  useEffect(() => { if (first) setChurch(first); }, [first]);
-  if (error) return <p className="err-msg">{error}</p>;
-  if (!data) return <p className="muted small">Loading…</p>;
-  const off = new Set(data.hidden.map((h) => h.slug));
-  const set = (slug: string, hide: boolean) => act(async () => { await call("review/hide", { slug, hide, note }); setChurch(""); setNote(""); await reload(); router.refresh(); });
-  return (
-    <>
-      <div className="card form">
-        <label>Church<select value={off.has(church) ? "" : church} onChange={(e) => setChurch(e.target.value)}><option value="">Pick one</option>{churches.filter((c) => !off.has(c.slug)).map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
-        {church && !off.has(church) && <>
-          <label>Reason<span className="muted small"> · optional, only reviewers see it</span><input type="text" value={note} onChange={(e) => setNote(e.target.value)} maxLength={500} /></label>
-          <p className="small muted" style={{ margin: 0 }}>It leaves the map, progress, counts, public data and link previews at once. Nothing is deleted, and you can show it again.{preview && " On this test copy, its page may still open."}</p>
-          <div className="actions" style={{ margin: 0 }}><button className="btn" disabled={busy} onClick={() => set(church, true)}>{busy ? "Hiding…" : "Hide it"}</button></div>
-        </>}
-      </div>
-      {actError && <p className="err-msg" role="alert">{actError}</p>}
-      <h2>Hidden · {data.hidden.length}</h2>
-      {data.hidden.map((h) => (
-        <div key={h.slug} className="row qrow">
-          <div><strong>{h.name}</strong><div className="small muted">{h.place} · hidden {day(h.at)}{h.username ? ` by ${h.username}` : ""}</div>{h.note && <div className="small" style={{ overflowWrap: "anywhere" }}>{h.note}</div>}</div>
-          <button className="btn ghost sm" disabled={busy} onClick={() => set(h.slug, false)}>Show again</button>
-        </div>
-      ))}
-    </>
-  );
-}
-
-const TABS = ["reports", "lookups", "requests", "ideas", "messages", "churches"] as const;
+const TABS = ["reports", "lookups", "requests", "ideas", "messages", "manage"] as const;
 type Tab = (typeof TABS)[number];
-const tabOf = (t: string | null): Tab => TABS.find((x) => x === t) ?? "reports";
+const tabOf = (t: string | null): Tab => TABS.find((x) => x === t) ?? (t === "churches" ? "manage" : "reports");
 
 export default function Review({ churches }: { churches: ChurchPick[] }) {
   const me = useMe();
@@ -292,7 +257,7 @@ export default function Review({ churches }: { churches: ChurchPick[] }) {
   const { busy, error: actError, act } = useAct();
   if (!me) return <p className="muted small">Loading…</p>;
   if (!ok) return <p className="card">This page is for the people who check reports. <Link href="/account">Sign in</Link></p>;
-  const tabs = [["reports", "Reports", data?.reports.length], ["lookups", "Lookups", data?.lookups], ["requests", "Typed-in requests", data?.requests.length], ["ideas", "Ideas", data?.ideas], ["messages", "Messages", data?.unread], ["churches", "Hide a church", 0]] as const;
+  const tabs = [["reports", "Reports", data?.reports.length], ["lookups", "Lookups", data?.lookups], ["requests", "Typed-in requests", data?.requests.length], ["ideas", "Ideas", data?.ideas], ["messages", "Messages", data?.unread], ["manage", "Manage", 0]] as const;
   return (
     <>
       <h1>Review desk</h1>
@@ -318,7 +283,7 @@ export default function Review({ churches }: { churches: ChurchPick[] }) {
       </>}
       {tab === "ideas" && <Ideas changed={reload} />}
       {tab === "messages" && <Messages churches={churches} changed={reload} />}
-      {tab === "churches" && <Churches churches={churches} first={params.get("church") ?? ""} />}
+      {tab === "manage" && <Manage churches={churches} first={params.get("church") ?? ""} hide={wanted === "churches"} />}
     </>
   );
 }

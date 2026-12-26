@@ -100,6 +100,7 @@ export default function Account({ next }: { next: string }) {
   return (
     <>
       <h1>{me.user.username}</h1>
+      {me.user.renamed && <p className="card">A reviewer changed your username. Your reports and points are still here, and your old name still signs you in.</p>}
       <div className="tiles two">
         <span className="tile"><b>{me.user.points}</b><span>points</span></span>
         <span className="tile"><b>{data ? data.submissions.filter((s) => s.status === "accepted").length : "–"}</b><span>reports on the site</span></span>

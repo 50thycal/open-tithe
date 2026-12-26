@@ -6,7 +6,7 @@ import { getAll } from "@/lib/data";
 import { lookupsOf } from "@/lib/lookups";
 import { summarize } from "@/lib/summary";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 export const metadata = { title: "Queue — OpenTithe" };
 
 export default async function QueuePage() {

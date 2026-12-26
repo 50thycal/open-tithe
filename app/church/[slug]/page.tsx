@@ -18,7 +18,7 @@ import { agentPrompt, runPack } from "@/lib/prompt";
 import type { ChurchReport } from "@/lib/types";
 import { STAGE_COLOR } from "@/lib/summary";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return FILES.map((c) => ({ slug: c.slug }));

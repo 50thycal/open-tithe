@@ -3,6 +3,10 @@ on:
   pull_request:
   push:
     branches: [main]
+permissions:
+  contents: read
+  # Lets the test check a real signed note from GitHub, the kind the daily backup uses.
+  id-token: write
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -27,6 +31,8 @@ jobs:
       MAIL_APP_PASSWORD: ci
       MAIL_TEST_PORTS: "3025:3143"
       CHURCH_SEARCH: "off"
+      BACKUP_TEST_ISSUER: http://127.0.0.1:3999
+      BACKUP_TEST_REPO: "4242"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,8 +44,12 @@ jobs:
       - run: node test/before-build.mjs
       - run: npm run build
       - name: Walk the whole path on a running copy
+        env:
+          POSTGRES_CONTAINER: ${{ job.services.postgres.id }}
         run: |
           npx next start > server.log 2>&1 &
           for i in $(seq 30); do curl -sf localhost:3000/api/v1/me > /dev/null && break; sleep 1; done
+          node test/db-use.mjs || { cat server.log; exit 1; }
           node test/e2e.mjs || { cat server.log; exit 1; }
           node test/attach.mjs || { cat server.log; exit 1; }
+          node test/desk.mjs || { cat server.log; exit 1; }

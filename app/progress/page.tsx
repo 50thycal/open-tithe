@@ -6,7 +6,7 @@ import { STAGE_LABEL, type Stage } from "@/lib/metrics";
 import { progress } from "@/lib/progress";
 import { STAGE_COLOR, summarize } from "@/lib/summary";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 export const metadata = { title: "Progress — OpenTithe" };
 
 const ORDER: Stage[] = ["verified", "complete", "all_found", "in_progress", "not_started"];

@@ -2,7 +2,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-export interface Me { mode: "live" | "preview" | "off"; user: { id: string; username: string; points: number; reviewer: boolean; messages?: number } | null }
+export interface Me { mode: "live" | "preview" | "off"; user: { id: string; username: string; points: number; reviewer: boolean; renamed?: boolean; messages?: number } | null }
 
 // One shared copy of who is signed in, so the top bar and the page never disagree.
 let me: Me | null = null;
@@ -20,7 +20,7 @@ export function call<T = any>(path: string, body?: unknown): Promise<T> {
 
 // The browser keeps pages it has already shown for a few minutes. After one of these changes the public pages,
 // the next page opened has to come from the site again, or it would still show the old counts.
-const CHANGES_PAGES = /^(delete-account|lookups\/add|review\/(decide|find|hide|settle|send))$/;
+const CHANGES_PAGES = /^(delete-account|lookups\/add|review\/(decide|find|hide|rename|remove|settle|send))$/;
 let changedPages = false;
 export const pagesChanged = () => changedPages;
 

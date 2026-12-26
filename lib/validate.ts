@@ -1,13 +1,7 @@
-import Ajv2020 from "ajv/dist/2020";
-import addFormats from "ajv-formats";
-import schema from "@/schema/church-report.schema.json";
+import matches from "@/lib/generated/matches";
 import { FIELD_BY_ID } from "./catalog";
 import { findReport } from "./reportFile";
 import type { ChurchReport } from "./types";
-
-const ajv = new Ajv2020({ allErrors: true, strict: false });
-addFormats(ajv);
-const matches = ajv.compile(schema);
 
 const LINK_KEYS = new Set(["url", "archive_url", "blocked_url", "website"]);
 

@@ -1,32 +1,14 @@
-// Attaches files in a real Chrome, the one already on the test machine, driven directly so nothing extra is installed.
+// Attaches files in a real Chrome.
 // Covers the submit page, a claimed church's page and the review desk. Run it against a running copy of the site.
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
-import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import pg from "pg";
+import { openChrome, until } from "./chrome.mjs";
 
 const BASE = process.env.BASE ?? "http://localhost:3000";
-const dir = mkdtempSync(join(tmpdir(), "attach-"));
-const chrome = spawn(process.env.CHROME ?? "google-chrome", ["--headless=new", "--no-sandbox", "--remote-debugging-port=9333", `--user-data-dir=${join(dir, "profile")}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
-process.on("exit", () => chrome.kill());
-const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-/** Tries until it works, for up to 15 seconds, then fails with the last reason. */
-async function until(what, f) {
-  let last = "";
-  for (let i = 0; i < 75; i++) { try { const v = await f(); if (v) return v; } catch (e) { last = e.message; } await wait(200); }
-  assert.fail(`Never happened: ${what}. ${last}`);
-}
-
-const tab = await until("Chrome started", async () => (await (await fetch("http://127.0.0.1:9333/json")).json()).find((t) => t.type === "page"));
-const ws = new WebSocket(tab.webSocketDebuggerUrl);
-await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = no; });
-let n = 0; const waiting = new Map();
-ws.onmessage = (m) => { const d = JSON.parse(m.data); waiting.get(d.id)?.(d); waiting.delete(d.id); };
-const cmd = (method, params = {}) => new Promise((ok, no) => { waiting.set(++n, (d) => (d.error ? no(new Error(`${method}: ${d.error.message}`)) : ok(d.result))); ws.send(JSON.stringify({ id: n, method, params })); });
-const run = async (expression) => { const r = await cmd("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? r.exceptionDetails.text); return r.result.value; };
+const { dir, cmd, run } = await openChrome(9333);
 const box = () => run(`document.querySelector("textarea").value`);
 const text = () => run(`document.querySelector("main").innerText`);
 const button = (label) => run(`(() => { const b = [...document.querySelectorAll("main button")].find((b) => b.innerText.trim() === ${JSON.stringify(label)} && !b.disabled); b?.click(); return !!b; })()`);
@@ -183,7 +165,8 @@ await run(`fetch("/api/v1/review/hide", { method: "POST", headers: { "Content-Ty
 await cmd("Page.navigate", { url: `${BASE}/` }); await homeSays(now);
 await until("the account link opens", () => run(`(() => { const a = document.querySelector("header .acct"); a?.click(); return !!a; })()`));
 await until("the desk link opens", () => run(`(() => { const a = document.querySelector('main a[href^="/review"]'); a?.click(); return !!a; })()`));
-await until("the tab opens", () => button("Hide a church"));
+await until("the tab opens", () => button("Manage"));
+await until("the hide section opens", () => summary("Hide a church"));
 await until("the button is there", () => button("Show again")); await says("Hidden · 0");
 await run(`history.go(-2)`); await homeSays(now + 1);
 assert.equal((await fetch(`${BASE}/church/austin-stone-austin-tx`)).status, 200);

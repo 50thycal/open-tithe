@@ -60,10 +60,24 @@ Everything the site uses has a free plan or no price at all. Without the setting
 | Queue, accounts, points, ideas, contact | `DATABASE_URL` | any Postgres, for example Neon's free plan (tables create themselves) |
 | Who checks reports | `data/reviewers.json` or `REVIEWERS` | each username with the time you gave it the role; only an account made before then has it, so a deleted name can't be taken over. In `REVIEWERS`, write `name@2027-01-31T18:00:00Z` |
 | Email to and from churches | `MAIL_USER`, `MAIL_APP_PASSWORD` | a separate Gmail account with an app password; use one made only for the project |
-| Takedowns | the review desk's "Hide a church" tab | a hidden church leaves every page, count, public file and link preview, and can be shown again |
+| Takedowns | the review desk, under Manage, "Hide a church" | a hidden church leaves every page, count, public file and link preview, and can be shown again |
+| Usernames | the review desk, under Manage, "People" | a reviewer can rename or remove an account and block a name; reports stay |
+| Backup | the review desk, under Manage, "Backup" | a daily locked copy, kept 14 days with a **private** repository; see below |
 | Church search | on by default, `CHURCH_SEARCH=off` to stop it | OpenStreetMap |
 
 Never put any of these values in the repository.
+
+### Backups
+
+A reviewer presses "Set up backups" once and saves the key they're shown. From then on `.github/workflows/backup.yml` asks the site for a copy every day and keeps it as a GitHub artifact for 14 days. The copy is locked before it leaves the site, and only the saved key opens it: the site, GitHub and anyone else with the repository can't. There's no password to set up, because GitHub vouches for its own job and the site checks that. The site has to be deployed on Vercel from the same private repository. In a public repository the job does nothing. If the site isn't at the address in the workflow, set a repository variable named `SITE_URL`.
+
+To restore, download a copy from the Actions page, make a new, empty database, then run:
+
+```bash
+DATABASE_URL="postgres://…the new one…" node scripts/restore.mjs copy.otb
+```
+
+It asks for the key, refuses a database that already has something in it, and puts everything back in one step. Then point the site's `DATABASE_URL` at the new database. Everyone has to sign in again. Anything deleted from the site after the copy was made is back, so delete it again.
 
 ## Contributing
 

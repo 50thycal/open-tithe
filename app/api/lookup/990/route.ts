@@ -1,6 +1,8 @@
 // Helper for agents that can browse but can't call APIs: searches ProPublica's
 // Nonprofit Explorer (IRS Form 990 data) and returns a short, readable result.
 // Data: ProPublica Nonprofit Explorer API, used under its data terms.
+import { brake, ipOf, Say } from "@/lib/server/util";
+
 const PP = "https://projects.propublica.org/nonprofits/api/v2";
 const fmtEin = (e: unknown) => {
   const d = String(e ?? "").replace(/\D/g, "").padStart(9, "0");
@@ -14,6 +16,8 @@ export async function GET(req: Request) {
   const q = (u.searchParams.get("q") || "").trim().slice(0, 120);
   const state = (u.searchParams.get("state") || "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 2);
   try {
+    // A church takes an AI about ten lookups. Answers are kept for a day, so asking the same thing again doesn't count.
+    if (ein || q) brake("990", ipOf(req), 60, 600, 600);
     if (ein) {
       if (ein.length !== 9) return Response.json({ error: "ein must be 9 digits" }, { status: 400, headers });
       const r = await fetch(`${PP}/organizations/${ein}.json`, { next: { revalidate: 86400 } });
@@ -62,7 +66,8 @@ export async function GET(req: Request) {
       },
       { headers },
     );
-  } catch {
+  } catch (e) {
+    if (e instanceof Say) return Response.json({ error: e.message }, { status: e.status, headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store", "Retry-After": "600" } });
     return Response.json({ error: "lookup failed, try ProPublica directly", url: "https://projects.propublica.org/nonprofits/" }, { status: 502, headers });
   }
 }

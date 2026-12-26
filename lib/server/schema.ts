@@ -133,6 +133,16 @@ create table if not exists hidden_churches (
   hidden_by text references users(id) on delete set null,
   at timestamptz not null default now()
 );
+-- Set when a reviewer gives an account another name, so its owner can be told.
+alter table users add column if not exists renamed_at timestamptz;
+-- Usernames nobody may take. One with an account next to it is that account's old name, which still signs it in.
+create table if not exists blocked_names (
+  name text primary key,
+  fold text not null,
+  user_id text references users(id) on delete set null,
+  at timestamptz not null default now()
+);
+create index if not exists blocked_fold on blocked_names (fold);
 create table if not exists settings (
   k text primary key,
   v text not null

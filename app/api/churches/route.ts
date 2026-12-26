@@ -2,7 +2,7 @@ import { getAll } from "@/lib/data";
 import { summarize } from "@/lib/summary";
 
 export const dynamic = "force-static";
-export const revalidate = 600;
+export const revalidate = 3600;
 
 export async function GET() {
   const all = await getAll();

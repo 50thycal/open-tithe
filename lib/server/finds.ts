@@ -1,5 +1,5 @@
 import { FIELD_BY_ID } from "@/lib/catalog";
-import { getAll, getChurch, getEvery } from "@/lib/data";
+import { getAll, getAny, getEvery, isHidden } from "@/lib/data";
 import { GEAR, KINDS, lookupsOf, MAX_ROWS, sameAnswer, type Answer, type FindRow, type Kind, type Lookup } from "@/lib/lookups";
 import { POINTS } from "@/lib/points";
 import type { User } from "./auth";
@@ -18,7 +18,7 @@ type Stored = Answer & { title: string; field: string };
 const answerOf = (a: Stored): Answer => { const { title: _t, field: _f, ...rest } = a; void _t; void _f; return rest; };
 
 async function lookup(slug: unknown, key: unknown): Promise<{ look: Lookup; slug: string; name: string }> {
-  const r = await getChurch(String(slug ?? ""));
+  const s = String(slug ?? ""), r = (await isHidden(s)) ? undefined : await getAny(s);
   const look = r && lookupsOf(r).find((l) => l.key === key);
   if (!r || !look) throw new Say("That lookup isn't on the list any more.", 404);
   return { look, slug: r.slug, name: r.church.name };
@@ -35,10 +35,10 @@ const stateOf = (first?: Row, second?: Row): State =>
   !first ? "open" : first.status === "waiting" ? "checking" : first.verified_at || first.shown ? "checked" : second ? "comparing" : "one";
 
 /** Where each lookup stands. Says that an answer exists, never what it is. */
-export async function states(q: Q, slug: string | null, user: User | null) {
-  const rows = await q.query(
-    `select id, church_slug, lookup, status, checks, user_id, verified_at, shown, decided_by from finds
-      where status in ('waiting','accepted') and ($1::text is null or church_slug = $1)`, [slug]);
+export const stateRows = (q: Q) => q.query("select id, church_slug, lookup, status, checks, user_id, verified_at, shown, decided_by from finds where status in ('waiting','accepted')");
+
+export async function states(all: Row[], slug: string | null, user: User | null) {
+  const rows = slug == null ? all : all.filter((r) => r.church_slug === slug);
   const out: Record<string, { state: State; mine: boolean; no: string }> = {};
   const shown = new Set((await getAll()).map((r) => r.slug));
   for (const f of rows.filter((r) => !r.checks && shown.has(r.church_slug))) {

@@ -4,7 +4,7 @@ import ShareButton from "@/components/ShareButton";
 import { getAll } from "@/lib/data";
 import { progress } from "@/lib/progress";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 
 export default async function Home() {
   const p = progress(await getAll());

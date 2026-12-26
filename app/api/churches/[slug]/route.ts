@@ -2,7 +2,7 @@ import { FILES, getChurch } from "@/lib/data";
 import { completeness, doneChecks, missingAll, missingRequired, stage } from "@/lib/metrics";
 
 export const dynamic = "force-static";
-export const revalidate = 600;
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return FILES.map((c) => ({ slug: c.slug }));

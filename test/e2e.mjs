@@ -448,6 +448,58 @@ assert.equal((await casey("review/settle", { id: aid, sent: true })).status, 409
 has(await page("/contact"), OURS);
 assert.ok(box.some((m) => m.kind === "form" && m.email === "reader@example.org"));
 
+// A reviewer gives sam another name: everything stays, the old name is nobody else's and still signs sam in. Then it's given back.
+{
+  const from = `sam-${tag}`, to = `new_${tag}`;
+  const find = async (q) => ok(await casey(`review/people?q=${q}`)).people.find((p) => p.username === q);
+  const them = await find(from), mine = await find("casey");
+  assert.ok(them.reports >= 1 && them.points > 0 && mine.locked === "yours");
+  assert.ok(!/hash|email/i.test(JSON.stringify(ok(await casey("review/people")))));
+  for (const [p, status] of [[visitor, 401], [sam, 404]]) {
+    assert.equal((await p("review/people")).status, status);
+    assert.equal((await p("review/backup")).status, status);
+    for (const [path, body] of [["rename", { id: them.id, to }], ["remove", { id: them.id }], ["block", { name: to }], ["backup-key", {}]]) assert.equal((await p(`review/${path}`, body)).status, status, path);
+  }
+  for (const path of ["rename", "remove"]) assert.match((await casey(`review/${path}`, { id: mine.id, to })).error, /your own account/);
+  // Never into a reviewer's name, a name kept for the site, or one that's taken.
+  for (const bad of ["alex", "robin", "casey", "admin", "demo-x", "a", from]) assert.equal((await casey("review/rename", { id: them.id, to: bad })).status, 400, bad);
+  assert.equal((await casey("review/block", { name: "alex" })).status, 400);
+  assert.equal((await casey("review/block", { name: from })).status, 400);
+  ok(await casey("review/rename", { id: them.id, to }));
+  const html = (await page(`/church/${slug}`)).html;
+  assert.ok(html.includes(to) && !html.includes(from), "the church page still has the old name");
+  const top = ok(await visitor("leaders")).leaders;
+  assert.ok(top.some((l) => l.username === to) && !top.some((l) => l.username === from));
+  const me = ok(await sam("me")).user;
+  assert.deepEqual([me.username, me.points, me.renamed], [to, them.points, true]);
+  const other = { "x-real-ip": "192.0.2.44" };
+  for (const name of [from, `sam_${tag}`, `sam${tag}`]) assert.match((await visitor("signup", { username: name, password: secret() }, other)).error, /taken/, name);
+  const later = person();
+  ok(await later("login", { username: from, password: samPass }, other));
+  assert.equal(ok(await later("me")).user.username, to);
+  ok(await casey("review/rename", { id: them.id, to: from }));
+  assert.ok((await page(`/church/${slug}`)).html.includes(from));
+  assert.equal((await visitor("signup", { username: to, password: secret() }, other)).status, 400);
+  // Blocking a name, allowing it again, and removing an account.
+  ok(await casey("review/block", { name: `gone_${tag}` }));
+  const gone = person(), far = { "x-real-ip": "192.0.2.45" }, pass = secret();
+  assert.equal((await gone("signup", { username: `gone${tag}`, password: pass }, far)).status, 400);
+  ok(await casey("review/block", { name: `gone_${tag}`, block: false }));
+  ok(await gone("signup", { username: `gone${tag}`, password: pass }, far));
+  ok(await casey("review/remove", { id: (await find(`gone${tag}`)).id }));
+  assert.equal(ok(await gone("me")).user, null);
+  assert.equal((await gone("login", { username: `gone${tag}`, password: pass }, far)).status, 401);
+  assert.equal((await gone("signup", { username: `gone${tag}`, password: pass }, far)).status, 400);
+}
+
+// The tax return lookup stops one visitor who asks far too much, and nobody else.
+{
+  const look = (ip) => fetch(`${BASE}/api/lookup/990?ein=123`, { headers: { "x-real-ip": ip } }).then((r) => r.status);
+  const all = []; for (let i = 0; i < 61; i++) all.push(await look("192.0.2.50"));
+  assert.equal(all.at(-1), 429); assert.ok(!all.slice(0, 60).includes(429));
+  assert.notEqual(await look("192.0.2.51"), 429);
+}
+
 // Recovery, then leaving. Someone else's checks stay; the name goes.
 const again = person();
 assert.equal((await again("recover", { username: `sam-${tag}`, code: "WRONG", password: secret() })).status, 401);

@@ -24,7 +24,10 @@ export default function PrivacyPage() {
         <div className="small">
           <p>
             The site keeps your username, scrambled copies of your password and recovery code that can&apos;t be turned back into the real ones, the
-            date you joined, your points, and the reports and lookups you send.
+            date you joined, your points, and the reports and lookups you send. Volunteer reviewers can see that list, but never your password or code.
+          </p>
+          <p>
+            A reviewer can change a username that doesn&apos;t belong here, or remove the account. A blocked name stays on a list so nobody can take it again.
           </p>
           <p>
             Your username shows next to reports and lookups you add, on churches you take from the queue, and on the leaderboard. It shows
@@ -65,7 +68,7 @@ export default function PrivacyPage() {
           </p>
           <p>
             To stop spam, the site turns your internet address into a scrambled code that changes every day, and counts how often it&apos;s
-            used. The address itself isn&apos;t kept, and the counts are cleared daily. A lookup you send in keeps that day&apos;s code with
+            used. Only things you send or press are counted this way, not the pages you read. The address itself isn&apos;t kept, and the counts are cleared daily. A lookup you send in keeps that day&apos;s code with
             it, so one person can&apos;t easily answer twice.
           </p>
         </div>
@@ -77,6 +80,7 @@ export default function PrivacyPage() {
           <ul>
             <li><b>Vercel</b> runs the site and keeps its own short technical records of visits, such as internet addresses.</li>
             <li><b>Neon</b> stores the database: accounts, reports, lookups, ideas and messages.</li>
+            <li><b>GitHub</b> keeps a daily backup of that database for 14 days, in a private place. It&apos;s locked, and only a key held by a volunteer reviewer opens it.</li>
             <li><b>OpenStreetMap</b> supplies the map, so your browser asks it for the pictures. When you look for a church to request, the site sends it the name and city you typed, not who you are.</li>
             <li><b>ProPublica</b> gets the name typed into a Form 990 lookup, not who typed it.</li>
           </ul>
@@ -91,6 +95,10 @@ export default function PrivacyPage() {
             Deleting your account removes it at once, with your points and anything still waiting to be checked. Reports already on the site
             stay, credited to &ldquo;former-volunteer&rdquo;. Lookups and ideas already there stay without your name. For anything else, such as
             a message or a copy of what the site has about you, <Link href="/contact">send a message</Link>.
+          </p>
+          <p>
+            Something deleted can stay in the locked backups for up to 14 more days, then it&apos;s gone from there too. If a backup ever has to be put back,
+            what was deleted since it was made gets deleted again.
           </p>
         </div>
       </details>

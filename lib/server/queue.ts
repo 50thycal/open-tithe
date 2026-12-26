@@ -1,5 +1,5 @@
 import { getEvery, isHidden } from "@/lib/data";
-import type { Db, Q } from "./db";
+import type { Db, Q, Row } from "./db";
 import type { User } from "./auth";
 import { limit, newId, Say, text, usState, webUrl } from "./util";
 
@@ -16,10 +16,11 @@ function metres(a: { lat: number; lng: number }, b: { lat: number; lng: number }
   return Math.hypot(x, y) * 6371000;
 }
 
-const PUBLIC = `r.id, r.name, r.city, r.region, r.country, r.website, r.created_at,
-  case when r.claimed_until > now() then u.username end as claimed_by,
-  case when r.claimed_until > now() then r.claimed_until end as claimed_until,
+const PUBLIC = `r.id, r.name, r.city, r.region, r.country, r.website, r.created_at, u.username as claimed_by, r.claimed_until,
   exists (select 1 from submissions s where s.request_id = r.id and s.status = 'waiting') as checking`;
+
+/** A claim that has run out no longer counts. Worked out when someone looks, so a kept copy of the list stays right. */
+const current = (r: Row): Row => (r.claimed_until && new Date(r.claimed_until) > new Date() ? r : { ...r, claimed_by: null, claimed_until: null });
 
 export async function listQueue(q: Q) {
   const rows = await q.query(
@@ -27,11 +28,12 @@ export async function listQueue(q: Q) {
   const [n] = await q.query("select count(*) filter (where state = 'done')::int as done, count(*) filter (where state = 'open')::int as open from requests");
   return { requests: rows, done: n.done as number, open: n.open as number };
 }
+export const showQueue = (l: Awaited<ReturnType<typeof listQueue>>) => ({ ...l, requests: l.requests.map(current) });
 
 export async function oneRequest(q: Q, id: string) {
   const [r] = await q.query(`select ${PUBLIC} from requests r left join users u on u.id = r.claimed_by where r.id = $1 and r.state = 'open'`, [id]);
   if (!r) throw new Say("That request isn't in the queue any more.", 404);
-  return r;
+  return current(r);
 }
 
 /** Adds a church. One picked from the map search goes straight in; one typed by hand waits for a person to look at it. */

@@ -63,14 +63,37 @@ export async function limit(q: Q, key: string, max: number, seconds: number): Pr
   if (r.n > max) throw new Say("That's a lot of tries in a short time. Wait a while, then try again.", 429);
 }
 
+/**
+ * The same, counted in this server's memory, for pages that shouldn't wake the database. Several servers can run at once
+ * and each keeps its own count, so it's a brake and not an exact number. The address is scrambled with a key that is gone when the server stops.
+ */
+const seen = new Map<string, number>(), memoryKey = token();
+export function brake(name: string, ip: string, each: number, all: number, seconds: number): void {
+  const bucket = Math.floor(Date.now() / 1000 / seconds), end = `:${name}:${bucket}`;
+  if (seen.size > 5000) seen.clear();
+  for (const [who, max] of [[sha(memoryKey + ip).slice(0, 24), each], ["all", all]] as const) {
+    const n = (seen.get(who + end) ?? 0) + 1;
+    seen.set(who + end, n);
+    if (n > max) throw new Say("That's a lot of lookups in a short time. Wait a while, then try again.", 429);
+  }
+}
+
+export const ipOf = (req: Request) => req.headers.get("x-real-ip") ?? req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "local";
+
+/** Forgets yesterday's counters and salts, and sign-ins that have run out. */
+export async function tidy(q: Q): Promise<void> {
+  const day = new Date().toISOString().slice(0, 10);
+  const old = await q.query("delete from settings where k like 'salt:%' and k <> $1 returning k", [`salt:${day}`]);
+  if (old.length) await q.query("delete from hits");
+  await q.query("delete from sessions where expires_at < now()");
+}
+
 export async function visitorKey(q: Q, ip: string): Promise<string> {
   const day = new Date().toISOString().slice(0, 10);
   const made = await q.query("insert into settings (k, v) values ($1, $2) on conflict (k) do nothing returning v", [`salt:${day}`, token()]);
   if (made.length) {
-    // First visitor of the day: forget the old salts and counters.
-    await q.query("delete from settings where k like 'salt:%' and k <> $1", [`salt:${day}`]);
-    await q.query("delete from hits");
-    await q.query("delete from sessions where expires_at < now()");
+    // First change of the day: forget the old salts and counters.
+    await tidy(q);
     return sha(made[0].v + ip).slice(0, 32);
   }
   const [r] = await q.query("select v from settings where k = $1", [`salt:${day}`]);
