@@ -1,0 +1,632 @@
+{
+  "schema_version": "1.0",
+  "slug": "village-church-flower-mound-tx",
+  "church": {
+    "name": "The Village Church",
+    "legal_name": "The Village Church",
+    "denomination": "None named; evangelical, Reformed and Baptist, it says",
+    "street_address": "2101 Justin Rd, Flower Mound, TX 75028",
+    "city": "Flower Mound",
+    "region": "TX",
+    "country": "US",
+    "location": {
+      "lat": 33.07194,
+      "lng": -97.059778
+    },
+    "website": "https://www.thevillagechurch.net/",
+    "ein": "75-1709756",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 31582034,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 2 (page 5 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Contributions 28,818,620; Other revenue, net 2,146,922; Total 30,965,542"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 3 (page 6 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Net investment loss 616,492"
+        }
+      ],
+      "note": "Gifts 28,818,620 + other income 2,763,414. The audit's own total is 30,965,542, after a paper loss on investments of 616,492. That loss is added back here, because gains and losses on investments aren't counted as income. Includes 10,611,719 given for the building campaign; without it the total is 20,970,315. The year before, the audit's total was 26,907,696. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 28818620,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 2 (page 5 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Contributions 16,250,745; 12,567,875; 28,818,620"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 9 (page 12 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Capital projects 10,611,719; Global missions and church planting 1,402,396; Local missions 553,760"
+        }
+      ],
+      "note": "Everyday gifts 16,250,745 + gifts for set purposes 12,567,875. The set-purpose gifts are 10,611,719 for building, 1,402,396 for global missions and church planting and 553,760 for local missions. The year before, gifts came to 24,563,628. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 2763414,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 2 (page 5 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Other revenue, net 2,146,922"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 3 (page 6 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Net investment loss 616,492; Other revenue received 3,126,901"
+        }
+      ],
+      "note": "The audit shows 2,146,922 after taking off a 616,492 loss on investments: 2,146,922 + 616,492 = 2,763,414. It doesn't say what the income is. The church also owns the shopping center next door, so some may be rent. The audit's cash page shows 3,126,901 received, which also counts money owed from the year before. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 1242474,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 4 (page 7 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Donations to third parties and benevolence 1,242,474"
+        }
+      ],
+      "note": "One audit line: gifts to other groups plus help for people in need. Shown as at least, because support for the church's own missionaries may sit in other lines. The church spent 1,337,879 from its global missions and church planting fund and 526,128 from its local missions fund in the year, but the audit doesn't say how much of that is in this line and how much paid for staff, training or trips. If any was sent to a denomination, it would be in here too. The year before, this line was 448,645. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 315000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.thevillagechurch.net/content/externalsite/2023_Annual_Report.pdf",
+          "title": "2023 annual report, page 4, Giving Highlights",
+          "accessed": "2026-12-26",
+          "quote": "$65K to Videre to fund micro-businesses for church planters; $55K for relief and development in Africa; $50K to Eastside, a TVC church plant"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://www.thevillagechurch.net/content/externalsite/2023_Annual_Report.pdf",
+          "title": "2023 annual report, page 4, Giving Highlights",
+          "accessed": "2026-12-26",
+          "quote": "$100K of additional funds to Reliant for supporting minority church planters; $25K to Mustard Seed Church in Tokyo; $20K to restore exploited women in South Asia"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 9 (page 12 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Global missions and church planting 1,337,879"
+        }
+      ],
+      "note": "An older year than the total above, so don't add them. Gifts the church named in its 2023 report: a church planters' fund at Reliant 100,000, small businesses for church planters in East Africa 65,000, relief in Africa 55,000, a church it started 50,000, a church in Tokyo 25,000 and a project for women in South Asia 20,000. These are highlights, not every gift. In the year to June 2026 the church spent 1,337,879 from its global missions and church planting fund, but the audit doesn't split that between money passed on and its own costs. Republishing terms unclear.",
+      "period": "2023, as listed in the church's 2023 report",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "no_public_source",
+      "note": "Help for people in need is always shown together with gifts to other groups: 1,242,474 in the audit for the year to June 2026, more than 75,000 in the 2023 report and over 36,000 in the 2022 report. The only separate figure is 75,000 in rent assistance over 18 months, in the 2021 report. It isn't used because it covers a year and a half."
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "No cost is published for free community programs. The audit shows 526,128 spent from the local missions fund in the year to June 2026, but not how much was passed on to partner groups and how much ran the church's own programs. The 2022 report counts 3,200 pounds of turkeys for a food drive and Christmas gifts and food for over 760 children, with no cost."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 65000,
+      "year": 2023,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://www.thevillagechurch.net/content/externalsite/2023_Annual_Report.pdf",
+          "title": "2023 annual report, page 4, Giving Highlights",
+          "accessed": "2026-12-26",
+          "quote": "$50K to Christian Community Action (CCA) to help those in need in our local community; $15K to Sparrow Restorative Dignity Program in partnership with YoungLives"
+        }
+      ],
+      "note": "An older year than the total above, so don't add them. Two local groups named in the church's 2023 report: Christian Community Action 50,000 and the Sparrow Restorative Dignity Program 15,000. These are highlights. The same page lists more than 75,000 in benevolence and gifts to community partners together, which can't be split, so it is left out. Mission groups and other churches are under Missions. Republishing terms unclear.",
+      "period": "2023, as listed in the church's 2023 report",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church's site names no denomination it belongs to. It began as a Baptist church, and its staff retirement plan is run by GuideStone of the Southern Baptist Convention. Texas Baptists' 2025 list of gifts by church doesn't include it; The Village Church at Denton, which is on that list, is a separate church now. The other Texas group, the Southern Baptists of Texas Convention, doesn't publish what each church gives. The audit has no line for it."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 17995296,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 2 (page 5 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Total expenses 17,995,296"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 4 (page 7 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Depreciation 1,450,872"
+        }
+      ],
+      "note": "Program costs 14,464,536 + support costs 3,530,760. Includes 1,450,872 for wear on buildings and equipment, which isn't cash spent. Building work is kept apart, under Building projects. The year before, spending was 16,391,552. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 8112411,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 4 (page 7 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Personnel costs 8,112,411"
+        }
+      ],
+      "note": "The audit's personnel costs, all staff together. About 322,000 of employer payments into the retirement plan are described in the audit's notes. Its 2026-27 budget plans 9.51 million. No pay for any one person is shown. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 1667450,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 4 (page 7 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Facilities management and utilities 1,181,305; Insurance 397,926; Rent 88,219"
+        }
+      ],
+      "note": "Facilities and utilities 1,181,305 + insurance 397,926 + rent 88,219. Insurance may cover more than buildings. Leaves out wear on buildings and equipment (1,450,872) and small project costs (550,625). Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No price paid is published. A state filing for a worship room sound, video and lighting project gives an estimate of 2,900,000, with work from April 2026 to March 2027, but that also covers finishes. The church's campaign site puts the whole worship room phase at 6.9 million. The audit sets aside 290,000 for worn-out worship room equipment. A 2010 trade article describes an Adamson speaker system, with no price."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 21545920,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 3 (page 6 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Net purchases of and improvements to property and equipment 21,545,920"
+        },
+        {
+          "type": "church_website",
+          "url": "https://beyondtvc.cargo.site/",
+          "title": "Beyond campaign site",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Cash paid in the year for buildings, land and equipment. Bills for about 680,000 more of this work were added but not yet paid at year end. In that year the church opened a new chapel, foyer and plaza, worked on its Highland Village site and bought two parcels. The audit doesn't split the amount by project. Republishing terms unclear.",
+      "period": "Church fiscal year July 1, 2025 to June 30, 2026"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 36583043,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.dentoncad.com/property-detail/1035093/2026",
+          "title": "Denton Central Appraisal District, property 1035093, 2101 Justin Rd",
+          "accessed": "2026-12-26",
+          "quote": "28,688,405"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://www.dentoncad.com/property-detail/1035092/2026",
+          "title": "Denton Central Appraisal District, property 1035092, 2021 FM 407",
+          "accessed": "2026-12-26",
+          "quote": "6,190,000"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://www.dentoncad.com/property-detail/171336/2026",
+          "title": "Denton Central Appraisal District, property 171336, 1700 Highland Village Rd",
+          "accessed": "2026-12-26",
+          "quote": "1,204,638"
+        }
+      ],
+      "note": "2026 market values for five parcels: the main campus 28,688,405, the shopping center next door 6,190,000, the Highland Village campus 1,204,638, and 1 residential parcel with a vacant lot 500,000 together. The Highland Village campus is still listed under the church's old name, First Baptist Church of Highland Village. Two parcels owned by Village Church Denton, a separate church, are left out. Only Denton County was searched. County values are as of January 1, 2026, while building was under way. The audit uses a different measure, cost less wear: 64,469,335, which includes equipment. Republishing terms unclear.",
+      "period": "2026 tax year"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 5,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.dentoncad.com/property-detail/1035093/2026",
+          "title": "Denton Central Appraisal District, property 1035093, 2101 Justin Rd",
+          "accessed": "2026-12-26",
+          "quote": "28,688,405"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://www.dentoncad.com/property-search",
+          "title": "Denton Central Appraisal District, property search",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Counted from an owner search for \"Village Church\", year 2026. Main campus, shopping center, Highland Village campus, 1 residential parcel and a vacant lot. Two more results belong to Village Church Denton, a separate church. Only Denton County was searched. Republishing terms unclear.",
+      "period": "2026 tax year"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 18777814,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 1 (page 4 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Cash and cash equivalents 9,517,245; Investments 8,320,569"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 1 (page 4 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Cash designated for long-term purposes 940,000"
+        }
+      ],
+      "note": "Cash 9,517,245 + cash set aside for long-term use 940,000 + investments 8,320,569. Leaves out land, buildings and equipment (64,469,335 after wear) and 343,714 the audit calls other assets. Some of this money was given for set purposes. Republishing terms unclear.",
+      "period": "At June 30, 2026"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 1 (page 4 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Accounts payable and accrued expenses 2,564,825"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2026, page 3 (page 6 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "Net purchases of and improvements to property and equipment 21,545,920"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2025_Financial_Statements.pdf",
+          "title": "Audited financial statements, year ended June 30, 2025, page 10 (page 13 of the file)",
+          "accessed": "2026-12-26",
+          "quote": "No amounts were drawn or outstanding on this revolving line of credit during the years ended June 30, 2025 or 2024."
+        }
+      ],
+      "note": "Two signs. The audited list of what the church owes at June 30, 2026 shows only unpaid bills, 2,564,825, and no loan. The cash page for the same year shows no borrowing, no loan payments and no interest. The church had a line of credit for construction of up to 15,000,000. The 2025 audit says nothing was drawn on it, and the 2026 audit doesn't mention it. Republishing terms unclear.",
+      "period": "At June 30, 2026"
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/ (tax filing lookup: Village Church, TX)",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "EIN 75-1709756 is this church, with no Form 990 on file. Churches with similar names in Houston, Lewisville and Denton were rejected."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thevillagechurch.net/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open; its only rules are for Google. The footer says all rights reserved; no reuse terms seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://revelation.thevillagechurch.net/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No robots file (404) on the address that hosts the audits, so no rule against reading."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thevillagechurch.net/about",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "History and old names; $50 million building campaign. Names no current denomination."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thevillagechurch.net/our-beliefs/statement-of-faith",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Describes itself as evangelical, Reformed and Baptist. Names no denomination."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://revelation.thevillagechurch.net/give",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Address 2101 Justin Rd confirmed. Links the audits and says it belongs to ECFA."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2026_Financial_Statements.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Clean opinion dated October 15, 2026. Statements and notes read by eye. Main source."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://revelation.thevillagechurch.net/Content/ExternalSite/Giving/FINAL_FY2025_Financial_Statements.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Page 10 read by eye: line of credit, nothing drawn."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.thevillagechurch.net/Content/ExternalSite/Giving/Years_Ended_63023_63024.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. Donations and benevolence 252,843 while 1,440,423 was spent from the global missions fund, so most of that fund's spending sits in other lines."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.thevillagechurch.net/content/externalsite/giving/years_end_2020_2019.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. No loans, no line for a denomination."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.thevillagechurch.net/content/externalsite/2023_Annual_Report.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2023 report, 7 pages. Pages 1 to 6 read by eye: named gifts on page 4."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.thevillagechurch.net/content/ExternalSite/Giving/Annual_Report_2023_Web.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2022 report, 43 pages. About half read by eye, including its giving page (32) and finance page (36): benevolence shown only together with partner gifts."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://www.thevillagechurch.net/content/annualreport/2021.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text: 75,000 in rent assistance over 18 months."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://thevillagechurch.net/content/TheVillageChurch/Documents/TVC_Budget_Handout_2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2026-27 budget, a plan. Used only in a note."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.thevillagechurch.net/benevolence",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Describes help paid straight to billers. No amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://beyondtvc.cargo.site/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Campaign goal, dates and phases. No total raised."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-profile/?id=44e50a74-9073-4e30-9305-29a81f479146",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Member since 2010. Its 2025 totals match the church's audit: revenue 26,907,696, expenses 16,391,552, liabilities 1,670,617."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch, The Village Church, Flower Mound",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.dentoncad.com/property-search",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No robots file and no terms to accept. Owner search \"Village Church\", 2026. The footer says all rights reserved."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://cdn.txb.press/txbpress/files/2026/Church-Giving-Report-2025.xlsx",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Texas Baptists' gifts by church, read in a spreadsheet viewer. Searched Village and Flower Mound: only The Village Church at Denton, a separate church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://sbtexas.com/wp-content/uploads/2025/04/2024-Annual-for-Website.pdf",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Southern Baptists of Texas 2024 annual. Totals only, no gifts by church. The list of member churches was only partly readable."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026013149",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Worship room project, estimate 2,900,000. An estimate, so notes only."
+    },
+    {
+      "source_type": "state_filing",
+      "query": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025025174",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Highland Village campus, estimate 4,200,000. An estimate, so notes only."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.crosstimbersgazette.com/?p=88730",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "April 10, 2026: new chapel opened, Highland Village work under way. No costs."
+    },
+    {
+      "source_type": "news",
+      "query": "https://www.crosstimbersgazette.com/?p=87324",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "February 2026: Highland Village work. The church bought the shopping center in 2022. No price."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "https://lsionline.com/news/the-village-church-welcomes-adamson-5fh8cr",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "March 2010: speaker system at the Flower Mound campus. No price."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (2101 Justin Rd, Flower Mound, TX 75028)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://www.thevillagechurch.net/",
+      "finds": "What sound, video and lighting gear is in the worship center and the new chapel",
+      "steps": "Visit outside service times and ask first. Take photos of each room with no people in them. Work on the worship center is planned until March 2027, so note if it is finished.",
+      "write_down": "A count of screens, projectors, cameras, stage lights, speakers and mixing desks, for each room",
+      "why": "Person only: no price paid is published.",
+      "minutes": 15
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Beyond",
+      "goal": 50000000,
+      "period": "April 1, 2024 to March 31, 2027",
+      "parts": [
+        {
+          "label": "Phase 1",
+          "goal": 1200000,
+          "purpose": "First building work, 2023"
+        },
+        {
+          "label": "Phase 2",
+          "goal": 14100000,
+          "purpose": "Parking garage, opened November 2024. Another line on the site says $15.5M."
+        },
+        {
+          "label": "Phase 3",
+          "goal": 20200000,
+          "purpose": "Chapel, foyer and plaza, opened April 2026"
+        },
+        {
+          "label": "Phase 4",
+          "goal": 6100000,
+          "purpose": "Highland Village site"
+        },
+        {
+          "label": "Phase 5",
+          "goal": 6900000,
+          "purpose": "Worship center: replacing end-of-life technology and refreshing the design"
+        }
+      ],
+      "raised": {
+        "status": "no_public_source",
+        "note": "The church doesn't publish a campaign total. Its audits show gifts for building of 12,064,607 in the year to June 2024, 7,907,829 in the year to June 2025 and 10,611,719 in the year to June 2026. The first of those years began before the campaign's stated start, so they aren't added up here. The phases add up to 48.5 million, less than the goal."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://beyondtvc.cargo.site/",
+          "title": "Beyond campaign site",
+          "accessed": "2026-12-26",
+          "quote": "$50 million"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.thevillagechurch.net/about",
+          "title": "About page",
+          "accessed": "2026-12-26",
+          "quote": "The Village kicks off a $50 million dollar building campaign, with five key construction phases."
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 14 of 18 figures found. Most come from the church's own audited statements for the year ended June 30, 2026; property is from the county. The missions and grants figures are named gifts from the church's 2023 report, so they are older and only part of the picture. Covers the church at 2101 Justin Rd and its Highland Village campus, not former campuses that are now separate churches."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "last_updated": "2026-12-26"
+}

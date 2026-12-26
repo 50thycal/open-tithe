@@ -59,7 +59,7 @@ WHAT TO DO
 GIVE EACH ITEM ONE RESULT
 - "matches": you opened a source just now, and the church, the amount and the year agree with it. Put the line you read in "line", copied from the page and not from the report. For a sum, give its main lines with " + " between them.
 - "doesnt_match": you opened the source and something is wrong or isn't there. Say what the page shows instead. Use this too when an item other than "church" has no source link and no method, or breaks one of the ground rules below.
-- "couldnt_open": you couldn't read the source, so you don't know. Say why. An empty page that needs a real browser counts, and so does a sum with a part you couldn't read: say which parts you could. Leave "line" out. If a site's rules say no to AI, or it shows a human check, terms to accept or a sign-in, that no stands: don't look for a way around it.
+- "couldnt_open": you couldn't read the source, so you don't know. Say why. A source with "no_link" instead of an address counts: the site leaves the link out because the file shows private people's details, so don't go looking for it. An empty page that needs a real browser counts, and so does a sum with a part you couldn't read: say which parts you could. Leave "line" out. If a site's rules say no to AI, or it shows a human check, terms to accept or a sign-in, that no stands: don't look for a way around it.
 If one source confirms the figure and another wouldn't open, it's "matches", and the reason names the one that wouldn't. If all your tool gives you is a stored copy of the page, you may use it, but say so in the reason with its date. If you're not sure, never choose "matches".
 
 HAND BACK

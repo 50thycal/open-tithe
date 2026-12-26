@@ -6,6 +6,7 @@ import { FIELD_BY_ID, FIELDS, SOURCE_LABEL, STATUS_LABEL } from "@/lib/catalog";
 import type { AiCheck } from "@/lib/reviewCheck";
 import { same } from "@/lib/same";
 import type { ChurchReport, FieldValue, Source } from "@/lib/types";
+import { SourceLink } from "./SourceLink";
 import { AskAi, CheckSummary, Mark, ORDER, Said, type Verdict } from "./AiCheck";
 import type { Idea } from "./IdeaBox";
 import Manage from "./Manage";
@@ -32,7 +33,7 @@ export interface ChurchPick { slug: string; name: string; url: string }
 const show = (f?: FieldValue) => (!f ? "not there" : typeof f.value === "number" ? `${f.minimum ? "at least " : ""}${f.value.toLocaleString("en-US")}${f.planned ? " (budget)" : ""}` : STATUS_LABEL[f.status].toLowerCase());
 
 const Links = ({ sources }: { sources: Source[] }) => (
-  <ul>{sources.map((s, i) => <li key={i}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title || s.url}</a> <span className="muted">{SOURCE_LABEL[s.type]}</span>{s.quote && <div className="muted">“{s.quote}”</div>}</li>)}</ul>
+  <ul>{sources.map((s, i) => <li key={i}><SourceLink s={s} /> <span className="muted">{SOURCE_LABEL[s.type]}</span>{s.quote && <div className="muted">“{s.quote}”</div>}</li>)}</ul>
 );
 
 function ReportCheck({ id, done }: { id: string; done: () => void }) {

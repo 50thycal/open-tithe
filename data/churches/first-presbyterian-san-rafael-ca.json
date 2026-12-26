@@ -1,0 +1,698 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-presbyterian-san-rafael-ca",
+  "church": {
+    "name": "First Presbyterian Church of San Rafael",
+    "legal_name": "First Presbyterian Church of San Rafael",
+    "denomination": "Presbyterian Church (U.S.A.), Presbytery of the Redwoods",
+    "street_address": "1510 Fifth Ave, San Rafael, CA 94901",
+    "city": "San Rafael",
+    "region": "CA",
+    "country": "US",
+    "location": {
+      "lat": 37.974724,
+      "lng": -122.533379
+    },
+    "website": "https://fpcsr.org/",
+    "ein": "94-1322199",
+    "files_form_990": "unknown",
+    "attendance_estimate": 75
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 598616,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Contribution Income 351,026; Rental Income 137,850; Investment and Other Income 6,115; TOTAL INCOME - BUDGETED OPERATIONS 521,791",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Bequests and Memorial Contributions 103,625",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Gifts 454,651 + other income 143,965. The church's own total is 521,791. That counts 26,800 moved from its own endowment, left out here, and lists bequests and memorial gifts (103,625) separately, added here. Gifts for special programs are printed only after their costs are taken off, so this is a minimum. Leaves out 119,961 the church lists as unrealized endowment income. The report calls these figures preliminary. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 454651,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Contribution Income 351,026",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Bequests and Memorial Contributions 103,625",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "70 pledges totaling 325,966 as of January 16",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Regular gifts 351,026 + bequests and memorial gifts 103,625. Bequests change a lot from year to year. Gifts for special programs are printed only after their costs are taken off, so they aren't counted and this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 143965,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Rental Income 137,850; Investment and Other Income 6,115",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "5% Quasi-Endowment Transfers 26,800; Endowment and Quasi-Endowment Income Unrealized 119,961",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Building rent 137,850 + investment and other income 6,115. Leaves out 26,800 moved from the church's own endowment and 119,961 listed as unrealized endowment income. Any dividends inside that 119,961 can't be split out, so this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 28409,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "The Mission Committee also distributed $8300 in support of the following",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "with FPCSR contributing $5,109. The P4P funds are donated to Northern California food banks.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "The annual cost of these programs is around $15,000",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Mission committee gifts 8,300 + food bank ride 5,109 + the church's youth programs, about 15,000. The youth programs are paid partly by grants and a county contract; the church's budget puts in 700. The report gives no amount for Thanksgiving groceries, monthly hunger offerings, or the budget of the Street Chaplaincy, a homeless outreach whose money the church handles, so this is a minimum. Money sent to the denomination is kept apart. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 1000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "The Mission Committee also distributed $8300 in support of the following",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "One gift to a mission worker of the national church, from the mission committee's 8,300. Part of the 8,300 (200) isn't explained by the list, so this is a minimum. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "blocked",
+      "blocked_url": "https://fpcsr.org/enews",
+      "note": "The deacons gave gas cards, food cards and food bags in 2025, and help members with unexpected expenses when they can. The 2025 annual report gives no amount. The church's e-news may, but the site that hosts it turns away automated readers."
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 15000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "The annual cost of these programs is around $15,000, which comes from gifts, grants, endowment funds, a contract with the county, and $700 from the church budget.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_website",
+          "url": "https://fpcsr.org/act",
+          "title": "Act page",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "The church's round figure for Youth on the Move: after-school classes for mostly low-income students, and a team for young people doing court-ordered service. Paid partly by grants and a county contract. Leaves out the Street Chaplaincy, whose money the church handles, because the report gives no amount. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 12409,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "The Mission Committee also distributed $8300 in support of the following: Marin Interfaith Council, $1,000",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "with FPCSR contributing $5,109. The P4P funds are donated to Northern California food banks.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Mission committee gifts to groups 7,300 (its 8,300 less 1,000 to a mission worker) + 5,109 raised in a bike ride for food banks. The groups include local housing, homeless, youth and justice services, a camp and a seminary. The amounts listed add up to 200 less than the church's total. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 15137,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "directing $8500 for general mission giving to the national Presbyterian Church",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "One Great Hour of Sharing ($1199); Christmas Joy ($705); Peace and Global Witness ($578); and Pentecost ($105)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "A special appeal in support of PDA's response to the Southern California fires enabled a $4,050 contribution.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "General mission gifts 8,500 + four national offerings 2,587 + the denomination's disaster program 4,050. The yearly charge per member that Presbyterian churches pay isn't shown in the report, so this is a minimum. Kept apart from Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 734695,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "TOTAL EXPENSES - BUDGETED OPERATIONS 539,956",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Facility Projects (Expenses) (173,546); Contributions for Programs, Net of (Expenses) (21,193)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Budgeted spending 539,956 + building projects 173,546 + special programs 21,193. Without the building projects it is 561,149. The program amount is what was left to pay after gifts for those programs, so their full cost is higher and this is a minimum. Leaves out 17,110 of transfers and accruals. The report calls these figures preliminary. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 383463,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Subtotal Personnel Expenses 383,463",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's own total for all staff, with employer costs. It gives no closer detail, so small items such as study leave may be included. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 89978,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Facilities 89,978",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Running the building. The report says energy, maintenance and property insurance cost more than planned. Building projects (173,546) are under Building projects and not counted here. No loan payments are listed. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "blocked",
+      "blocked_url": "https://fpcsr.org/enews",
+      "note": "In 2025 the church added two wall cameras, a better livestreaming system and faster internet. It also has a projector, a large screen and several microphones. No page read gives a price. The church's e-news may, but the site that hosts it turns away automated readers."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 173546,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Facility Projects (Expenses) (173,546)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "building_permit",
+          "url": "https://epermits.cityofsanrafael.org/etrakit3/Search/permit.aspx",
+          "title": "City of San Rafael permit B2504-104, issued May 13, 2025",
+          "accessed": "2026-12-26",
+          "quote": "New ADA Ramp with small retaining walls for grade."
+        }
+      ],
+      "note": "Everything the church lists as facility projects in 2025. The report describes a new lighted front path, a classroom repaired after water damage, and new wall heaters and light controls, without a price for each. The city approved a new accessible ramp in May 2025. The amount comes from the church; the city shows none. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://apps.marincounty.gov/TaxRollSearch",
+      "note": "The county's property tax lookup has it, but asks each visitor to accept its terms first, so a person has to do it. City records name the church as owner of parcel 011-201-10. California assessed values can be far below market value, because yearly increases are limited to 2% unless a property is sold or built on."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "other",
+          "url": "https://epermits.cityofsanrafael.org/etrakit3/Search/parcel.aspx",
+          "title": "City of San Rafael property record, parcel 011-201-10",
+          "accessed": "2026-12-26",
+          "quote": "OWNER FIRST PRESBYTERIAN CHURCH OF S; 1510 FIFTH AVE; Assessor Parcel Number: 01120110; Lot Size (SF): 34000"
+        }
+      ],
+      "note": "The church's site at 1510 Fifth Avenue, about 0.8 acre. City records name the church as owner and mark the land tax exempt. The lot next door belongs to another group. The city's search doesn't look up owner names, so land the church may own elsewhere wasn't checked and this is a minimum. Republishing terms unclear.",
+      "period": "City record as shown on December 26, 2026",
+      "minimum": true
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1031356,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 7",
+          "accessed": "2026-12-26",
+          "quote": "Subtotal Bank Accounts 90,694; Subtotal Investments 940,662",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 7",
+          "accessed": "2026-12-26",
+          "quote": "Prepaid Expenses 5,655; TOTAL ASSETS 1,297,011",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Bank accounts 90,694 + investments 940,662. Most of the investments belong to endowment funds. Leaves out 5,655 of prepaid bills and 260,000 listed as housing, because the report doesn't say if that is a loan, a share of a home or cash. The church's list doesn't show its land or building. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 7",
+          "accessed": "2026-12-26",
+          "quote": "Accounts Payable 179; Prepaid Pledge Income 36,220; Security Deposit 4,400; TOTAL LIABILITIES 43,134",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "TOTAL EXPENSES - BUDGETED OPERATIONS 539,956",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "No loan or mortgage. The church's balance sheet lists everything it owes, 43,134, and none of it is a loan: it is mostly pledges paid early. Its 2025 spending has no line for loan payments either. County loan records weren't searched. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    }
+  },
+  "campaigns": [],
+  "parent_body": {
+    "name": "Presbytery of the Redwoods, Presbyterian Church (U.S.A.)",
+    "relation": "The regional body this church belongs to. No figures from it are used here."
+  },
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://epermits.cityofsanrafael.org/etrakit3/Search/permit.aspx",
+        "title": "City of San Rafael permit search, 1510 5th Ave",
+        "accessed": "2026-12-26"
+      }
+    ],
+    "note": "The first 20 permits the city's search shows for this address; there may be more. Five are left out: four are for a child care center in the building, and one has its wording cut off.",
+    "items": [
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B2504-104",
+        "issued": "2025-05-13",
+        "work": "New accessible ramp with small retaining walls"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "M2310-026",
+        "issued": null,
+        "work": "Two small heating and cooling units"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B2009-159",
+        "issued": "2020-10-09",
+        "work": "Church sign by the street (permit expired)"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "EP2007-064",
+        "issued": "2020-10-07",
+        "work": "Sidewalk repair"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "F1408-002",
+        "issued": "2014-11-13",
+        "work": "Fire alarms"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B1306-086",
+        "issued": "2013-06-17",
+        "work": "Renewal of an earlier church permit"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B1201-037",
+        "issued": "2012-02-23",
+        "work": "Interior remodel: building work"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "E1202-045",
+        "issued": "2012-02-23",
+        "work": "Interior remodel: electrical"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "M1202-026",
+        "issued": "2012-02-23",
+        "work": "Interior remodel: heating and air"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "P1202-042",
+        "issued": "2012-02-23",
+        "work": "Interior remodel: plumbing"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B0806-035",
+        "issued": "2008-06-10",
+        "work": "Stair repair"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "M0410-020",
+        "issued": "2004-10-21",
+        "work": "Heating (permit expired)"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "M0203-017",
+        "issued": "2002-03-20",
+        "work": "Furnace"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "M0203-003",
+        "issued": "2002-03-05",
+        "work": "Interior renovations: heating and air"
+      },
+      {
+        "address": "1510 Fifth Avenue",
+        "permit": "B0201-007",
+        "issued": "2002-03-03",
+        "work": "Interior renovations"
+      }
+    ]
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First+Presbyterian+San+Rafael&state=CA",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No tax filing found."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/941322199",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The tax number the church publishes has no page there."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (San Rafael)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch or ECFA, First Presbyterian Church San Rafael",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Pages and files are open to all readers. No reuse terms seen; the footer has a copyright line only."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://static1.squarespace.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The church's files are kept here. No rules to read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/contact",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Name and address, 1510 Fifth Avenue, confirmed."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 annual report",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2025 annual report, 20 pages. Pages 2, 6 to 9, 12, 15, 16, 18 and 19 read by eye; the rest as text."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/give",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Gives the church's tax number. No figures."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/act",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Describes the youth and food programs. No amounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/rentals",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Describes the sound system, projector and screen. No cost."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://fpcsr.org/enews",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Past issues are kept on mailchi.mp, whose robots file turns away all automated readers. Not opened."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Planned giving brochure 2024, newsletter fall 2025, and bulletins of November 10, 2024 and March 23, 2025, on fpcsr.org",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No yearly totals and no loan mentioned."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://church-trends.pcusa.org/church/680/overview/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The denomination has a page for this church. No figure from it is used here, because its terms ask for written permission to republish."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://apps.marincounty.gov/TaxRollSearch",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the county asks each visitor to accept its terms."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://apps.marincounty.gov/TaxBillOnline",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: same terms to accept."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://data.marincounty.gov (search: parcel, assessed value)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No list of property values."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.marincounty.gov (public parcel map)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Parcel numbers and sizes only. The folder with the tax roll asks for a sign-in; stopped there."
+    },
+    {
+      "source_type": "other",
+      "query": "https://epermits.cityofsanrafael.org/etrakit3/Search/parcel.aspx",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "City property record, no account needed. Names the church as owner of parcel 011-201-10. The lot next door has another owner."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://epermits.cityofsanrafael.org/etrakit3/Search/permit.aspx",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "20 permits at 1510 Fifth Avenue, 2002 to 2025. No job values on the page opened."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: First Presbyterian Church San Rafael, renovation, grant, solar, loan",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "A 2021 energy story says new lights save the church money each year. No project cost and no loan."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (1510 Fifth Ave, San Rafael, CA 94901)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "property_value",
+      "url": "https://apps.marincounty.gov/TaxRollSearch",
+      "finds": "What the county says the church's land and building are worth",
+      "steps": "Read the county's disclaimer and go on only if you agree with it. Search parcel number 011-201-10, which is 1510 Fifth Avenue. Open the newest year.",
+      "write_down": "Land value, improvements value, total, any exemption, and the year",
+      "why": "Person only: the county asks each visitor to accept its terms.",
+      "minutes": 4
+    },
+    {
+      "field": "production_tech",
+      "url": "https://fpcsr.org/enews",
+      "finds": "What the 2025 cameras and livestream system cost, or what gear the church has",
+      "steps": "Open the e-news from fall 2025 and look for the livestream or cameras. If no price is given, watch a Sunday service and count cameras, screens, projectors and microphones.",
+      "write_down": "Any price with the issue date, or the count of each item and the date",
+      "why": "Person only: the e-news host turns away automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "benevolence",
+      "url": "https://fpcsr.org/enews",
+      "finds": "How much the deacons gave to people in need",
+      "steps": "Open the e-news from 2025 and look for the deacons' fund or the deacons' offering.",
+      "write_down": "The amount, the period it covers and the issue date",
+      "why": "Person only: the e-news host turns away automated readers.",
+      "minutes": 8
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 15 of 18 figures found, almost all from the church's own 2025 annual report, which calls its figures preliminary. Property value waits for a person, because the county asks visitors to accept its terms. No amount is published for direct aid or for sound and video equipment."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

@@ -35,6 +35,7 @@ export function checkReport(doc: unknown): Checked {
     if (f.status === "no_public_source" && /blocked|couldn.t open|could not open|captcha|javascript|inaccessible/i.test(f.note ?? ""))
       warnings.push(`${FIELD_BY_ID[k].label}: the note says a source couldn't be opened, so the status should be "blocked", not "no_public_source".`);
   }
+  if (Object.values(r.fields).some((f) => f.sources?.some((s) => !s.url))) warnings.push("A source has no link. That's right only where the site already shows it that way. Otherwise send the link, and a reviewer decides if the site shows it.");
   if (r.photo_observations?.length) warnings.push("Photos are never shared here, so leave photo_observations empty and put the counts in the figure's method.");
   for (const c of r.campaigns ?? []) if (!c.period) warnings.push(`Campaign "${c.name}": add the period the goal covers, or "not stated".`);
   return { ok: true, report: r, warnings };

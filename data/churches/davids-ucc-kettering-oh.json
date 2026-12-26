@@ -1,0 +1,673 @@
+{
+  "schema_version": "1.0",
+  "slug": "davids-ucc-kettering-oh",
+  "church": {
+    "name": "David's United Church of Christ",
+    "denomination": "United Church of Christ (Southwest Ohio Northern Kentucky Association)",
+    "street_address": "170 W David Rd, Kettering, OH 45429",
+    "city": "Kettering",
+    "region": "OH",
+    "country": "US",
+    "location": {
+      "lat": 39.681464,
+      "lng": -84.169548
+    },
+    "website": "https://davidsucc.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 802943,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8 and 9",
+          "accessed": "2026-12-26",
+          "quote": "Operating Income 549,816; Total Mission Income 86,888; Miscellaneous Income 79,416",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "The total capital raised by the campaign was $101,673.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 28 and 30",
+          "accessed": "2026-12-26",
+          "quote": "$ 3,000 to David's Church Capital Campaign; David's Church Capital Campaign $10,000.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Gifts 732,010 + other income 70,933. The report's income table adds to 716,120. Taken out: 1,850 of growth in value, which isn't income. Added: 88,673 raised for the building campaign, which the table leaves out. That is the 101,673 raised, less 13,000 that came from the church's own quilting and rummage groups, already counted as sales. The table leaves interest and dividends on the church's invested funds blank, so this is a minimum. The investments grew 208,726 in 2025, not counted here. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 732010,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "90% Pledge Receipts 530,361; Love Offering Receipts 5,687; Total Mission Income 86,888",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Remembrance Fund Receipts 6,681; Pastor's Fund Receipts 3,663; Warm Wishes Donations 6,666",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "The total capital raised by the campaign was $101,673.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Pledges and offerings for the church's own work 530,361 + gifts for missions and the denomination 86,888 + building campaign 88,673 + memorial, pastor's and Warm Wishes funds 17,010 + love offerings 5,687 + special services 1,742 + flowers and small funds 1,649. The campaign raised 101,673; 13,000 from the church's own quilting and rummage groups is left out. The deacons' fund (9,238) is in Other income, because the report doesn't say how much of it was gifts. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 70933,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8 and 9",
+          "accessed": "2026-12-26",
+          "quote": "Rummage Sale Receipts 21,817; Quilting Fund Receipts 23,519; Pike Lake Income 4,202",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Deacons Fund Receipts 9,238; Funeral Income 3,100; Rental Income 642; Int. & Div. - Operating 401",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "Total for the year was $3,810 from the spaghetti dinner, Kroger, and Marions.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Quilting and fabric sales 23,519 + rummage sale 21,817 + deacons' fund 9,238 + Pike Lake 4,202 + fundraising meals and store rewards 3,810 + funerals 3,100 + youth trip and confirmation 2,600 + flowers 1,070 + rent 642 + interest and dividends 401 + small items 534. Leaves out growth in the value of investments. Interest and dividends on the larger invested funds are blank in the report, so this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 51121,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 11",
+          "accessed": "2026-12-26",
+          "quote": "BOGG Ministry 3,375; Food for the Journey 2,000; House of Bread Exp 4,000; Holiday Baskets Exp 4,375; Discretionary 650",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "$ 2,000 to Fisher House at WPAFB; $ 2,000 to Fisher House at the VA; $ 2,000 to USO; $ 1,500 to Our Brothers' Keeper",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22 and 24",
+          "accessed": "2026-12-26",
+          "quote": "awarded $2,750 to each of two candidates; received $4,000.00 to help with the cost of this outreach",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Mission fund 29,050 + quilting group 11,500 + scholarships 5,500 + meals for Lesotho 4,000 + clothes and school supplies from the rummage group 1,071. By kind: groups 30,984, direct aid 10,946, community programs 4,541, missions 4,000 and 650 the report calls discretionary. A minimum: the report leaves several funds' payments blank, and a 5,207 bazaar profit meant for food banks isn't shown as paid. Left out so nothing counts twice: 500 the quilters gave to that bazaar fund and 1,500 to the church's own Warm Wishes. Money for the denomination is separate. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 4000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 24",
+          "accessed": "2026-12-26",
+          "quote": "The congregation packed over 15,000 meals that were sent to Lesotho, Africa.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 24",
+          "accessed": "2026-12-26",
+          "quote": "received $4,000.00 to help with the cost of this outreach",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 30",
+          "accessed": "2026-12-26",
+          "quote": "Lesotho Nutrition Initiative $ 1,000.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "For the Lesotho Nutrition Initiative, which packs meals sent to Africa. The money came from the congregation, the rummage sale group (1,000 of it) and the Mission Board. The report also names a new partner that provides water filters, with no amount. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 10946,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "awarded $2,750 to each of two candidates",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 11",
+          "accessed": "2026-12-26",
+          "quote": "Holiday Baskets Exp 4,375",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 30",
+          "accessed": "2026-12-26",
+          "quote": "Socks, Underwear, Hygiene Products for Boys & Girls Club $ 441.86",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Two scholarships 5,500 + holiday food baskets 4,375 + clothes, hygiene items and school supplies for children 1,071. What the pastor's fund paid out isn't given, so this is a minimum. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 4541,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 11",
+          "accessed": "2026-12-26",
+          "quote": "Warm Wishes Mission Exp. 2,796; Peanut Butter - Backpacks 1,000; Summer Food Program 664; Gateway Exp 81",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "2,869 individuals have been served with a warm hat, a pair of mittens plus a scarf for the adults",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Programs the church's own volunteers run: hats, scarves and mittens 2,796, peanut butter for school backpacks 1,000, summer food 664 and shelter meals 81. Donated goods and volunteer time have no value given. Warm Wishes took in 6,666 in gifts, and its own fund's payments are blank, so this is a minimum. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 30984,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 11",
+          "accessed": "2026-12-26",
+          "quote": "BOGG Ministry 3,375; Food Bank 2,000; House of Bread Exp 4,000; Oak Tree Corner Exp 2,500; St. Paul's Parish Outreach 2,701",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 11",
+          "accessed": "2026-12-26",
+          "quote": "Food for the Journey 2,000; Have A Gay Day Exp 1,375; Threads Exp 1,533",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "$ 2,000 to USO; $ 1,500 to Our Brothers' Keeper; $ 1,000 to House of Bread; $ 1,000 to Dayton Food Bank",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "House of Bread 5,000, Fisher House 4,000, St. Paul's outreach 3,701, BOGG Ministry 3,375, Food for the Journey 3,000, food bank 3,000, Oak Tree Corner 2,500, USO 2,000, Threads 1,533, Our Brothers' Keeper 1,500 and Have a Gay Day 1,375. The mission fund paid 19,484 of it and the quilting group 11,500. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 57509,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "OCWM 50,815; One Great Hour of Sharing 2,017; Neighbors in Need 820; Strengthen the Church 3,857",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 6",
+          "accessed": "2026-12-26",
+          "quote": "In addition to this we will have given SONKA $37,419",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Paid to the United Church of Christ in 2025: its shared mission fund (OCWM) 50,815 and three national offerings 6,694. The Treasurer gives 37,419 as the share of 2025 gifts for the regional association (SONKA), which is less than the 50,815 paid. The report doesn't explain the gap; part of it may be for the year before. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 651766,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Operating Expenses 487,870",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "$45,667 in 2025 for a total of $76,978 was spent to modernize the church elevator",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 28 and 30",
+          "accessed": "2026-12-26",
+          "quote": "$18,218.67 TOTAL; Funds disbursed throughout the year: $19,671.98",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Operating costs 487,870 + mission fund 86,559 + elevator 45,667 + quilting group 13,219 + rummage group 9,672 + scholarships 5,500 + other gifts for Lesotho 3,000 + play area 279. Without the elevator it is 606,099. Money moved between the church's own groups is left out. A minimum: the report leaves payments from the capital, memorial, pastor's, deacons' and endowment funds blank, and gives no cost for repaving the parking lot. The Treasurer's page gives a lower operating total, 474,727; the line by line table and its summary both say 487,870. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 298793,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 6",
+          "accessed": "2026-12-26",
+          "quote": "Personnel Expenses $310,802 vs a budget of $325,123",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "All staff together: pay, health cover, pension, payroll taxes and workers' compensation, added up from the report's line by line table. The Treasurer's own total is 310,802. The difference is mostly guest musicians, love offerings, training and repaid expenses, which this site leaves out. The payroll service (4,995) is left out too. Totals only. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 111633,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 6",
+          "accessed": "2026-12-26",
+          "quote": "David's Building and Grounds $80,042 vs a budget of $94,645; The Grove $9,245 vs a budget of $8,790",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Heat & Light 20,698; Building Repair/Maintenance 35,477; Grounds Repair/Maintenance 10,863; Church Insurance 22,344",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Main church 80,044 + a second building called The Grove 9,245 + insurance 22,344. Covers power, water, phone, trash, repairs, cleaning and grounds. The Treasurer's total for the main church is 2 lower. Left out: 1,233 of carpet cleaning paid by the rummage group, and the elevator, which is in Building projects. No loan payments are listed. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 1650,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 30",
+          "accessed": "2026-12-26",
+          "quote": "Microphone purchase & install above Choir Loft $ 1,650.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 26",
+          "accessed": "2026-12-26",
+          "quote": "six new hanging choir mics, all new sound wiring, new sound desk, additional wireless microphones",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The only sound or video gear with a price in the 2025 report, not the value of everything the church has. The report lists more new gear that year, including a sound desk, wiring and wireless microphones, with no prices. The church also spent 4,120 on audio and video from its yearly budget and 3,000 on a consultant to fix sound problems. The report doesn't say how much of that bought gear. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 45667,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "A total of $31,311 in 2024 and $45,667 in 2025 for a total of $76,978 was spent to modernize the church elevator.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 26",
+          "accessed": "2026-12-26",
+          "quote": "Big projects this year were the repaving of the parking lot, updating the elevator, repairing the sanctuary ceiling",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Elevator work in 2025. With 31,311 in 2024, the elevator cost 76,978. The church also repaved the parking lot and repaired the sanctuary ceiling in 2025. The report gives no price for either, so this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 2595440,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://experience.arcgis.com/experience/fb3ac69538184ef6b2be361f498b67f2",
+          "title": "Montgomery County Auditor, Neighborhood Viewer, 2026 values, parcel N64 03409 0030, 170 W David Rd",
+          "accessed": "2026-12-26",
+          "quote": "N64 03409 0030; REFORMED DAVID CH INC; 170 W DAVID RD, KETTERING, 45429; $2,301,500"
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 23",
+          "accessed": "2026-12-26",
+          "quote": "The Main Church Building has a total valuation of $7,507,383 (including land valuation)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The county's 2026 market value: main church 2,301,500 + a smaller second building 293,940, under another form of the church's name. The church's own report gives a much higher figure, 7,995,044 with land (main church 7,507,383, The Grove 487,661), and doesn't say how it was worked out. A third piece of land at the church's address shows no owner and no value, so it isn't counted. The county's main site claims copyright in its data; the viewer used here states no terms. Republishing terms unclear.",
+      "period": "2026 county reappraisal",
+      "minimum": true
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://experience.arcgis.com/experience/fb3ac69538184ef6b2be361f498b67f2",
+          "title": "Montgomery County Auditor, Neighborhood Viewer, 2026 values, parcel N64 03409 0030, 170 W David Rd",
+          "accessed": "2026-12-26",
+          "quote": "N64 03409 0030; REFORMED DAVID CH INC; 170 W DAVID RD, KETTERING, 45429"
+        }
+      ],
+      "note": "The main church and a smaller second building, found by owner name in the county's viewer. A third parcel listed at the church's address (N64 03409 0092) shows no owner and no value, so it isn't counted. David's Cemetery has belonged to a separate association since 1891 and isn't counted. Republishing terms unclear.",
+      "period": "2026 county records",
+      "minimum": true
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1922536,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "Our total balance was $1,818,952.47. Our Short-Term Investment Account isat $103,583.58.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 6",
+          "accessed": "2026-12-26",
+          "quote": "Our investment portfolio started with $1,510,223 and ended with $1,818,952.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Investments 1,818,952 + short-term savings 103,584. The rise in 2025 includes almost 100,000 moved in from the building campaign and 208,726 of growth. Checking account balances aren't given, so this is a minimum. Republishing terms unclear.",
+      "period": "December 31, 2025",
+      "minimum": true
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://riss.mcrecorder.org/",
+      "note": "Not settled, though nothing points to a loan. The 2025 costs and the 2026 budget list no loan payment. A May 2023 newsletter says money from the rummage sale helped pay off the debt on a building addition in 2002. That is old, and the 2025 report leaves payments from several funds blank. This script needs two clear signs before it says 0. The county recorder's site could settle it, but it didn't load on two tries."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Capital Improvement Fund campaign",
+      "goal": 100000,
+      "period": "January to August 2025",
+      "raised": {
+        "status": "self_reported",
+        "value": 101673,
+        "year": 2025,
+        "sources": [
+          {
+            "type": "church_annual_report",
+            "title": "2025 annual report, page 22",
+            "accessed": "2026-12-26",
+            "quote": "The total capital raised by the campaign was $101,673.",
+            "no_link": "The file shows private people's details. The church posts it on its own website."
+          }
+        ],
+        "note": "Raised to update the elevator and for other building needs. Includes 13,000 from the church's own quilting and rummage groups. Republishing terms unclear.",
+        "period": "Calendar year 2025"
+      },
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "The Capital Improvement Fund campaign, which had a goal of $100,000, was officially closed as of August 9, 2025",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "United Church of Christ, Southwest Ohio Northern Kentucky Association",
+    "relation": "The church's denomination and its regional body. The congregation keeps its own books, and its land is in its own name."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://davidsucc.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers except its admin pages. Asks for 10 seconds between visits, which was kept."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://davidsucc.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Name, Kettering and 170 W David Rd confirmed. The footer says all rights reserved. Its terms link goes to ucc.org, which bars Claude, so the terms were not read."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Davids+United+Church+of+Christ&state=OH",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "One match, in Canal Winchester, Ohio: a different church. None of its figures were used. A search for Davids Church Kettering gave none."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 annual report",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2025 annual report, 35 pages. Page numbers here are the printed ones. The money tables are pictures, so they were read by eye and added up again. An audit was completed in July 2025, but it isn't posted."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://davidsucc.org/ (publications page)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links the newest newsletter only, not the annual report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Newsletters: February, May, June/July, August and September 2023; May and August 2025; January, March, May and December 2026",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No current loan and no gear prices. May 2023, page 5, read by eye: church debt for an addition retired in 2002."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://files.constantcontact.com/b99d98d3101/b87b3ef6-b82f-4d3a-ba42-f781f20e0b69.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Church history. A 1929 loan was paid off in 1950. Nothing on today's debt."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "United Church of Christ yearly statistics (ucc.org)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: it bars Claude by name, as the sources list says. Not opened. The church's own report gives what it sent."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: David's)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch or ECFA, David's United Church of Christ, Kettering",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://experience.arcgis.com/experience/fb3ac69538184ef6b2be361f498b67f2",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "County Auditor's viewer, open with no terms or sign-in. Shows owner, address and 2026 value. Searched REFORMED DAVID, DAVIDS UNITED, DAVIDS CH and DAVID'S: two parcels belong to the church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.mcrealestate.org/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: using its search means accepting a disclaimer. Not used. The viewer above gave the values."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://riss.mcrecorder.org/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "County recorder's document search. The site timed out on two tries."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://aca-prod.accela.com/ (City of Kettering permits)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the site refused the browser."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: David's United Church of Christ, Kettering, loan, donation, building, lawsuit",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Only stories about the cemetery's anniversary and the winter clothing group. No money figures."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (170 W David Rd, Kettering, OH 45429)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://riss.mcrecorder.org/",
+      "finds": "Whether the church has a loan on its building",
+      "steps": "Search by name. Type DAVID'S CHURCH, then REFORMED DAVID CHURCH, then DAVIDS UNITED CHURCH OF CHRIST. Look for mortgages and their releases. Check that the papers name W David Rd in Kettering.",
+      "write_down": "Each mortgage: date, lender and amount, and the date of any release. If there are none, write that.",
+      "why": "Browser AI or person: the site timed out twice for this run.",
+      "minutes": 10
+    },
+    {
+      "field": "property_parcels",
+      "url": "https://www.mcrealestate.org/",
+      "finds": "Who owns a third piece of land at the church's address",
+      "steps": "Read the disclaimer first: using the search means accepting it. Search parcel N64 03409 0092 and open it.",
+      "write_down": "The owner's name if it is the church, and the value",
+      "why": "Person only: using the search means accepting its disclaimer.",
+      "minutes": 3
+    },
+    {
+      "field": "production_tech",
+      "url": "https://davidsucc.org/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Watch a recent Sunday service from the church's site, or visit. Count cameras, screens, projectors, speakers and stage lights.",
+      "write_down": "The count of each and the date",
+      "why": "Person only: the videos are on YouTube, which bars automated access.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 17 of 18 figures found. Money figures come from the church's own 2025 annual report, with its main budget, mission fund, building campaign and group sales added together and money moved between them taken out. Property comes from the county. Debt is left open."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

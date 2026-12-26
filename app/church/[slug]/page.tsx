@@ -8,6 +8,7 @@ import HideLink from "@/components/HideLink";
 import Footer from "@/components/Footer";
 import PersonLookups from "@/components/PersonLookups";
 import ShareButton from "@/components/ShareButton";
+import { SourceLinks } from "@/components/SourceLink";
 import Stats from "@/components/Stats";
 import { FILES, getChurch, SITE_URL } from "@/lib/data";
 import { checkText, lookupsOf } from "@/lib/lookups";
@@ -170,7 +171,7 @@ export default async function ChurchPage({ params }: { params: Promise<{ slug: s
                 )}
                 <div className="muted">
                   Raised so far: {k.raised && typeof k.raised.value === "number" ? money(k.raised.value, false) : "not published"} ·{" "}
-                  {k.sources.map((s, j) => <a key={j} href={s.url} target="_blank" rel="noopener noreferrer nofollow">{j ? ", " : ""}source</a>)}
+                  <SourceLinks sources={k.sources} />
                 </div>
               </div>
             ))}
@@ -201,7 +202,7 @@ export default async function ChurchPage({ params }: { params: Promise<{ slug: s
               </details>
               <p className="muted">
                 {bp.note ? bp.note + " " : ""}A permit shows what the city approved, not what was built or what it cost.{" "}
-                {bp.sources.map((s, j) => <a key={j} href={s.url} target="_blank" rel="noopener noreferrer nofollow">{j ? ", " : ""}source</a>)}
+                <SourceLinks sources={bp.sources} />
               </p>
             </div>
           </details>
@@ -218,7 +219,7 @@ export default async function ChurchPage({ params }: { params: Promise<{ slug: s
                 {r.parent_body.figures.map((g, i) => (
                   <li key={i}>
                     {g.label}: {money(g.value, false)}{g.year ? ` · ${g.year}` : ""}{g.covers ? ` · ${g.covers}` : ""} ·{" "}
-                    {g.sources.map((s, j) => <a key={j} href={s.url} target="_blank" rel="noopener noreferrer nofollow">{j ? ", " : ""}source</a>)}
+                    <SourceLinks sources={g.sources} />
                   </li>
                 ))}
               </ul>
@@ -242,7 +243,7 @@ export default async function ChurchPage({ params }: { params: Promise<{ slug: s
 
       <h2 id="help">Help finish this church</h2>
       <details className="nest" open={st === "not_started" || st === "in_progress"}>
-        <summary>Point your AI at it{missing.length ? ` · ${missing.length} gaps` : ""}</summary>
+        <summary>Point your AI at it{missing.length ? ` · ${missing.length} gap${missing.length === 1 ? "" : "s"}` : ""}</summary>
         <div>
           <p className="small muted">Paste this into Claude, ChatGPT or any AI with web access. It returns a JSON file you can submit.</p>
           <CopyBox text={agentPrompt({ site: SITE_URL, name: c.name, place, slug: r.slug, missing })} full={runPack({ site: SITE_URL, name: c.name, place, slug: r.slug, missing, existing: JSON.stringify(r) })} fileName={`opentithe-${r.slug}.md`} />

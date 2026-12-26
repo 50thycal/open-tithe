@@ -1,0 +1,696 @@
+{
+  "schema_version": "1.0",
+  "slug": "first-baptist-madison-wi",
+  "church": {
+    "name": "First Baptist Church",
+    "denomination": "American Baptist Churches USA",
+    "street_address": "518 N Franklin Ave, Madison, WI 53705",
+    "city": "Madison",
+    "region": "WI",
+    "country": "US",
+    "location": {
+      "lat": 43.07299,
+      "lng": -89.436326
+    },
+    "website": "https://firstbaptistmadison.org/",
+    "ein": "39-0841725",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 555552,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Income Totals: 344,781.35",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 18",
+          "accessed": "2026-12-26",
+          "quote": "Total Memorials and Other Gifts Received in 2025: $173,457.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Gifts 507,647 + other income 47,905, from the main budget and the special funds together. It includes two estate gifts of 172,027 that won't repeat; without them it would be 383,525. The church's own total, 344,781, covers the main budget only and includes 19,517 left over from 2024 and 1,824 moved from savings. Growth in invested money isn't income here. About 33,650 more was added to special funds without a clear label, so this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 507647,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Pledged Income 218,200.10; Previous Yr. Pledges 55.00; Unpledged Income 22,797.85; Denominational Special Offerings 21,810.00; Holiday Special Offerings 14,407.69",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 13",
+          "accessed": "2026-12-26",
+          "quote": "Easter Offering 7,902.69; Chinese Orphans 45,890.00; Refugees In Crisis 3,393.90 (YTD credits)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 18",
+          "accessed": "2026-12-26",
+          "quote": "Total Memorials and Other Gifts Received in 2025: $173,457.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Main budget gifts and offerings 277,271; estate and memorial gifts 173,457; gifts for schooling children in China 45,890; communion offerings 5,331; refugee offering 3,394; food bank gifts 1,860; extra Easter gifts 445. Two estate gifts make up 172,027 of it. About 15,200 more was added to funds for the sanctuary, an automatic door, flowers and handbells. Most of it was probably gifts, but the report doesn't say, so it's left out and this is a minimum. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 47905,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Use of Facilities 46,170.12",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 14",
+          "accessed": "2026-12-26",
+          "quote": "Designated Fund Uncommittd 1,734.47 (YTD credits)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/390841725",
+          "title": "ProPublica, First Baptist Church, Form 990-T for 2025, Schedule A",
+          "accessed": "2026-12-26",
+          "quote": "Describe the unrelated trade or business: Parking Lot; Rent income 19,785"
+        }
+      ],
+      "note": "Use of the building and parking 46,170 + interest on set-aside money 1,734. Another 18,455 was added to a building-use account in the capital reserve; it may be more rent, but the report doesn't explain it, so it's left out. Earnings on the endowment and one memorial fund are reported together with gains in value, so they're left out too. The church's 2025 tax return shows 19,785 in parking rent. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 115661,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 33",
+          "accessed": "2026-12-26",
+          "quote": "Our Outreach funds, combined with Benevolence funding, which is managed by the Board of Deacons, totaled $141,571.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 33",
+          "accessed": "2026-12-26",
+          "quote": "$16,950 was expended from the 2025 Operating Budget",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 34",
+          "accessed": "2026-12-26",
+          "quote": "$36,218 was collected through six special offerings",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church counts 141,571 of outreach and direct aid for 2025. This takes out 25,910 for its denomination, shown separately. What's left: children's schooling in China 55,400, local groups 40,011 and direct aid 20,250. It includes about 5,000 the church counts for 2025 that its fund records don't show as paid by December 31. It leaves out 9,800 from the 2024 Christmas offering that was paid out in 2025. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 55400,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 34",
+          "accessed": "2026-12-26",
+          "quote": "$55,400 was expended from the Chinese Orphans Fund in 2025",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 13",
+          "accessed": "2026-12-26",
+          "quote": "21208 Chinese Orphans: YTD Debits 55,400.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Schooling for children in rural China, sent through a partner organization there. It pays school fees, clothing, travel and food for 45 children. The church's overseas mission offering through its denomination (8,140) is in Given to denomination. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 20250,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 35",
+          "accessed": "2026-12-26",
+          "quote": "In 2025, the Communion Fund expended a total of $20,250.",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 15",
+          "accessed": "2026-12-26",
+          "quote": "Housing 18,000.00; Food Vouchers 1,000.00; Transportation 1,250.00 (YTD debits)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The Communion Fund, the church's emergency aid fund: rent and housing help 18,000 (paid through two local nonprofits), grocery cards 1,000 and gas cards 1,250. The fund is supported by communion offerings and by earnings on a memorial gift. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "community_programs": {
+      "status": "no_public_source",
+      "note": "The church's reports for 2025 list no separate cost for programs it runs itself for the community. Money it gave to local groups is in Given to other groups."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 40011,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 33",
+          "accessed": "2026-12-26",
+          "quote": "$8,550, as well as volunteer efforts, was invested in support of 17 non-profit organizations",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 34",
+          "accessed": "2026-12-26",
+          "quote": "$7,458 was generated by our 2025 Easter Offering; $6,950 was contributed to our 2025 Christmas Offering",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Crossing Campus Ministry 3,000.00; Holiday Special Offerings 14,407.69",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Easter and Christmas offerings for three local nonprofits 14,408, plus 7,500 added from an estate gift; 17 community groups 8,550; a refugee agency 3,393; a campus ministry 3,000; a food bank 1,860; and five church-related groups 1,300. The church counts the 7,500 for 2025, but its fund records show 2,500 of it paid by December 31. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 25910,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Denominational Special Offerings 21,810.00; ABC - Mission 4,100.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 33",
+          "accessed": "2026-12-26",
+          "quote": "$4,100 was contributed for denominational support through United Mission (UM)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "To American Baptist Churches USA: regular support 4,100, plus four special offerings of 21,810 (disaster relief 5,630, work in the U.S. 3,205, retired ministers and missionaries 4,835, overseas mission 8,140). Not counted in Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 448968,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Expense Totals: 348,051.35",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 13",
+          "accessed": "2026-12-26",
+          "quote": "Chinese Orphans 55,400.00; Christmas Offering 16,750.00 (YTD debits)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 15",
+          "accessed": "2026-12-26",
+          "quote": "Expenses, Details Totals: 20,250.00 (YTD debits)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Main budget 348,051 + spending from special funds 100,916, mostly 55,400 for schooling in China, 20,250 in direct aid and 9,800 paid out from the 2024 Christmas offering. Money moved between the church's own funds is taken out where it can be seen. Another 7,720 left the capital reserve and 412 left two small funds without a stated purpose, so they're left out and this is a minimum. Money for the denomination is included. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 175304,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, 2025 main budget results",
+          "accessed": "2026-12-26",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "All staff together, including the musicians, with payroll taxes. The church's own personnel total is 180,887. Left out: guest ministers, conferences, travel and similar costs 5,569, and car costs 15. Workers' compensation is inside the insurance line, which isn't split. Totals only. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 93326,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Utilities Totals: 28,955.55; Custodial Services 12,495.30; Insurance 14,543.00; Elevator 6,944.71; HVAC Maintenance 5,226.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Building contracts and insurance 47,440 (insurance 14,543, cleaning 12,495, elevator 6,945, heating and cooling 5,226, other 8,231); utilities 28,956, including phone and internet 5,347; repairs 15,770; other building costs 1,161. The church has no mortgage. Copying, computers and bookkeeping fees aren't counted. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 48925,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e21526511_1791383107_the-visitor-october-2026.pdf",
+          "title": "Church newsletter, October 2026, page 5",
+          "accessed": "2026-12-26",
+          "quote": "The cost of the new system, $48, 925, was entirely funded by the congregation."
+        },
+        {
+          "type": "church_website",
+          "url": "https://account-media.s3.amazonaws.com/25849/uploaded/v/0e21619554_1793915623_visitor-nov-2026.pdf",
+          "title": "Church newsletter, November 2026, page 5",
+          "accessed": "2026-12-26",
+          "quote": "We've signed a contract with Peak Systems for the new sound system and made the first payment."
+        },
+        {
+          "type": "church_website",
+          "url": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e21693952_1796318328_the-visitor-dec-2026.pdf",
+          "title": "Church newsletter, December 2026, page 3",
+          "accessed": "2026-12-26",
+          "quote": "In January, after the Christmas season, Peak Systems will install the new sound system"
+        }
+      ],
+      "note": "The agreed price of a new digital sound system for the sanctuary, with a hearing assistance system. It was signed for in fall 2026, and the church says gifts cover the cost. By November the first payment had been made, and installation is due in January 2027. This is a price, not money already spent. No value is published for the equipment the church uses now. Republishing terms unclear.",
+      "period": "Contract signed in fall 2026",
+      "planned": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 3000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 14",
+          "accessed": "2026-12-26",
+          "quote": "28203 ADA Accessibility: YTD Debits 3,000.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_website",
+          "url": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e19666669_1745867201_the-visitor-may-2025.pdf",
+          "title": "Church newsletter, May 2025, page 4",
+          "accessed": "2026-12-26",
+          "quote": "The ADA (automatic swing) door has been installed."
+        },
+        {
+          "type": "church_website",
+          "url": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e21526511_1791383107_the-visitor-october-2026.pdf",
+          "title": "Church newsletter, October 2026, page 5",
+          "accessed": "2026-12-26",
+          "quote": "We received a grant from Madison Gas and Electric for half of this sixty thousand dollar project."
+        }
+      ],
+      "note": "An automatic accessible door at the main parking entrance. This is a minimum: new fire alarm equipment went in during 2025 with no cost given, and 7,720 left the capital reserve without a stated purpose. New thermostats, installed around January 2025, cost 3,787 after rebates. Coming next: sanctuary air conditioning, about 60,000, half of it from a utility company grant. In December 2026 it was planned but not reported as finished. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "no_public_source",
+      "note": "The City of Madison lists the church's land and building at $0, because tax-exempt property isn't valued there. That isn't its worth. The church's own books carry land and building at 1,575,064, which reflects past costs, not today's value."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 1,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://www.cityofmadison.com/assessor/property/propertydata.cfm?ParcelN=070921208017",
+          "title": "City of Madison Assessor, parcel 0709-212-0801-7, 518 N Franklin Ave",
+          "accessed": "2026-12-26",
+          "quote": "FIRST BAPTIST CHURCH; 518 N FRANKLIN AVE; Property Class: Exempt; Lot Size: 52,385 sq ft"
+        }
+      ],
+      "note": "The church and its parking at 518 N Franklin Ave, 52,385 square feet (about 1.2 acres). A search of city owner names for First Baptist found no other land. The search covers the City of Madison only. The city says its website data may be copied.",
+      "period": "City record as shown on December 26, 2026"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 859677,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 21",
+          "accessed": "2026-12-26",
+          "quote": "First Baptist's financial assets, which amounted to $859,677 at the end of 2025",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Designated Fund Totals: 237,540.25; Endowment Fund Totals: 381,793.71; Communion Fund Totals: 184,119.19",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Endowment 381,794; money given for set purposes 237,540; Communion Fund 184,119; main account 31,622; capital reserve 24,602. Much of it can only be used for the purpose it was given for. It includes about 1,295 that the church's funds owe each other. Land and building aren't included. Republishing terms unclear.",
+      "period": "At December 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 17",
+          "accessed": "2026-12-26",
+          "quote": "Total Liabilities: 35,987.27",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Prepaid Pledges 34,532.72; Accts/Payable Gen. 199.76",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2026 winter business meeting packet, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Expense Totals: 348,051.35",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's balance sheet lists 35,987 owed, nearly all of it pledges paid early, with no loan or mortgage. Its 2025 spending shows no loan payments. County loan records weren't searched, because they need a paid account. Not counted: in 2026 the city billed the church for street, sewer and sidewalk work, and it chose to pay over ten years. The city showed 9,335 still owed on December 25, 2026. Republishing terms unclear.",
+      "period": "At December 31, 2025"
+    }
+  },
+  "campaigns": [],
+  "parent_body": {
+    "name": "American Baptist Churches USA",
+    "relation": "The church's denomination. The congregation keeps its own books and appears as owner in city records. It also supports the Alliance of Baptists."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/progress",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "This church isn't on the site yet."
+    },
+    {
+      "source_type": "propublica",
+      "query": "ProPublica Nonprofit Explorer: First Baptist Church Madison, then First Baptist (WI)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "EIN 39-0841725, Madison. Other Wisconsin churches named First Baptist were ruled out by city."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/390841725",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No Form 990, which is normal for a church. Only Form 990-T, for parking rent. The 2025 one lists the church's address and 19,785 in rent."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: American Baptist Churches USA or Wisconsin, giving by congregation, First Baptist Madison",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The denomination publishes summary statistics only."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/ member search: First Baptist",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nine members with that name, none in Madison."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch, First Baptist Church Madison Wisconsin",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://firstbaptistmadison.org/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No robots file, so no limits stated."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://firstbaptistmadison.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Address confirmed: 518 N Franklin Ave, Madison, WI 53705. The footer says all rights reserved. No terms page seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://firstbaptistmadison.org/hub/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links to the meeting packet and newsletters."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://firstbaptistmadison.org/church-news/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "27 newsletters from August 2024 to December 2026 read, plus the 2027 pledge letter."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The church's file host has no robots file."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2026 winter business meeting packet",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "36 pages. The money pages are pictures, all readable by eye. Full 2025 results, every special fund, balance sheet and outreach report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e20842969_1770327655_the-visitor-february-2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Same 2025 main budget totals as the meeting packet."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e19230452_1741206228_the-visitor-march-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Thermostat project cost."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/a/0e19475056_1744113956_april-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Automatic door approved, with gifts toward it."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e19666669_1745867201_the-visitor-may-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Automatic door installed. Part of an estate gift set aside for the sound system."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e20525667_1761342216_the-visitor-november-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "New fire alarm equipment installed, no cost given."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e20760117_1767808148_the-visitor-january-2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Expected share of the road work, about 10,000."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e21526511_1791383107_the-visitor-october-2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Sound system price and sanctuary air conditioning."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/v/0e21619554_1793915623_visitor-nov-2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Sound contract signed and first payment made. Ten-year payment plan for the city's street bill."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://account-media.s3.amazonaws.com/25849/uploaded/t/0e21693952_1796318328_the-visitor-dec-2026.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Installation dates. No independent review of the finances in about ten years; an estimate is being sought."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Weekly e-news archive on campaign-archive.com",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Not opened: that site's rules bar automated reading."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.cityofmadison.com/assessor/property/ (owner search: First Baptist; Baptist)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "One parcel. No church-owned house found."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.cityofmadison.com/assessor/property/propertydata.cfm?ParcelN=070921208017",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "52,385 square feet, tax exempt, listed at $0 for 2025 and 2026."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.cityofmadison.com/assessor/property/additionalpropertydata.cfm?ParcelN=070921208017&Type=SA",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Three city charges for street, sewer and sidewalk work, 9,335.34 outstanding on December 25, 2026."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.cityofmadison.com/policy/conditions",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The city says data on its website is public and generally available to copy or distribute."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://rod.danecounty.gov/",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Deeds and loans can be searched only through paid accounts, so they weren't searched."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://aca-prod.accela.com/ (City of Madison permits)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the permit site refused the browser."
+    },
+    {
+      "source_type": "other",
+      "query": "Madison Community Foundation, Form 990 for 2025, grant list",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No grant to this church among grants over 5,000."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: First Baptist Church Madison Wisconsin budget, building, grant, bequest, housing",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nothing on its money beyond its own documents."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (518 N Franklin Ave, Madison, WI 53705)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "capital_projects",
+      "url": "https://aca-prod.accela.com/MADISON/Cap/CapHome.aspx?module=Permitting&TabName=Home",
+      "finds": "Building permits for the church's recent projects",
+      "steps": "On the city's permit search, enter the address 518 N Franklin Ave. Look at permits from 2024 on.",
+      "write_down": "Each permit's number, date and what work it covers",
+      "why": "Person only: the city's permit site refused the AI's browser.",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://firstbaptistmadison.org/",
+      "finds": "Whether the new sound system is in and what gear the church uses",
+      "steps": "From February 2027, open the newsletter page and read the Trustees' update. Or watch a recent service from the link on the home page and count cameras, screens and speakers.",
+      "write_down": "The install date, the final cost if given, and the count of each item",
+      "why": "Browser AI or person: installation is due in January 2027. The videos are on YouTube, which bars automated access.",
+      "minutes": 5
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 16 of 18 figures found. Money figures come from the church's own 2025 books, with its main budget and special funds added together and money moved between them taken out. The parcel is from the city. The sound system figure is an agreed price, not money already spent. No property value or separate community program cost is published."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

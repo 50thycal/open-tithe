@@ -4,7 +4,9 @@ export type Status = "sourced" | "self_reported" | "estimated" | "no_public_sour
 
 export interface Source {
   type: string;
-  url: string;
+  /** Left out only when no_link says why. */
+  url?: string;
+  no_link?: string;
   title?: string;
   accessed: string;
   quote?: string;

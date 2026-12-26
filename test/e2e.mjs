@@ -172,6 +172,22 @@ assert.equal((await visitor("queue/claim", { id })).status, 401);
 assert.equal(ok(await sam("queue/claim", { id })).claimed_by, `sam-${tag}`);
 assert.equal((await casey("queue/claim", { id })).status, 409);
 
+// Files that show private people's details are named as sources, never linked, wherever the report is shown.
+{
+  const { readdirSync } = await import("node:fs");
+  const files = readdirSync("data/churches").map((f) => JSON.parse(readFileSync(`data/churches/${f}`, "utf8")));
+  const kept = files.filter((r) => JSON.stringify(r).includes('"no_link"'));
+  assert.ok(kept.length);
+  for (const r of kept) {
+    const s = Object.values(r.fields).flatMap((f) => f.sources ?? []).find((x) => x.no_link);
+    assert.ok(!s.url && s.title && s.accessed, r.slug);
+    const { html } = await page(`/church/${r.slug}`);
+    assert.ok(html.includes(s.title.replace(/&/g, "&amp;").slice(0, 20)) && html.includes(r.church.name), r.slug);
+    assert.ok(!/docsdb|winter-business-meeting-packet|FPCSR_AnnualReport|72e2920e/.test(html + (await (await fetch(`${BASE}/api/churches/${r.slug}`)).text())), `${r.slug} still holds the address of a file it shouldn't link`);
+  }
+  console.log(`works: ${kept.length} churches name a file without linking it`);
+}
+
 // The hide switch belongs to reviewers. A hidden church can't be asked for or reported on, and its record is untouched.
 {
   const hid = "westside-family-church-lenexa-ks", other = "woods-chapel-umc-lees-summit-mo";
@@ -224,12 +240,21 @@ report.church_response = { status: "responded", summary: "Made up" };
 assert.equal((await sam("submit", { report: { ...report, fiscal_year: "soon" }, request_id: id })).status, 400);
 assert.match((await sam("submit", { report: { ...report, church: { ...report.church, website: "javascript:alert(1)" } } })).error, /web address/);
 assert.equal((await visitor("submit", { report })).status, 401);
+// A source needs its link, or the reason the site shows it without one.
+{
+  const src = report.fields.revenue_total.sources[0], { url, ...bare } = src;
+  assert.ok(url);
+  report.fields.revenue_total.sources[0] = bare;
+  assert.equal((await sam("submit", { report })).status, 400);
+  report.fields.revenue_total.sources[0] = { ...bare, no_link: `Shows donors ${tag}` };
+}
 ok(await sam("submit", { report, request_id: id }));
 assert.equal((await page(`/church/${slug}`)).status, 404);
 const job = ok(await casey("review")).reports.find((r) => r.slug === slug).id;
 const seen = ok(await casey(`review/report?id=${job}`));
 assert.equal(seen.report.contributions[0].by, `sam-${tag}`);
 assert.equal(seen.report.church_response.status, "none");
+assert.ok(seen.warnings.some((w) => /has no link/.test(w)), "the reviewer isn't told that a source has no link");
 assert.equal(ok(await sam("me")).user.points, 0);
 
 // The reviewer's own AI: a prompt goes out, its answer comes back tied to this exact report, and nothing is decided by it.

@@ -557,8 +557,19 @@
       "additionalProperties": false,
       "required": [
         "type",
-        "url",
         "accessed"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "no_link"
+          ]
+        }
       ],
       "properties": {
         "type": {
@@ -567,6 +578,12 @@
         "url": {
           "type": "string",
           "format": "uri"
+        },
+        "no_link": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "Reviewers only. Why the site shows this source without its link, for example a file that names donors. A run always sends the link in url."
         },
         "title": {
           "type": "string",

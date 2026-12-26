@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { NoLink, SourceLink } from "@/components/SourceLink";
 import { FIELDS, GROUPS, SOURCE_LABEL, STATUS_HELP, STATUS_LABEL } from "@/lib/catalog";
 import type { FieldDef, FieldValue } from "@/lib/types";
 
@@ -52,13 +53,14 @@ function Row({ def, f, fy }: { def: FieldDef; f: FieldValue; fy: number }) {
               <ul className="small">
                 {f.sources.map((s, i) => (
                   <li key={i}>
-                    <a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title || SOURCE_LABEL[s.type] || s.type}</a>
+                    <SourceLink s={s} />
                     <span className="muted"> · {SOURCE_LABEL[s.type] ?? s.type} · checked {s.accessed}</span>
                     {s.archive_url && <> · <a href={s.archive_url} target="_blank" rel="noopener noreferrer nofollow">archived copy</a></>}
                     {s.quote && <div className="muted">“{s.quote}”</div>}
                   </li>
                 ))}
               </ul>
+              <NoLink sources={f.sources} />
             </>
           )}
           {(f.status === "missing" || f.status === "blocked") && <p className="small"><b>Where to look:</b> {def.where}</p>}

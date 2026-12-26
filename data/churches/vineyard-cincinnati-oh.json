@@ -1,0 +1,654 @@
+{
+  "schema_version": "1.0",
+  "slug": "vineyard-cincinnati-oh",
+  "church": {
+    "name": "Vineyard Cincinnati Church",
+    "legal_name": "Vineyard Community Church",
+    "denomination": "Vineyard USA",
+    "street_address": "11340 Century Circle E, Cincinnati, OH 45246",
+    "city": "Cincinnati",
+    "region": "OH",
+    "country": "US",
+    "location": {
+      "lat": 39.281868,
+      "lng": -84.450565
+    },
+    "website": "https://www.vineyardcincinnati.com/",
+    "ein": "31-1187308",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 11301505,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 4",
+          "accessed": "2026-12-26",
+          "quote": "Total Revenue and Support 11,324,531"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 7",
+          "accessed": "2026-12-26",
+          "quote": "Net realized and unrealized gains 23,026"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 18",
+          "accessed": "2026-12-26",
+          "quote": "Vineyard Community Church 8,972,523; The Healing Center 3,985,921; eliminations (1,633,913)"
+        }
+      ],
+      "note": "Covers the church and its affiliates, because the audit puts them in one set of books. The main affiliate is The Healing Center, the church's own aid charity. Total 11,324,531 less 23,026 of investment gains. It includes 2,534,459 of donated goods, mostly food and clothing. The church alone took in 8,972,523 before taking gains out. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 10901283,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 4",
+          "accessed": "2026-12-26",
+          "quote": "Contributions 8,366,824; Noncash contributions 2,534,459"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 18",
+          "accessed": "2026-12-26",
+          "quote": "Contributions: Vineyard Community Church 8,154,790; The Healing Center 971,259; eliminations (759,225)"
+        }
+      ],
+      "note": "Church and affiliates together. Money gifts 8,366,824 + donated goods 2,534,459, mostly food and clothing given to The Healing Center. Money gifts to the church alone were 8,154,790. Gifts from the church to The Healing Center are not counted twice. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 400222,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 4",
+          "accessed": "2026-12-26",
+          "quote": "Grants 26,263; Seminars, retreats, fees and other 159,230; Café 8,939; Investment return, net 228,816"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 7",
+          "accessed": "2026-12-26",
+          "quote": "Net realized and unrealized gains 23,026"
+        }
+      ],
+      "note": "Church and affiliates together. Grants 26,263 + seminars, retreats, fees and other 159,230 + café 8,939 + interest and dividends 205,790. The last one is the investment return of 228,816 less 23,026 of gains, which are left out. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 2812636,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 6",
+          "accessed": "2026-12-26",
+          "quote": "Missions and outreach 329,234; Grants to other organizations 183,292"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX",
+          "accessed": "2026-12-26",
+          "quote": "Grants and other assistance to domestic individuals 1,587,669; total program service expenses 3,458,720"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX, line 24",
+          "accessed": "2026-12-26",
+          "quote": "Disposal of noncash items 919,796; Mission and outreach 238,814"
+        }
+      ],
+      "note": "Church and affiliates together. Direct aid 1,587,669 + running The Healing Center 951,255 + grants to other groups 183,292 + missions and outreach 90,420. Most of the direct aid is donated food and clothing, 1,575,592, not money. Running The Healing Center includes staff who are also in the staff pay figure. Left out: 919,796 of donated goods the charity lists as disposed of, not given, and 220,379 of \"regional support\" that the audit doesn't explain. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 90420,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 6",
+          "accessed": "2026-12-26",
+          "quote": "Missions and outreach 329,234"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX, line 24",
+          "accessed": "2026-12-26",
+          "quote": "Mission and outreach 238,814"
+        }
+      ],
+      "note": "Worked out by subtraction: the audit's missions and outreach line for the church and its affiliates, 329,234, less the 238,814 that The Healing Center reports under the same name. That part is counted under community programs. What is left may include local outreach as well as missions; the audit doesn't split it. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "benevolence": {
+      "status": "sourced",
+      "value": 1587669,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX, line 2",
+          "accessed": "2026-12-26",
+          "quote": "Grants and other assistance to domestic individuals 1,587,669"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Schedule I, Part III",
+          "accessed": "2026-12-26",
+          "quote": "Food 1,428,726; clothing and household 146,866; rent 6,732; benevolence 3,394; utilities 1,951"
+        }
+      ],
+      "note": "Given to people in need through The Healing Center, the church's own aid charity. Mostly donated goods: food 1,428,726 and clothing and household items 146,866. About 12,077 was money for rent, utilities and other help. Goods worth another 919,796 are listed as disposed of, not given, so they aren't counted. Any help the church gave directly to people isn't shown apart. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "community_programs": {
+      "status": "sourced",
+      "value": 951255,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX",
+          "accessed": "2026-12-26",
+          "quote": "Total program service expenses 3,458,720; grants and other assistance to domestic individuals 1,587,669"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+          "title": "The Healing Center, Form 990, year ended August 31, 2025, Part IX, line 24",
+          "accessed": "2026-12-26",
+          "quote": "Disposal of noncash items 919,796"
+        }
+      ],
+      "note": "What it cost to run The Healing Center, the church's free help center. Its program spending of 3,458,720 less the aid itself, 1,587,669, and less 919,796 of donated goods listed as disposed of. It includes 569,796 of management costs. These appear to be church staff, who are also in the staff pay figure. It leaves out 437,344 of free rent and services from the church, because the charity's tax return doesn't count them as spending. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 183292,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 6",
+          "accessed": "2026-12-26",
+          "quote": "Grants to other organizations 183,292"
+        }
+      ],
+      "note": "Church and affiliates together. The audit doesn't name the groups. The church's own gift to The Healing Center, 759,225, isn't in it, because the two are counted as one. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "Not stated. The audit has a \"regional support\" line, 220,379 in the year ended August 31, 2025 and 236,743 the year before, but never says who received it. The church belongs to Vineyard USA, which asks member churches for 3% of their general fund. That would be a similar amount, but nothing found links the two, so it isn't counted here or in given back. Checked the audits for 2018 to 2025, the giving and annual report pages, the church's bylaws (first pages only) and Vineyard USA's own audit, which doesn't list churches."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 11740815,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 4",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenses 11,740,815"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 19",
+          "accessed": "2026-12-26",
+          "quote": "Vineyard Community Church 9,398,599; The Healing Center 3,976,129; eliminations (1,633,913)"
+        }
+      ],
+      "note": "Church and affiliates together. It includes 2,495,388 of donated goods passed on or disposed of, and 1,399,282 of depreciation, which is a yearly share of building and equipment cost, not cash. The church alone spent 9,398,599, including 1,196,569 of money, free rent and services for The Healing Center. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 4602972,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 6",
+          "accessed": "2026-12-26",
+          "quote": "Salaries and related 4,602,972"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 17",
+          "accessed": "2026-12-26",
+          "quote": "Retirement contributions 123,368"
+        }
+      ],
+      "note": "Church and affiliates together. Pay, benefits and payroll taxes in one line. The Healing Center has no employees of its own: the people who work there are on the church's payroll. No individual pay is shown. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 1182314,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 6",
+          "accessed": "2026-12-26",
+          "quote": "Facilities maintenance 439,214; Rent and utilities 283,054; Property, liability and auto insurance 94,412; Property taxes 8,276; Interest 357,358"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 7",
+          "accessed": "2026-12-26",
+          "quote": "Principal payments on note payable 185,135"
+        }
+      ],
+      "note": "Church and affiliates together. Maintenance 439,214 + rent and utilities 283,054 + insurance 94,412 + property taxes 8,276 + loan interest 357,358. Insurance includes liability and vehicles; the audit doesn't split it. Left out: 185,135 of loan principal paid back and 1,399,282 of depreciation. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 200543,
+      "year": 2021,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2021%20Final%20Report%20-%20Vineyard%20Community%20Church%20and%20Affiliates%20121621.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2021, printed page 15",
+          "accessed": "2026-12-26",
+          "quote": "Auditorium sound upgrade 30,798; 169,745"
+        }
+      ],
+      "note": "Gifts spent on a new auditorium sound system: 169,745 in the year ended August 31, 2020 and 30,798 the next year. The newest equipment purchase with a published price, not the value of everything it has. Any part paid from the general budget isn't shown. The 2022 to 2025 audits list no sound, video or lighting purchase. They have a yearly \"production\" cost, 73,554 in 2025, that isn't explained, so it isn't counted. Republishing terms unclear.",
+      "period": "Two years, September 2019 to August 2021",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 572063,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 7",
+          "accessed": "2026-12-26",
+          "quote": "Purchase of property and equipment 572,063"
+        }
+      ],
+      "note": "Church and affiliates together. Money spent on buildings and equipment in the year. The audit doesn't split the two or name the projects. It was 590,904 the year before. Republishing terms unclear.",
+      "period": "Year ended August 31, 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 16340030,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5990020009800/2025/summary",
+          "title": "Hamilton County Auditor, parcel 599-0020-0098-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "Market Total Value 10,211,260"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5990020004500/2025/summary",
+          "title": "Hamilton County Auditor, parcel 599-0020-0045-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "VINEYARD MINISTRIES LLC; Market Total Value 5,391,360"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5990020009900/2025/summary",
+          "title": "Hamilton County Auditor, parcel 599-0020-0099-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "Market Total Value 727,650"
+        }
+      ],
+      "note": "The county's full market value for 5 parcels, not the lower taxed value. Main campus 10,211,260 on 41.4 acres + The Healing Center 5,391,360 on 8.4 acres, held by the church's company Vineyard Ministries LLC + open land beside the campus 727,650 + a small lot 9,760 + a street strip valued at 0. The county's value is an estimate, not a sale price. The church's own books show 14,425,776 after depreciation, with equipment. Republishing terms unclear.",
+      "period": "Tax year 2025, payable 2026"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 5,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5990020009800/2025/summary",
+          "title": "Hamilton County Auditor, parcel 599-0020-0098-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "Owner VINEYARD COMMUNITY CHURCH"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5990020004500/2025/summary",
+          "title": "Hamilton County Auditor, parcel 599-0020-0045-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "Owner VINEYARD MINISTRIES LLC"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://wedge1.hcauditor.org/view/re/5960001008700/2025/summary",
+          "title": "Hamilton County Auditor, parcel 596-0001-0087-00, tax year 2025",
+          "accessed": "2026-12-26",
+          "quote": "Owner VINEYARD COMMUNITY CHURCH; Market Total Value 9,760"
+        }
+      ],
+      "note": "Four owned by Vineyard Community Church and one by its company, Vineyard Ministries LLC. The other two are 599-0020-0099-00 (open land) and 599-0020-0101-00 (a street strip valued at 0). No houses. Only Hamilton County was searched. Other Vineyard churches in the county are separate and left out. Republishing terms unclear.",
+      "period": "Tax year 2025, payable 2026"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 6444162,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 3",
+          "accessed": "2026-12-26",
+          "quote": "Cash and cash equivalents 1,024,886; Receivables 124,260; Investments 5,128,301; Inventory 114,313; Prepaid 52,402"
+        }
+      ],
+      "note": "Church and affiliates together. Cash 1,024,886 + investments 5,128,301 + receivables 124,260 + inventory 114,313 + prepaid costs 52,402. Left out: land, buildings and equipment at 14,425,776, and 85,944 for leases. Republishing terms unclear.",
+      "period": "At August 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 4779189,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 14",
+          "accessed": "2026-12-26",
+          "quote": "Note payable 4,779,189"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+          "title": "Audited combined financial statements, year ended August 31, 2025, printed page 3",
+          "accessed": "2026-12-26",
+          "quote": "Note payable, net 4,747,110"
+        }
+      ],
+      "note": "One loan from 2024 at 7.22% interest, secured by the buildings. Payments are 45,208 a month and what is left is due June 28, 2029. A year earlier it was 4,964,324. The balance sheet shows 4,747,110 because loan fees are taken off. Everyday bills and lease payments aren't counted. Republishing terms unclear.",
+      "period": "At August 31, 2025"
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Year-End Giving 2026",
+      "goal": 1300000,
+      "period": "By December 31, 2026",
+      "raised": {
+        "status": "no_public_source",
+        "note": "The church gives a goal but no running total. The money goes toward its 2027 plans."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://www.vineyardcincinnati.com/year-end-giving",
+          "title": "Year-End Giving 2026",
+          "accessed": "2026-12-26",
+          "quote": "Give by Dec. 31 to help us reach our $1.3 million goal"
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "Vineyard USA",
+    "relation": "The association of churches it belongs to. The church keeps its own books, and it and its own company hold its property."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.vineyardcincinnati.com/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Only a sitemap line; closed to no one. The footer has a copyright line and no reuse terms were seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.vineyardcincinnati.com/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Name and address, 11340 Century Circle E., Cincinnati 45246, match the audit. The site says it is part of Vineyard USA."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.vineyardcincinnati.com/give",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links the audits for 2022 to 2025 and the 2025 impact report."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://vineyarddocs.s3.amazonaws.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The file host the church uses for its audits posts no robots file, so there is no rule to read."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://vineyarddocs.s3.amazonaws.com/2025%20Final%20-%20Vineyard%20Community%20Church%20-%2012262025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Clean opinion dated December 22, 2025. Printed pages 3, 4, 6, 7, 13 to 15, 18 and 19 read by eye. Covers the church, The Healing Center, Vineyard Ministries LLC and Outward Focused Foundation."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://vineyarddocs.s3.amazonaws.com/2024-Final-Vineyard%20Community%20Church-122024.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Used to compare years and to look for sound, video and regional support notes. Nothing new."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://vineyarddocs.s3.amazonaws.com/2023%20Final%20-%20Vineyard%20Community%20Church%20-%2012312023.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No sound, video or lighting purchase. Regional support isn't explained."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://vineyarddocs.s3.amazonaws.com/2022%20Final%20Report%20-%20Audit%20-%20%20Vineyard%20Community%20Church%20-%2012272022%20%281%29.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No sound, video or lighting purchase. Production cost 124,028."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://vineyarddocs.s3.amazonaws.com/2021%20Final%20Report%20-%20Vineyard%20Community%20Church%20and%20Affiliates%20121621.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Printed page 15 read by eye: auditorium sound upgrade, 30,798 in 2021 and 169,745 in 2020."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "Older audits, 2018 to 2020, on the church's file host",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read for the regional support line. It is there every year and never explained."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.vineyardcincinnati.com/annualreport2025",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Impact report with counts of people served. No money figures seen."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.vineyardcincinnati.com/year-end-giving",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Year-end giving goal of 1.3 million by December 31, 2026. No running total."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://vineyarddocs.s3.amazonaws.com/Vineyard-Cincinnati-ByLaws-12-5-2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "A scan. First 3 of 25 pages read by eye: legal name confirmed. The rest wasn't read."
+    },
+    {
+      "source_type": "propublica",
+      "query": "ProPublica Nonprofit Explorer, EIN 31-1187308 (Vineyard Community Church)",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Registered as tax-exempt, no Form 990 on file. Normal for a church."
+    },
+    {
+      "source_type": "irs_form_990",
+      "query": "https://projects.propublica.org/nonprofits/organizations/311655576/202621609349300537/full",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The Healing Center, EIN 31-1655576, filed June 9, 2026. Splits the audit's aid, disposed goods and outreach. Schedule R names the church as its parent. Its totals match the audit's Healing Center column."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: Vineyard)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Only a Vineyard church in Colorado and Vineyard USA. This church is not a member."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch, Vineyard Cincinnati or Vineyard Community Church",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://vineyardusa.org/goodstanding/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Member churches are asked to give 3% of their general fund a year. No amounts by church."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Vineyard USA audited statements, 2025",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Doesn't name this church or list gifts by church."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://wedge1.hcauditor.org/ (owner search: VINEYARD)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No sign-in or terms to accept, and no robots file. The disclaimer covers accuracy only and says nothing on reuse. Four parcels for Vineyard Community Church and one for Vineyard Ministries LLC. Other Vineyard churches left out."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://wedge1.hcauditor.org/ (owner search: HEALING CENTER)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No parcels in the charity's own name."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: Vineyard Cincinnati, Springdale, property, loan, budget, building, expansion",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nothing with a usable money figure."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "Web search: Springdale, Ohio planning or permit files, 11340 Century Circle East",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No file with a job value came up."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (11340 Century Circle E, Cincinnati, OH 45246)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Map point for the church's address."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "denominational_giving",
+      "url": "https://www.vineyardcincinnati.com/give",
+      "steps": "Open the newest audit under Audit Reports. Search or skim the notes for \"regional support\" or \"Vineyard USA\". If a note says who gets the regional support money, write it down. Don't contact the church.",
+      "why": "Every audit up to 2025 has the line and none explains it. The last audit came out in late December, so the next one may be up soon.",
+      "finds": "Whether the church's regional support line is what it sends to Vineyard USA",
+      "write_down": "The sentence that explains it, the amount, the year and the page",
+      "minutes": 5
+    },
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/@VineyardCincinnati",
+      "steps": "Open a recent full service. Count what you can see on and around the stage: screens, cameras, speakers, moving lights. Write counts only, no names and no pictures of people.",
+      "why": "The only published price is a sound upgrade from 2020 and 2021. Video, screens and lighting are not in any audit.",
+      "finds": "How much stage gear the church uses now",
+      "write_down": "Number of each item, and the date of the service",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 17 of 18 figures found. Most come from the church's own audited statements for the year ended August 31, 2025, which put the church and its aid charity, The Healing Center, in one set of books. The charity's tax return splits the aid. Property comes from the county. What it sends to its denomination is not stated anywhere."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

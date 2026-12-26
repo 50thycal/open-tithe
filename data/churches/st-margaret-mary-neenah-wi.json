@@ -1,0 +1,759 @@
+{
+  "schema_version": "1.0",
+  "slug": "st-margaret-mary-neenah-wi",
+  "church": {
+    "name": "St. Margaret Mary Parish",
+    "legal_name": "Saint Margaret Mary Congregation of the City of Neenah, Wisconsin",
+    "denomination": "Roman Catholic, Diocese of Green Bay",
+    "street_address": "620 Division St, Neenah, WI 54956",
+    "city": "Neenah",
+    "region": "WI",
+    "country": "US",
+    "location": {
+      "lat": 44.178391,
+      "lng": -88.456877
+    },
+    "website": "https://www.smmneenah.org/",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2026,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 1530197,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Total Income $1,528,966"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 20",
+          "accessed": "2026-12-26",
+          "quote": "one-by-One Campaign $300,540 $345,882"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 21",
+          "accessed": "2026-12-26",
+          "quote": "less Allocated Withdrawal for Operations* ($100,780)"
+        }
+      ],
+      "note": "Gifts 1,380,224 + other income 149,973. The parish prints 1,528,966. Left out: 100,780 drawn from its own endowment. Added, because the parish keeps them outside that statement: 56,672 received by its three outreach funds and 45,342 added to its one-by-One campaign account. With these, the year's changes match the change in total assets to within 60. Not counted: about 138,000 collected for the diocese and the St. Vincent de Paul Society, and any endowment dividends, which aren't shown apart from gains. So this is a minimum. Endowment gains, 378,157, are left out. Includes a federal employee retention credit, amount not given. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 1380224,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Parish Support $1,102,832; Unrestricted/Restricted Donations 80,340; Donor-Funded Capital Improvements $48,516; One-by-One Campaign $47,977"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16, 17 and 18",
+          "accessed": "2026-12-26",
+          "quote": "Total Contributions $31,434.67; $1,989.70; Total Contributions Received $23,248.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 20",
+          "accessed": "2026-12-26",
+          "quote": "one-by-One Campaign $300,540 $345,882"
+        }
+      ],
+      "note": "Parish support 1,102,832 + donations 80,340 + gifts for capital improvements 48,516 + one-by-One campaign money used 47,977 + growth of the campaign account 45,342 + gifts to three outreach funds 55,217. The campaign amounts include some interest and may include gifts received a year or two earlier. Not counted: 101,255 given to the Bishop's Appeal and 28,244 to other diocesan collections, listed on page 10, and 8,761 collected for the St. Vincent de Paul Society. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 149973,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Tuition/Program Revenue $20,681; Fundraising Revenue (Net) $34,030; Other Revenue (See note 6) $93,807"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "This account includes revenue from Mass stipends, stole fees, Lumen Christi, rental income, investment income, Federal Employee Retention Credit and other revenue."
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 17",
+          "accessed": "2026-12-26",
+          "quote": "Mother's Day Rose Sale/Father's Day Candy Bar Sale $1,455.25"
+        }
+      ],
+      "note": "Other revenue 93,807 + gift card program (SCRIP) 34,030, after costs + religious education and program fees 20,681 + rose and candy sales 1,455. Other revenue covers Mass stipends, fees, rent, investment income and a federal employee retention credit, and isn't split up. It was 32,518 the year before. The 100,780 the parish calls endowment income is a yearly withdrawal from its own endowment, so it isn't counted. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 73547,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Total Support Provided $35,065.79"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "School/camper assistance $24,113.69; Humanitarian aid/resources/dental/celebrations $21,260.83"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Subsidy/Tuition Assistance $415,219; Total St. Mary Catholic Schools Support $672,883"
+        }
+      ],
+      "note": "Missions 45,625 + direct aid 10,922 + local groups 17,000. Support for St. Mary Catholic Schools, 672,883, is not in this figure: the parish's own grade school belongs to that shared school system, and 257,664 of it is upkeep of the parish's school building. If the 415,219 of school subsidy and tuition help counted, this would be 488,766. Also left out: 3,499 from a fund whose page doesn't say what it paid for, and 5,426 of retreats, student care packages, flowers and small items. The parish also collected 8,761 for the St. Vincent de Paul Society; the report doesn't show it paid out. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 45625,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "School/camper assistance $24,113.69; Humanitarian aid/resources/dental/celebrations $21,260.83; Campus water filter project (Rotary)/Well ($4,000.00)"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Philippines Support $2,000.00"
+        }
+      ],
+      "note": "Support for a sister parish abroad 43,625, mostly its schools and aid to families, + support for work in the Philippines 2,000. The first figure is after 4,000 that came back from a water project. Office costs of 705 aren't counted. The parish spent more than the 23,248 it took in for this during the year, using money given earlier. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 10922,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Back-to School/Thanksgiving/Christmas/Easter SCRIP cards $6,975.00; Emergency SCRIP card/one-time assistance $3,665.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Support Provided to SMM Parishioners ($282.49)"
+        }
+      ],
+      "note": "Gift cards for families at back-to-school time, Thanksgiving, Christmas and Easter 6,975 + emergency gift cards and one-time help 3,665 + an emergency fund for parishioners 282. A 500 line for funeral funds isn't counted, because the report doesn't explain it. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "community_programs": {
+      "status": "blocked",
+      "value": null,
+      "blocked_url": "https://www.smmneenah.org/bulletin",
+      "note": "No cost is published in the reports read. The 2025-26 report describes a soup program, a meal-packing event with four other parishes and a food drive, but gives no cost to the parish. It lists 226 for sandwich supplies without saying who got them. Stopped: the parish bulletins sit on parishesonline.com, whose terms allow personal use only and bar using the content to build a database."
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 17000,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "Fox Valley Community Table $4,000.00; Disabled American Veterans $2,000.00; Tri-County Community Dental Clinic $2,000.00; Fox Valley Family Ministry $2,000.00; Leaven $2,000.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16",
+          "accessed": "2026-12-26",
+          "quote": "St. Vincent de Paul (Food Pantry)/St Joseph Food Pantry $2,000.00; Neenah/Menasha Emergency Society $1,000.00; St. Paul's Community Christmas Dinner $1,000.00; VIDA Health Clinic $1,000.00"
+        }
+      ],
+      "note": "Nine lines of 1,000 to 4,000: a community meal program 4,000 + food pantries 2,000 + a dental clinic 2,000 + disabled veterans 2,000 + the aid group LEAVEN 2,000 + a family ministry shared by area parishes 2,000 + an emergency society 1,000 + a community Christmas dinner 1,000 + a health clinic 1,000. A youth retreat group paid 2,238 is left out, because it ran a retreat for the parish's own youth. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 35444,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Diocesan Assessment $35,444"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Diocesan Collections Total $129,499; Bishop's Appeal, $101,255"
+        }
+      ],
+      "note": "The yearly assessment the parish pays the Diocese of Green Bay. Parishioners also gave 129,499 through diocesan collections, which the parish lists apart from its own money: 101,255 to the Bishop's Appeal and 28,244 to eight others, such as retired clergy and world missions. The report doesn't show those as paid by the parish, so they aren't counted here. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026",
+      "minimum": true
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 1746983,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenses $1,663,525; Net Profit (Loss) ($134,459)"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 16 and 17",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenditures $35,446.22; Support Provided to SMM Parishioners ($282.49); Total Expenditures $3,498.77"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenditures $44,329.73"
+        }
+      ],
+      "note": "Parish spending 1,663,426 + three outreach funds 83,557. The parish prints 1,663,525, which is 99 more than its own lines add up to; its net loss and page 14 match the lower figure. The outreach funds are kept outside that statement: none of its lines could hold them. Of the total, 672,883 supports St. Mary Catholic Schools: 415,219 of subsidy and tuition help and 257,664 for the parish's school building. Building projects of at least 67,312 are inside this total. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 593983,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Compensation and Taxes $481,732; Benefits $112,251; Total Personnel Expenses $593,983"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "Personnel Expenses – This account represents all personnel related costs of the parish."
+        }
+      ],
+      "note": "Pay and payroll taxes 481,732 + benefits 112,251, for parish staff. The report calls it all personnel related costs of the parish. School staff aren't in it: St. Mary Catholic Schools is a separate system. It was 603,681 the year before. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 432554,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "Utilities $44,198; Building/Grounds Maintenance and Insurance $158,858"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "St. Mary Catholic Schools Support: Utilities $44,212; Buildings/Grounds Maint and Insurance $185,286"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 22",
+          "accessed": "2026-12-26",
+          "quote": "as well as utility, insurance, cleaning and maintenance costs for the St. Margaret Mary school building"
+        }
+      ],
+      "note": "Church and parish center 203,056 (utilities 44,198 + upkeep and insurance 158,858) + the parish's school building 229,498 (utilities 44,212 + upkeep and insurance 185,286). The school part includes cleaning. Left out: 67,312 counted under Building projects. Some larger jobs may still be inside upkeep. No loan payment is listed. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026"
+    },
+    "production_tech": {
+      "status": "blocked",
+      "value": null,
+      "blocked_url": "https://www.youtube.com/channel/UCAj-dN5uEWfeJQqNZ2V2Xwg",
+      "note": "No price is published in the reports, minutes and web pages read. In May 2025 the finance council put off work on the church sound system to save money, without giving its cost. The church has a hearing loop and a YouTube channel. Stopped: YouTube's terms bar automated readers, and the bulletins sit on parishesonline.com, whose terms bar using the content to build a database."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 67312,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 19",
+          "accessed": "2026-12-26",
+          "quote": "one-by-One Campaign $39,146; Donor Funded Capital Improvements $28,166"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 15",
+          "accessed": "2026-12-26",
+          "quote": "Pledges received $606,529.23; Total withdrawn $313,491"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.smmneenah.org/building---grounds-facility-report",
+          "title": "Building and Grounds, 2026 facility report",
+          "accessed": "2026-12-26",
+          "quote": "Brought up to current standards an aging main gas feed line by having a new line installed."
+        }
+      ],
+      "note": "One-by-One campaign projects 39,146 + gift-funded work on the school building 28,166. A minimum: in 2026 the parish also listed a new gas line, rebuilt entrance steps, new hall windows and other jobs, without prices. Since the campaign began it has paid out 313,491, including parking lot and playground 150,000, hall chairs 62,307, hall renovation 36,600 and security 26,500; that covers about three years, so it isn't this year's figure. By June 30, 2026, 742,975 was pledged, 606,529 received and 36,299 earned on it. Roofs are planned for 2027, estimated at 205,000. No campaign goal for the parish was found. Republishing terms unclear.",
+      "period": "July 1, 2025 to June 30, 2026",
+      "minimum": true
+    },
+    "property_value": {
+      "status": "no_public_source",
+      "value": null,
+      "note": "Wisconsin gives tax-exempt land no assessed value. The state's parcel record for the 4.37 acre church and school campus is blank, and the City of Neenah's assessment search doesn't list it. The parish also owned one house on the 2025 tax roll. Its value isn't used here, because it would leave out the main campus. The parish says its land, buildings, furniture and equipment are valued at 17,221,000 and insured at replacement value. That is an insurance figure, and it hasn't changed since at least June 2024."
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 2,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/ArcGIS/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0/query?where=CONAME%3D%27WINNEBAGO%27%20AND%20ADDNUM%3D%27439%27%20AND%20STREETNAME%3D%27WASHINGTON%27&outFields=OWNERNME1,SITEADRESS,PLACENAME,CNTASSDVALUE,ESTFMKVALUE,AUXCLASS,DEEDACRES,TAXROLLYEAR&returnGeometry=false&f=json",
+          "title": "Wisconsin statewide parcel map, version 12, campus record",
+          "accessed": "2026-12-26",
+          "quote": "ST MARGARET MARY PARISH; 439 WASHINGTON AVENUE; AUXCLASS X4; DEEDACRES 4.37; TAXROLLYEAR 2025"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://services3.arcgis.com/n6uYoouQZW75n5WI/ArcGIS/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0",
+          "title": "Wisconsin statewide parcel map, version 12, start page",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "From the 2025 tax roll. The 4.37 acre campus holds the church, parish center and school. The other parcel is a house. Titles are in the parish's own names, not the diocese's. A search of owners named Margaret Mary around Neenah and Menasha found no others. In May 2025 the parish was planning to sell its rectory and buy another house, so the record may be behind. Republishing terms unclear.",
+      "period": "2025 tax roll"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 3154496,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+          "title": "2025-26 annual report, page 20",
+          "accessed": "2026-12-26",
+          "quote": "Endowment $2,656,216; TOTAL ASSETS $3,154,496"
+        },
+        {
+          "type": "church_website",
+          "url": "https://www.smmneenah.org/smm-endowment-fund",
+          "title": "SMM Endowment Fund",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "note": "Endowment 2,656,216 + one-by-One campaign account 345,882 + investments 74,918 + cash 54,962 + prepaid costs, receivables and gift cards 22,518. This is the parish's own total, which leaves out land, buildings and equipment. The endowment is a trust set up in 1982 only for the parish, run by the pastor and trustees the pastor appoints; the parish lists it among its own assets. Without it, the total is 498,280. Of that, 20,078 is money held for others. Republishing terms unclear.",
+      "period": "June 30, 2026"
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://www.winnebagocountywi.gov/node/97",
+      "note": "Not settled, though nothing points to a loan. The parish's balance sheet shows a line of credit at 0 and no other loan in June of 2023, 2024, 2025 and 2026, and no line of its 2025-26 spending is for loan payments or interest. Its books are on a modified cash basis, which can leave a loan out, and no page says outright that the parish is debt-free. The script needs two clear signs before it says 0. The county charges for loan record searches, so those weren't checked."
+    }
+  },
+  "parent_body": {
+    "name": "Roman Catholic Diocese of Green Bay",
+    "relation": "The parish's diocese. The parish keeps its own books and holds title to its land in its own name. It pays the diocese a yearly assessment and follows its accounting policy."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this parish is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Margaret Mary&state=WI",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Only match is the St. Vincent de Paul Council of Neenah-Menasha, a separate charity."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=St Mary Catholic Schools Neenah&state=WI",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No match for the school system."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.gbdioc.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers. Web searches of the diocese's site found audits of its own companies, but no table of figures by parish."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.gbdioc.org/wp-content/uploads/2026/03/St-Therese-of-the-Little-Flower-Inc-2025.pdf",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Audit of the diocese's service company. No parishes listed."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "https://www.snc.edu/parish/docs/one-by-one-campaign-faq.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "About the diocese-wide one by One campaign: half of what is raised stays in the parishes. No goal by parish."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: Margaret Mary)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch or ECFA, St. Margaret Mary, Neenah, Wisconsin",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.smmneenah.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Says search, AI input and AI training are all allowed. No terms page or reuse rules on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.smmneenah.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Church address 620 Division St, office 439 Washington Ave, Neenah, confirmed."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://irp.cdn-website.com/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The parish's file host answers access denied for this file, while the PDFs open freely. No rules to read (house rule 3)."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://irp.cdn-website.com/b1047010/files/uploaded/Annual+report+2025-2026+Final.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "23 pages, linked from the parish's site. Pages 9, 10 and 13 to 22 read by eye, the rest as text. Not audited."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://uploads.weconnect.com/mce/775ea0a75e300e34f175504dbe9b24e5b0da74ac/Annual%20report%202023-2024%20FINAL%20COPY.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2023-24 report, still linked from the parish's site. Pages 13 and 21 read by eye, the rest as text. The host shows no robots file."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "Web search: St. Margaret Mary Parish Neenah annual report 2024-2025",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The 2024-25 report isn't linked or found. Its main figures are printed beside 2025-26."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://uploads.weconnect.com/mce/775ea0a75e300e34f175504dbe9b24e5b0da74ac/FC%20May%202025%20Meeting%20Minutes.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Finance council minutes, May 15, 2025, the only ones posted. Pages 1 to 3 read by eye. Church sound system put off; plan to sell the rectory and buy another. No loan mentioned."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.smmneenah.org/building---grounds-facility-report",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Building jobs done in 2026. No prices."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://irp.cdn-website.com/b1047010/files/uploaded/Parish+Handbook.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Revised April 2026, read as text. The school is a member of St. Mary Catholic Schools. No equipment or debt."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.smmneenah.org/smm-endowment-fund",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The endowment is an irrevocable trust from 1982 for the parish."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://www.smmneenah.org/handicap-access-baby-care",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "A hearing loop is installed. No price."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://parishesonline.com/terms-conditions",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the bulletins' host allows only personal use and says you may not use the content to construct any kind of database. Bulletins not opened."
+    },
+    {
+      "source_type": "other",
+      "query": "https://www.youtube.com/channel/UCAj-dN5uEWfeJQqNZ2V2Xwg",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: YouTube's terms bar automated access. Not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://services3.arcgis.com/n6uYoouQZW75n5WI/ArcGIS/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0/query?where=CONAME%3D%27WINNEBAGO%27%20AND%20ADDNUM%3D%27439%27%20AND%20STREETNAME%3D%27WASHINGTON%27&outFields=OWNERNME1,SITEADRESS,PLACENAME,CNTASSDVALUE,ESTFMKVALUE,AUXCLASS,DEEDACRES,TAXROLLYEAR&returnGeometry=false&f=json",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "State parcel data, 2025 roll. Campus exempt, no value. No robots file or reuse terms seen; the download page has an accuracy disclaimer and says the data is free of charge."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://services3.arcgis.com/n6uYoouQZW75n5WI/ArcGIS/rest/services/Wisconsin_Statewide_Parcels_DB/FeatureServer/0 (owner contains MARGARET M, Neenah and Menasha area)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Two parcels belong to the parish: the campus and one house. Others in the list are people and were left out."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www4.ci.neenah.wi.us/prod/PropertyInfoSelect.php",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "City of Neenah assessment search by address. The campus isn't listed: exempt land has no entry. The city's terms allow noncommercial, personal or educational use only; no figure is taken from it."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://www.winnebagocountywi.gov/node/97",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: loan and deed searches cost 6.95 each through Tapestry and need a card. Not searched."
+    },
+    {
+      "source_type": "building_permit",
+      "query": "https://evolvepublic.neenahwi.gov/ (Permit Search, address: 620 Division; 439 Washington)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open without an account. 19 permits at 620 Division, one of them a phone company's; none at 439 Washington. Job values not looked up."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: St. Margaret Mary Church Neenah livestream, camera or sound system",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No installer or story about this church."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: St. Margaret Mary Neenah parish building, donation, campaign, lawsuit, loan, 2025 and 2026",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nothing about this parish's money or property beyond its own report."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://www.youtube.com/channel/UCAj-dN5uEWfeJQqNZ2V2Xwg",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Open a recent Mass or event video. Count the camera angles, screens, projectors, speakers and stage lights you can see.",
+      "write_down": "The count of each, and the date of the video",
+      "why": "Person only: YouTube bars automated access.",
+      "minutes": 10
+    },
+    {
+      "field": "community_programs",
+      "url": "https://www.smmneenah.org/bulletin",
+      "finds": "What the parish spends on free programs, and any sound system price",
+      "steps": "Open the newest bulletins. Look for the cost of the soup program or meal events, and for any price for a new sound system.",
+      "write_down": "Each amount, what it paid for, and the bulletin's date",
+      "why": "Person only: the bulletin site's terms allow personal use and bar building a database from it.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 14 of 18 figures found, nearly all from the parish's own 2025-26 annual report. Its outreach funds and campaign account were added to its main statement. Empty: community programs, stage and camera gear, and property value, which Wisconsin doesn't set for exempt land. Debt is open."
+    }
+  ],
+  "last_updated": "2026-12-26",
+  "building_permits": {
+    "sources": [
+      {
+        "type": "building_permit",
+        "url": "https://evolvepublic.neenahwi.gov/",
+        "title": "City of Neenah permit search, 620 Division",
+        "accessed": "2026-12-26"
+      }
+    ],
+    "note": "18 permits, 1988 to 2026. For finished jobs the city shows one date beside the word Completed and doesn't say if it is the issue date. Job values weren't looked up. A phone company's permit is left out. The city allows noncommercial use of its site's content and asks for written permission for other uses.",
+    "items": [
+      {
+        "address": "620 Division St",
+        "permit": "202602046",
+        "work": "Replace west exit stair and hand rails",
+        "issued": "2026-12-01"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "202501734",
+        "work": "Replace water heater in school (listed as completed, 11/19/2025)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "202401152",
+        "work": "Replace concrete driveway apron (listed as completed, 7/31/2024)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "HE-HE002287",
+        "work": "Replace 2 boilers in the parish center (listed as completed, 8/21/2015)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-PL001926",
+        "work": "Replace water heater in the parish center (listed as completed, 3/18/2013)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-PL001907",
+        "work": "Add backflow preventer to boiler feed (listed as completed, 2/11/2013)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-PL001335",
+        "work": "Replace restroom water piping and 24 plumbing fixtures (listed as completed, 6/14/2011)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "BU-19261",
+        "work": "Chain link fence, swing gates and dumpster fence (listed as completed, 8/23/2006)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "BU-14032",
+        "work": "Take down west and north sections of church for new addition (listed as completed, 7/1/2002)",
+        "main": true
+      },
+      {
+        "address": "620 Division St",
+        "permit": "BU-13962",
+        "work": "12,900 sq ft addition to west side of church, remodel 14,000 sq ft (listed as completed, 6/3/2002)",
+        "main": true
+      },
+      {
+        "address": "620 Division St",
+        "permit": "EL-7463",
+        "work": "Wiring for church addition (listed as completed, 7/15/2002)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-7952",
+        "work": "38 new plumbing fixtures (listed as completed, 6/24/2002)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "HE-7261",
+        "work": "Heating and air conditioning for addition (listed as completed, 6/19/2002)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-7559",
+        "work": "Replace grease interceptor (listed as completed, 4/24/2001)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-5083",
+        "work": "Replace 2 toilets and a sink (listed as completed, 8/31/1994)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "BU-9122",
+        "work": "Remodel lower level bathrooms for handicap access (listed as completed, 3/5/1994)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "BU-7645",
+        "work": "Ground sign along Washington Avenue (listed as completed, 7/26/1991)"
+      },
+      {
+        "address": "620 Division St",
+        "permit": "PL-2943",
+        "work": "Replace water heater (listed as completed, 12/6/1988)"
+      }
+    ]
+  }
+}

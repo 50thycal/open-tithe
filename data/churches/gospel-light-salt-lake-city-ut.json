@@ -1,0 +1,546 @@
+{
+  "schema_version": "1.0",
+  "slug": "gospel-light-salt-lake-city-ut",
+  "church": {
+    "name": "Gospel Light Church",
+    "legal_name": "First Southern Baptist Church",
+    "denomination": "Southern Baptist Convention (Utah-Idaho Southern Baptist Convention)",
+    "street_address": "1175 W 600 N, Salt Lake City, UT 84116",
+    "city": "Salt Lake City",
+    "region": "UT",
+    "country": "US",
+    "location": {
+      "lat": 40.78232,
+      "lng": -111.924686
+    },
+    "website": "https://id21216.securedata.net/fsbcsl/menu-home.html",
+    "files_form_990": "unknown"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 366173,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 8",
+          "accessed": "2026-12-26",
+          "quote": "BUDGET INCOME $314,280.21; OFF-BUDGET INCOME $51,893.10; Total Income $366,173.31",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's own total: gifts 324,860 + other income 41,313. It includes 32,911 paid in by three partner churches that share the building (Iglesia Bautista Roca de los Siglos, Southern Chin Christian Church and Divine Grace Urdu Church), since the church keeps one set of books for all four. Gospel Light alone took in 333,262. Income less spending matches the fall in its bank and investment accounts to the cent. The same report's month-by-month table adds up to 490 less. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 324860,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 1",
+          "accessed": "2026-12-26",
+          "quote": "Undesignated Offering, YTD $271,026.13; Designated Offering, YTD $34,851.88; Off-Budget Offering, YTD $18,982.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Gifts to Gospel Light only: general offerings 271,026 + gifts for set purposes 34,852 + gifts for the parking lot and major repairs 18,982. Money from the three partner churches is in Other income. A month-by-month table in the same set of reports shows general offerings of 272,392, which is 1,366 more; the income statement's figure is used here. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 41313,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 8",
+          "accessed": "2026-12-26",
+          "quote": "Interest and Dividends $8,402.20; Iglesia Bautista Roca de los Siglos $18,000.00; Southern Chin Christian Church $7,806.10; Divine Grace Urdu Church $7,105.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Paid in by the three partner churches 32,911 + interest and dividends 8,402. The partner churches' money went to their share of building costs (17,745), mission and aid gifts passed on for them (16,105) and small items. No investment gains are listed. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 29904,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "MISSIONS $71,145.53 (Gospel Light Church budget)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 5 to 7",
+          "accessed": "2026-12-26",
+          "quote": "MISSIONS: Iglesia Bautista Roca de los Siglos $7,200.00; Southern Chin Christian Church $3,800.00; Divine Grace Urdu Church $5,105.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Missions spending across all the church's books, 87,251, less 54,479 sent to Southern Baptist bodies and 2,868 for an outreach line called Informing, which the church doesn't explain. Made up of missions 19,476, a jail ministry 5,788, direct aid 2,349, park events 2,062 and new outreach 228. It includes 6,105 given through these books by the partner churches; Gospel Light alone gave 23,799. Before taking anything out, Gospel Light's own missions total is 71,146. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 19476,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "Church Planting Missionary $1,500.00; Evangelism & Outreach - Plant Camp $2,130.20; GLC Mission Trips $1,616.20",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 7",
+          "accessed": "2026-12-26",
+          "quote": "Mission Pass-Through $5,105.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Support for missionaries 10,625 + mission money passed on for a partner church 5,105 (the report doesn't say to whom) + a summer mission week, Plant Camp, 2,130 + the church's own mission trips 1,616. The support includes 3,600 for a missionary of the Southern Baptist North American Mission Board; national offerings to that board are in Sent to denomination. Part of the trip money was given for that purpose. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 2349,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 2 (account summaries)",
+          "accessed": "2026-12-26",
+          "quote": "Msn008 Benevolence: Debits $2,349.39",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "Benevolence $1,349.39 (Gospel Light Church budget)",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Help for people in need. Gospel Light 1,349 + two partner churches 1,000. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 2062,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "Evangelism & Outreach - Church in the Park $2,061.62",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Church in the Park, which its 2026 budget describes as two park events. The church lists it as evangelism and outreach and doesn't say outright that it is free. Volunteer time isn't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 5788,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "Good News Global, Jail Chaplain $5,788.48",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "To Good News Global, for a chaplain at the county jail. 1,588 of it was given by members for that purpose. It could also be counted as missions. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 54479,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 2 (account summaries)",
+          "accessed": "2026-12-26",
+          "quote": "UISBC / SBC Cooperative Program $10,800.00; Salt Lake Baptist Association $9,780.00; Global Hunger Relief $5,000.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 2 (account summaries)",
+          "accessed": "2026-12-26",
+          "quote": "Utah-Idaho State Mission Offering $9,200.00; North American Missions (Annie Armstrong Easter Offering) $4,944.00; International Missions (Lottie Moon Christmas Offering) $14,754.75",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Southern Baptist bodies: international missions offering 14,755, state and national Cooperative Program 10,800, Salt Lake Baptist Association 9,780, state missions offering 9,200, Global Hunger Relief 5,000, North American missions offering 4,944. 10,000 of it (5,000 state, 5,000 international) came from two partner churches; Gospel Light's own part is 44,479. Global Hunger Relief is a joint program of Southern Baptist agencies, so it is counted here. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 670001,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 8",
+          "accessed": "2026-12-26",
+          "quote": "BUDGET EXPENSES $280,846.93; OFF-BUDGET EXPENSES $389,153.77; Total Expenses $670,000.70",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's own total. 354,588 of it was one-time building work, mostly a new parking lot paid from money saved in earlier years. Without that work it is 315,413. It includes 34,566 spent for the three partner churches, half of it their share of building costs. Gospel Light alone spent 635,434, or 280,847 without the building work. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 137600,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1",
+          "accessed": "2026-12-26",
+          "quote": "PERSONNEL $139,000.29; Pulpit Supply $1,400.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's personnel total, 139,000, less 1,400 for guest preachers. It covers pastor and staff pay and a line called church employment expenses, which the church doesn't explain. Outside supporters also paid part of the church's pastoral costs directly; that money isn't in these books. The partner churches' staff aren't included. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 54904,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 3",
+          "accessed": "2026-12-26",
+          "quote": "FACILITIES: Total Spent $54,904.27; Utilities $13,172.60; Repair and Maintenance - General $12,253.05; Insurance $8,790.00; Janitor Supplies and Services $6,743.84",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The whole cost of running the building, shared by four churches. Gospel Light's share was 37,160; the partner churches paid 17,745. It includes 5,078 of new technology equipment, 1,719 of other equipment and 5,378 of planned repairs. The parking lot and children's space are in Building projects. No loan payments are listed. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 11163,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "November 2026 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Video and Audio Equipment $11,163.17",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Video and Audio Equipment $2,400.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "What the church's balance sheet gives as the value of its video and audio equipment on November 30, 2026. It was 2,400 at the end of 2025. The church spent about 10,144 on technology from January to November 2026, but doesn't list what it bought. The report doesn't say how the value is worked out, and the gear could cost more to replace. Musical instruments and computers are listed separately. Republishing terms unclear.",
+      "period": "November 30, 2026"
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 354588,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 4",
+          "accessed": "2026-12-26",
+          "quote": "Parking Lot $345,945.51; Children's Space Renovation $8,642.05; Total $354,587.56",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "A new parking lot 345,946 and a renovated children's space 8,642, paid mostly from money saved before 2025. The parking lot budget was 335,000. Members gave 14,426 for it during 2025. From January to November 2026 the church spent about 42,000 more on a church-owned house and the children's space, not counted here. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "self_reported",
+      "value": 1558600,
+      "year": 2026,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "November 2026 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Land – Property $1,558,600.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "What the church's own balance sheet gives for its land and buildings on November 30, 2026: the church with its parking, and one church-owned house. It doesn't say how the value was worked out. The house's details are left out for privacy. Republishing terms unclear.",
+      "period": "November 30, 2026"
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "blocked_url": "https://apps.saltlakecounty.gov/assessor/new/query.cfm",
+      "note": "Left out: Salt Lake County's records show it, but its site asks for written permission before commercial reuse and doesn't mention free sites like this one. The church's own reports mention its church building, its parking lot and one house."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 128094,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Accounts Total: $16,556.28; Investments Total: $111,537.26",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "Bank accounts 16,556 + an investment account 111,537. It includes 6,559 held for the three partner churches. The balance was 431,921 a year earlier; most of the difference paid for the parking lot. On November 30, 2026 it was 139,403. Not included: furnishings and equipment 14,362 and computers 114. The church's total assets, with land and buildings, are 1,644,270. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "title": "2025 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Short Term Debt $0.00; Long Term Debt $0.00; Total Liabilities: $0.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_website",
+          "title": "Family meeting minutes, June 28, 2026, page 2",
+          "accessed": "2026-12-26",
+          "quote": "the ministry home is completely paid off",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        },
+        {
+          "type": "church_annual_report",
+          "title": "November 2026 detailed financial report, part 1, page 10",
+          "accessed": "2026-12-26",
+          "quote": "Short Term Debt $0.00; Long Term Debt $0.00; Total Liabilities: $0.00",
+          "no_link": "The file shows private people's details. The church posts it on its own website."
+        }
+      ],
+      "note": "The church's balance sheets show no short-term or long-term debt on December 31, 2025 and November 30, 2026. Its minutes say its house is paid off, and no loan payments appear in its 2025 spending. County loan records weren't searched, because the site asks visitors to agree to terms. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    }
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=First+Southern+Baptist+Church&state=UT",
+      "result": "not_applicable",
+      "date": "2026-12-26",
+      "note": "Eight matches in other Utah towns. None is in Salt Lake City."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Gospel+Light&state=UT",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No matches."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: Gospel Light)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: Gospel Light Church Salt Lake City, ECFA, MinistryWatch",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "Web search: Utah-Idaho Southern Baptist Convention, giving or statistics by church",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No list by church came up. The church's own report gives what it sent."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://id21216.securedata.net/robots.txt",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "The file host has no robots file, so no rule to read."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://id21216.securedata.net/fsbcsl/menu-documents.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Confirms the address, 1175 West 600 North, and the legal name First Southern Baptist Church. It was called Cornerstone Church from 2013 to 2024."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://id21216.securedata.net/fsbcsl/menu-meetings.html",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Public list of minutes and financial reports, June 2025 to December 2026. Nothing on it says private or members only. No reuse terms."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 detailed financial report, part 1",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "All ten pages read by eye. Income less spending matches the change in its accounts."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 detailed financial report, part 2",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Page 2 read by eye, the rest as text. Its lines add the partner churches' gifts to Gospel Light's."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "2025 year-end financial slides",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Year-end slides, read as text. Same totals."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "November 2026 detailed financial report, part 1",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "January to November 2026. Page 10, the balance sheet, read by eye. A part year, so used only for the equipment value and as a second check on debt and property."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "November 2026 detailed financial report, part 2",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. 2026 spending on the church-owned house and children's space."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "2026 proposed budget, slides",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. What some spending lines cover, and each church's share of building costs."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "2026 proposed budget",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. Says outside supporters pay part of the church's pastoral costs."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "2027 proposed budget",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. No debt line."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "2027 proposed budget, slides",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. 2027 budget 366,596."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Family meeting minutes, June 28, 2026",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Pages 1 and 2 read by eye. The church-owned house is paid off."
+    },
+    {
+      "source_type": "church_website",
+      "query": "Family meeting minutes of June, September and December 2025, and March and September 2026",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text for church finances only. No loan mentioned."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://apps.saltlakecounty.gov/assessor/new/query.cfm",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Not used: the copyright page asks for written permission before commercial reuse and doesn't mention free sites. No figure is taken from it."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://apps.saltlakecounty.gov/data-services/DataServicesAccess/PublicSearch.aspx",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the page asks visitors to agree to its terms of service."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: Gospel Light Church Salt Lake City, building, donation, grant, parking lot",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No news about its money. One Baptist Press story came up, but that site's robots file closes it to automated readers."
+    },
+    {
+      "source_type": "other",
+      "query": "https://thebaptistpaper.org/plant-for-the-gospel-grace-hope-and-peace-grow-in-utah/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Describes Plant Camp, a summer week of outreach run by a group of Utah churches. Doesn't name this church."
+    },
+    {
+      "source_type": "other",
+      "query": "https://erlc.com/resource/global-hunger-relief-and-the-fight-to-alleviate-hunger/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Global Hunger Relief is a joint program of Southern Baptist bodies."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (1175 W 600 N, Salt Lake City, UT 84116)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 17 of 18 figures found. Most come from the church's own 2025 year-end report, which also holds money for three partner churches that share its building; each note says what is covered. Property value is from the church's own balance sheet. The equipment value is from November 2026."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

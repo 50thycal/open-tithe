@@ -1,0 +1,614 @@
+{
+  "schema_version": "1.0",
+  "slug": "church-of-the-palms-sun-city-az",
+  "church": {
+    "name": "The Church of the Palms, UCC",
+    "legal_name": "Church of the Palms United Church of Christ",
+    "denomination": "United Church of Christ (Southwest Conference)",
+    "street_address": "14808 N Boswell Blvd, Sun City, AZ 85351",
+    "city": "Sun City",
+    "region": "AZ",
+    "country": "US",
+    "location": {
+      "lat": 33.618989,
+      "lng": -112.274459
+    },
+    "website": "https://thepalms.org/",
+    "ein": "23-7146909",
+    "files_form_990": "no"
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 465641,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Total Income 392,686; Endowment Fund Earnings 31,794; Transfer to Reserve Fund 6,800"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Special funds: Total: Income $176,362"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 7",
+          "accessed": "2026-12-26",
+          "quote": "We take a 5% draw from Endowments and Pastoral Care every July"
+        }
+      ],
+      "note": "General fund 360,892 + special funds 104,749. The church prints 392,686 and 176,362. Left out: 31,794 drawn from its endowment, 6,800 moved into its reserve, 19,688 of cell tower rent that would count twice, and 32,125 put in the audio visual fund, which looks like a gift the church already held in January 2025: checking fell by about that much. Also left out, in case they were moves between funds: 10,000 for a new shower trailer and 3,000 for a truck. Of the total, 61,874 came into special funds the report doesn't label as gifts, sales or fees. The endowment's dividends aren't given, so this is a minimum. Paper gains on investments, 75,953, are left out. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 367211,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Offerings 323,872; Loose Plate 8,659; Blessing Gifts 22,605"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Memorial and Gift $2,625; Neighbors in Need $1,175; One Great Hour of Sharing $4,623; Disaster Funds $3,652"
+        }
+      ],
+      "note": "Offerings 323,872 + loose plate 8,659 + Blessing Gifts 22,605 + special offerings 9,450 (two national church offerings 5,798 and disaster relief 3,652) + memorial gifts 2,625. Other special funds, such as the shower trailer, also take in gifts, but the report doesn't say how much. The church lists 5,996 of bequests in 2025 without saying which fund got it, so it isn't added here. Donated goods aren't counted. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 36556,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Cell Phone Towers: Income $30,800"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Interest 5,259; Rental Income 497"
+        },
+        {
+          "type": "propublica",
+          "url": "https://projects.propublica.org/nonprofits/organizations/237146909/202642879339300729/full",
+          "title": "Form 990-T for 2025, Schedule A, cell phone tower rent",
+          "accessed": "2026-12-26",
+          "quote": "Cell Phone Tower Rent; Rent income (Part IV) 30,907"
+        }
+      ],
+      "note": "Cell tower rent 30,800 + interest 5,259 + building use 497. The church's 2025 tax return for this rent (Form 990-T) shows 30,907 before tax and 5,906 of federal tax on it. Left out: a 3,000 grant for its social justice work, because the report doesn't show which fund took it in, and any endowment dividends, which aren't given. A 31,794 draw from the endowment is the church's own savings, so it isn't income. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 36162,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33",
+          "accessed": "2026-12-26",
+          "quote": "Summary of All Giving to Others for 2024"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Shower Trailer: Disbursements $20,770; I HELP $2,129; Mission and Outreach $22,066"
+        },
+        {
+          "type": "church_website",
+          "url": "https://thepalms.org/wp-content/uploads/2026/02/3.-March-2026-Palm-Leaf-REVISED-.pdf",
+          "title": "The Palm Leaf, March 2026, page 2, annual meeting minutes",
+          "accessed": "2026-12-26",
+          "quote": "estimated a $20k value of non-monetary donations contributed by the Church"
+        }
+      ],
+      "note": "Causes beyond the area 9,352 + local groups 12,911 + a gift to one family 1,000 + the church's own free programs 12,899. The page is headed 2024, but it is 2025's: three amounts match the 2025 special funds and the denomination's share matches the 2025 general fund. Money sent to the United Church of Christ is kept apart. Not counted: a pastor's fund (2,605) and a Thanksgiving dinner fund (2,848), because the report doesn't say who they helped, and donated goods, which the church puts at about 20,000. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "missions_giving": {
+      "status": "self_reported",
+      "value": 9352,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33",
+          "accessed": "2026-12-26",
+          "quote": "Medical Relief Debt $2,200.00; CA Wildfire Relief $3,652.00; Friends of Tent of Nations $2,000.00; Disaster in Globe $500.00; Humane Borders $1,000.00"
+        }
+      ],
+      "note": "What the church lists as beyond its local area, less its denomination's share: California wildfire relief 3,652 + paying off medical debt 2,200 + a farm and peace center in the West Bank 2,000 + desert water stations 1,000 + disaster relief in Globe, Arizona 500. The report doesn't say which group passed on the wildfire money. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 1000,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33, Closer to Home",
+          "accessed": "2026-12-26",
+          "quote": "Love Offering ... $1,000.00"
+        }
+      ],
+      "note": "One gift to a family. Help also goes out through the shower trailer, counted under Community programs. The pastor's fund paid out 2,605, but the report doesn't say what for, so this is a minimum. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 12899,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Shower Trailer: Disbursements $20,770; Shower Trailer Replacement: Income $10,000; I HELP: Disbursements $2,129"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "Provided over 1,000 showers plus haircuts, water, soup, lunches, toiletries."
+        }
+      ],
+      "note": "Free showers for homeless people 10,770 + I-HELP overnight shelter 2,129, which ended in March 2025. The shower trailer fund paid out 20,770, but 10,000 went into a separate fund for a new trailer the same year. The report doesn't say where that came from, so 10,000 is left out here in case it is the same money. The trailer gave more than 1,000 showers in 2025. Truck costs and volunteer time aren't counted. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "self_reported",
+      "value": 12911,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33, Closer to Home",
+          "accessed": "2026-12-26",
+          "quote": "Dysart Community Center $3,175.00; HART Pantry $2,000.00; Solutions Church $1,210.00; New Life Crisis Center $1,100.00"
+        }
+      ],
+      "note": "13 local groups. The largest: a community center 3,175, a food pantry for teens 2,000, another church 1,210, and 1,100 each to a crisis shelter, a family resource center, a rehab home and a sheriff's volunteer group. The rest are 550 or less. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "denominational_giving": {
+      "status": "self_reported",
+      "value": 14468,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33",
+          "accessed": "2026-12-26",
+          "quote": "Our Wider Church Ministries – UCC $2,393.00; Per Capita Assessment $2,370.00; New Church Start-up $237.00; Neighbors in Need $1175.00; One Great Hour of Sharing $4623.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 33",
+          "accessed": "2026-12-26",
+          "quote": "Veterans of the Cross $1,170.00; Global Ministries $1,000.00; Gaza Middle East Support $1,000.00; Strengthen the Church $500.00"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 18",
+          "accessed": "2026-12-26",
+          "quote": "the UCC's Urgent Appeal for the people of Gaza, Israel and the West Bank"
+        }
+      ],
+      "note": "To the United Church of Christ: regional and national support 5,000 + four national offerings 7,468 + its overseas mission arm 1,000 + its appeal for Gaza, Israel and the West Bank 1,000. The church lists all of this inside its own giving to others; here it is kept apart. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 515115,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Total Expense 385,868"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Special funds: Total: Disbursements $174,296; Cell Phone Towers $30,800; RaiseRight $1,249"
+        }
+      ],
+      "note": "General fund 385,868 + special funds 129,247. The church prints 385,868 and 174,296. Left out of special funds: 30,800 of cell tower rent passed on (19,688 to the building reserve; the report doesn't explain the other 11,112, though tax is due on this rent), 1,249 from an account that was closed, and, in case they were moves between funds, 10,000 for a new shower trailer and 3,000 for a truck. Building projects of 41,047 are inside this total; without them it is 474,068. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 267840,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Staff Salaries & Housing 230,173; Staff Health & Life Ins. 13,302; Staff Annuities 17,653; Staff Other Expense 6,712; Sub-Total Staff Expense 283,067"
+        }
+      ],
+      "note": "Pay and housing 230,173 + pensions 17,653 + health and life insurance 13,302 + other staff costs 6,712, which the church describes as workers' compensation and taxes. The church's own staff total is 283,067. It also counts car allowances 11,700, payroll service 1,837 and training 1,690, left out here. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 52960,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Board of Trustees 52,960; budget 64,185; unspent 11,225"
+        }
+      ],
+      "note": "The trustees' budget: supplies and repairs, landscaping, building insurance, utilities, air conditioning service and cleaning. It came in 11,225 under plan. No loan payment is listed. Bigger jobs paid from the building reserve are under Building projects. Bus and truck costs (4,576) aren't included. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "production_tech": {
+      "status": "self_reported",
+      "value": 7843,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Audio Visual Fund: Balance 01/01/25 ($24,056); Income $32,125; Disbursements $7,843"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 13",
+          "accessed": "2026-12-26",
+          "quote": "A new sound system with Overhead Projector were installed in King Hall."
+        }
+      ],
+      "note": "What the audio visual fund paid out in 2025, not the value of everything the church has. In 2025 it put in a new sound system and projector in its hall and a new camera in the sanctuary. The full cost is probably higher: the fund was already 24,056 overspent on January 1, 2025, and the report doesn't say on what. Republishing terms unclear.",
+      "period": "Calendar year 2025",
+      "minimum": true
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 41047,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 32",
+          "accessed": "2026-12-26",
+          "quote": "Building Reserve: Disbursements $41,047"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 28",
+          "accessed": "2026-12-26",
+          "quote": "Building Projects Accomplished in 2025: Recoated our flat roofs. The Chiller was repaired, and a maintenance plan was purchased."
+        }
+      ],
+      "note": "Paid from the building reserve, which the church uses for big projects. The report gives no price for each job. Work listed for 2025 includes recoating the flat roofs, painting and repairing the outside trim, repairing the cooling system, updating security cameras and removing a large tree. Some smaller jobs may have come from the regular upkeep budget. The chapel was also renovated, with no cost given. Republishing terms unclear.",
+      "period": "Calendar year 2025"
+    },
+    "property_value": {
+      "status": "blocked",
+      "blocked_url": "https://mcassessor.maricopa.gov/",
+      "note": "Left out: the county asks for written permission before its property data is used outside, and its assessor's own page shows a human check. A person can read that page."
+    },
+    "property_parcels": {
+      "status": "blocked",
+      "blocked_url": "https://mcassessor.maricopa.gov/",
+      "note": "Left out for the same reason: the county asks for written permission before its property data is used outside."
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 960510,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 31",
+          "accessed": "2026-12-26",
+          "quote": "Total All General Fund and Special Purpose as of December 31, 2025: 960,510"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+          "title": "2025 annual report, page 7",
+          "accessed": "2026-12-26",
+          "quote": "We have a total of $951,598 in the bank."
+        }
+      ],
+      "note": "Investments 650,139 (endowment 629,474 and an education fund 20,665) + special funds 266,262 + checking 44,009 + petty cash 100. The year before it was 951,598. The bus, truck and shower trailer aren't in it, and neither are the land and buildings. Republishing terms unclear.",
+      "period": "December 31, 2025"
+    },
+    "debt_total": {
+      "status": "blocked",
+      "blocked_url": "https://recorder.maricopa.gov/recording/document-search.html",
+      "note": "Not settled, though nothing points to a loan. The 2025 report and the 2026 to 2028 budgets list no loan payment. But no page says the church is debt-free, and its accounts list only what it has, not what it owes. This script needs two signs before it says 0. The county's loan records could settle it: the recorder's older site closes its document search to automated readers, so the newer search was left to a person. A 45,000 line of credit for the shower trailer in 2019 came from the church's own bequest money, so it wasn't a bank loan."
+    }
+  },
+  "campaigns": [
+    {
+      "name": "Piano Replacement Fund",
+      "goal": 5000,
+      "period": "From May 2026",
+      "raised": {
+        "status": "no_public_source",
+        "note": "The church said in September 2026 that the new piano was fully paid for, but gave no amount. It promised to match gifts from its own reserve, for 10,000 in all."
+      },
+      "sources": [
+        {
+          "type": "church_website",
+          "url": "https://thepalms.org/wp-content/uploads/2026/04/5.-May-2026-Palm-Leaf.pdf",
+          "title": "The Palm Leaf, May 2026, page 1",
+          "accessed": "2026-12-26",
+          "quote": "Our Goal is $5,000 given thus, paired with the matching funds equals $10,000 total."
+        },
+        {
+          "type": "church_website",
+          "url": "https://thepalms.org/together-we-have-accomplished-and-experienced-so-much/",
+          "title": "Post of September 17, 2026",
+          "accessed": "2026-12-26",
+          "quote": "we fully funded and welcomed our new grand piano"
+        }
+      ]
+    }
+  ],
+  "parent_body": {
+    "name": "United Church of Christ, Southwest Conference",
+    "relation": "The church's denomination and its regional body. The congregation governs itself, keeps its own books, and its land is in its own name. Its assets would pass to the conference only if it closed."
+  },
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers. No terms page or copyright notice seen on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Name, Sun City and 14808 N Boswell Blvd confirmed. Other churches share this name, including one in Florida; none of their figures were used."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Church+of+the+Palms&state=AZ",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "One match: Church of the Palms United Church of Christ, Sun City, EIN 23-7146909."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/237146909",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No Form 990: churches don't have to file one. Form 990-T, for side income, every year from 2008 to 2025."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://projects.propublica.org/nonprofits/organizations/237146909/202642879339300729/full",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2025 Form 990-T and its Schedule A. Cell tower rent 30,907, federal tax 5,906. Same name and street address."
+    },
+    {
+      "source_type": "denomination_report",
+      "query": "United Church of Christ yearly statistics (ucc.org)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: its robots file names Claude's reader, as the sources list says. Not opened. The church's own report gives what it sent."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-search/ (name contains: Palms)",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No members found."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch or ECFA, Church of the Palms, Sun City",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://thepalms.org/wp-content/uploads/2026/10/2025-Annual-Report-FINAL.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "39 pages. Pages 3 to 8, 11, 13, 17, 18, 27 to 29 and 31 to 35 read by eye; the rest as text. The money tables on 31 and 33 to 35 are pictures. No outside audit is mentioned."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/news/the-palm-leaf-newsletter/ (all 12 newsletters of 2026)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text; March pages 2 and 10 and May page 1 by eye. Annual meeting minutes, shower trailer history and a piano fund. No monthly accounts."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/ (site search: annual report, shower trailer fund, debt, mortgage)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "No earlier annual report posted. Nothing about a church loan. A February 2024 post says a new bus was bought and paid for."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/shower-trailer/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "The trailer was paid for from a bequest. The city of Surprise hires the church to bring it; no payment is given."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://thepalms.org/wp-content/uploads/2026/11/Constitution-and-ByLaws-11_10_26.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Read as text. A mortgage needs the congregation's vote. If the church closed, its assets would go to its regional conference."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://us13.campaign-archive.com/ (older mailings, linked from the newsletter page)",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: listed as closed to automated readers. Not opened."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://mcassessor.maricopa.gov/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: the site shows a human check, even for its robots file. Left alone."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "Maricopa County parcel data, on the county's map service",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Not used: its notes say it is for public use, but ask for written permission before outside use, and bar resale. No figure is taken from it."
+    },
+    {
+      "source_type": "other",
+      "query": "https://azwatermaps.azwater.gov/arcgis/rest/services/General/Parcels/MapServer/7",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Not used: a state copy of the county's parcels. Its disclaimer asks people not to pass the data on."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://treasurer.maricopa.gov/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: names Claude's reader as a training crawler (house rule 1). Not opened."
+    },
+    {
+      "source_type": "county_recorder",
+      "query": "https://legacy.recorder.maricopa.gov/robots.txt",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Stopped: \"Disallow: /recdocdata/\", its document search. The newer site posts no robots file, but it holds the same records, so it was left to a person."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: Church of the Palms, Sun City, donation, loan, building, solar, lawsuit",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Two Daily Independent stories on its services and an open day. The one opened gives no money figures."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/ (14808 N Boswell Blvd, Sun City, AZ 85351)",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Exact match for the map point."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "debt_total",
+      "url": "https://recorder.maricopa.gov/recording/document-search.html",
+      "finds": "Whether the church has a loan on its building",
+      "steps": "Search by name. Type CHURCH OF THE PALMS, then CHURCH OF PALMS. Look for deeds of trust and their releases. Check that the papers name Sun City or 14808 N Boswell Blvd.",
+      "write_down": "Each deed of trust: date, lender and amount, and the date of any release. If there are none, write that.",
+      "why": "Person only: the county closes its document search to automated readers.",
+      "minutes": 10
+    },
+    {
+      "field": "property_value",
+      "url": "https://mcassessor.maricopa.gov/",
+      "finds": "The county's value, straight from the assessor's own page",
+      "steps": "Read the site's terms first. If they ask for permission before its values are repeated, stop and write that. If not, search 14808 N Boswell Blvd and find the valuation table.",
+      "write_down": "Full cash value and its tax year",
+      "why": "Person only: the site shows a human check.",
+      "minutes": 3
+    },
+    {
+      "field": "production_tech",
+      "url": "https://thepalms.org/worship-with-the-palms/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Watch a recent Sunday service from this page, or visit. Count cameras, screens, projectors, speakers and stage lights.",
+      "write_down": "The count of each and the date",
+      "why": "Person only: the videos are on YouTube, which bars automated access.",
+      "minutes": 10
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 15 of 18 figures found. Money figures come from the church's own 2025 annual report, with its general fund and special funds added together and money moved between them taken out. Property is left out, because the county asks for written permission to reuse its data. Debt is left for a person."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}

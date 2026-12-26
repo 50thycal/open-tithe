@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "slug": "walnut-hill-bethel-ct",
+  "church": {
+    "name": "Walnut Hill Community Church",
+    "legal_name": "Walnut Hill Community Church",
+    "denomination": "None named on its website",
+    "street_address": "156 Walnut Hill Rd, Bethel, CT 06801",
+    "city": "Bethel",
+    "region": "CT",
+    "country": "US",
+    "location": {
+      "lat": 41.407796,
+      "lng": -73.38083
+    },
+    "website": "https://walnuthillcc.org/",
+    "ein": "06-1072208",
+    "files_form_990": "no",
+    "attendance_estimate": 1324
+  },
+  "fiscal_year": 2025,
+  "fields": {
+    "revenue_total": {
+      "status": "self_reported",
+      "value": 5763250,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 4",
+          "accessed": "2026-12-26",
+          "quote": "Total revenues 4,532,491; 1,236,430; 5,768,921"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=20d29959-b794-4d43-ba30-2b27177d50b3",
+          "title": "ECFA member profile, 2025 column",
+          "accessed": "2026-12-26",
+          "quote": "Total Revenue $5,768,921.00"
+        }
+      ],
+      "note": "Whole church, all campuses. Gifts 5,692,843 + other income 70,407. The audit's own total is 5,768,921. This leaves out 5,671 of investment return, because the audit doesn't say how much of it was growth in value, so it is a minimum. It includes 246,300 of donated food; without the food it is 5,516,950. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025",
+      "minimum": true
+    },
+    "contributions": {
+      "status": "self_reported",
+      "value": 5692843,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 4",
+          "accessed": "2026-12-26",
+          "quote": "Cash and other financial assets 4,210,113; 1,236,430; 5,446,543. In-kind 246,300"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 9",
+          "accessed": "2026-12-26",
+          "quote": "Food donated by local supermarkets 246,300"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=20d29959-b794-4d43-ba30-2b27177d50b3",
+          "title": "ECFA member profile, 2025 column",
+          "accessed": "2026-12-26",
+          "quote": "Cash Donations $5,446,543.00; Noncash Donations $246,300.00"
+        }
+      ],
+      "note": "Money and stock given 5,446,543 + food donated by local supermarkets 246,300, priced at a national average of 1.97 a pound. Of the money, 1,236,430 was given for a set purpose. The church also says a group of families committed 1,100,000 over two years to a fundraiser called Prepare the Way; that is a pledge, and it doesn't say how much of it is in this year. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "other_income": {
+      "status": "self_reported",
+      "value": 70407,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 4",
+          "accessed": "2026-12-26",
+          "quote": "Rental income, net 31,157; Miscellaneous income, net 36,368; Interest 2,882"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 15",
+          "accessed": "2026-12-26",
+          "quote": "Rental income, net: 79,690; 48,533; 31,157. Miscellaneous income (loss), net: 119,217; 82,849; 36,368"
+        }
+      ],
+      "note": "Rent 31,157 + cafe, retreats, trips and other 36,368 + interest 2,882. The audit prints rent and the cafe line after their costs: before costs they were 79,690 and 119,217. Those costs aren't in total spending. Leaves out 5,671 of investment return that isn't split between growth and payouts, so this is a minimum. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025",
+      "minimum": true
+    },
+    "giving_outside_total": {
+      "status": "self_reported",
+      "value": 1308454,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Grants and other assistance 1,195,513; 45,267; 5,153; 1,245,933"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Benevolence and awards to others 55,938; 6,583; 62,521"
+        }
+      ],
+      "note": "Grants and other assistance 1,245,933 + help for people in need and awards 62,521. Most goes through Church in Action, the church's fund for local and worldwide partners. It includes 246,300 of donated food passed on through its food pantries; without the food it is 1,062,154. Leaves out 118,377 of pay for outreach staff. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "missions_giving": {
+      "status": "no_public_source",
+      "note": "Not split out. The audit has one line for grants and other assistance (1,245,933), which mixes worldwide missions, local charities and donated food. The church says it supports 37 partnerships in 30 nations, and that 422 families gave 1,006,699 to the fund for its local and global partners in its latest reporting year, but it doesn't say how much went to each kind. The full amount is in Given back (total)."
+    },
+    "benevolence": {
+      "status": "self_reported",
+      "value": 62521,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Benevolence and awards to others 55,938; 6,583; 62,521"
+        }
+      ],
+      "note": "The audit's line for benevolence and awards to others. It doesn't say how much of it was awards. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "community_programs": {
+      "status": "self_reported",
+      "value": 246300,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 9",
+          "accessed": "2026-12-26",
+          "quote": "The food was used as part of a food pantry operated by the Church and is included in Church in Action expenses"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2025/05/AR26-Report-R3B-SinglePages-ForWeb.pdf",
+          "title": "2026 annual report, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Approximately 859,252 pounds of food given out to nearly 1,160 families a month"
+        }
+      ],
+      "note": "Food donated by local supermarkets and used in the church's food pantry, at a national average of 1.97 a pound (125,045 pounds). A minimum: the cost of running the pantries, the after-school program and other free programs isn't published. The audit counts only the supermarket food. The church's 2026 report says about 859,252 pounds were given out at two campuses, with no value. Same money as part of Given back (total). Republishing terms unclear.",
+      "period": "Year ended June 30, 2025",
+      "minimum": true
+    },
+    "grants_to_orgs": {
+      "status": "no_public_source",
+      "note": "Not split out. Grants to local charities are inside one audit line, grants and other assistance (1,245,933), together with worldwide missions and donated food. The full amount is in Given back (total)."
+    },
+    "denominational_giving": {
+      "status": "no_public_source",
+      "note": "The church names no denomination on its website, in its beliefs or in its history, and its audit has no line for payments to one. The audit says it supports other churches in New England; any grants to them are in Given back (total)."
+    },
+    "expenses_total": {
+      "status": "self_reported",
+      "value": 6558422,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 4",
+          "accessed": "2026-12-26",
+          "quote": "Total expenses 6,558,422; 6,558,422; 6,508,694"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Depreciation expense 708,321; 30,938; 739,259; 729,423"
+        },
+        {
+          "type": "ecfa",
+          "url": "https://www.ecfa.org/find-a-member/member-profile/?id=20d29959-b794-4d43-ba30-2b27177d50b3",
+          "title": "ECFA member profile, 2025 column",
+          "accessed": "2026-12-26",
+          "quote": "Total Expenses $6,558,422.00"
+        }
+      ],
+      "note": "Whole church, all campuses. It includes 739,259 of depreciation, a yearly share of what buildings and equipment cost, not money paid out; without it, spending was 5,819,163. It also includes 246,300 of donated food given away. It was 6,508,694 the year before. Costs of the space and homes it rents out (48,533) and of the cafe, retreats and trips (82,849) are left out, because the audit takes them off income. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "staff_compensation_total": {
+      "status": "self_reported",
+      "value": 3203227,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Salaries, benefits and related taxes 3,203,227"
+        }
+      ],
+      "note": "Pay, benefits and payroll taxes for all staff at all campuses, as one figure. Outside consultants (31,137) and staff training (74,765) are separate. The church's 2026-27 budget plans 2,381,000 for pay and related costs, 18% less than the budget before it. That is a plan, not counted here. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "facilities_costs": {
+      "status": "self_reported",
+      "value": 674240,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 5",
+          "accessed": "2026-12-26",
+          "quote": "Campus occupancy costs 294,666; Campus repair and maintenance costs 318,794; Insurance expense 60,780"
+        }
+      ],
+      "note": "Running the campuses 294,666 + repairs and maintenance 318,794 + insurance 60,780. No building loan payments, because there is no loan. Leaves out depreciation (739,259), building work (see Building projects) and the costs of the space and homes it rents out (48,533). Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "production_tech": {
+      "status": "no_public_source",
+      "note": "No price is published. The audit gives 2,516,284 as the original cost of all furniture, fixtures and equipment, without saying how much is sound, video or lighting. It spent 106,978 on such things in the year. Communication and advertising (77,465) and technology support (102,484) are running costs, not gear."
+    },
+    "capital_projects": {
+      "status": "self_reported",
+      "value": 274596,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 12",
+          "accessed": "2026-12-26",
+          "quote": "Buildings and improvements 19,658,591; 19,383,995"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 6",
+          "accessed": "2026-12-26",
+          "quote": "Property and equipment acquisitions, net (381,574)"
+        }
+      ],
+      "note": "How much the cost of buildings and improvements rose in the year: 19,658,591 less 19,383,995. The audit doesn't list the projects. Another 106,978 went to furniture and equipment, for 381,574 in all. The 2026-27 budget allows up to 400,000 from building reserves for major repairs; that is a plan, not counted here. Republishing terms unclear.",
+      "period": "Year ended June 30, 2025"
+    },
+    "property_value": {
+      "status": "sourced",
+      "value": 16410100,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://bethel.ias-clt.com/parcel.detail.php?id=72%20105%201620",
+          "title": "Town of Bethel assessor database, parcel 72 105 16, 156 Walnut Hill Road",
+          "accessed": "2026-12-26",
+          "quote": "Appraised Land: $1,371,900.00; Appraised Bldg: $10,658,700.00; Appraised Total: $12,030,600.00"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/Search.aspx",
+          "title": "Town of New Milford assessor database, search 19 Dorwin Hill Rd",
+          "accessed": "2026-12-26",
+          "quote": "Appraisal $1,967,000; Valuation Year 2025"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://services3.arcgis.com/3FL1kr7L4LvwA2Kb/arcgis/rest/services/Connecticut_CAMA_and_Parcel_Layer_2025/FeatureServer/0/query?where=Owner+LIKE+%27%25WALNUT+HILL+COMM%25%27+AND+Town_Name+IN+%28%27Waterbury%27%2C%27Derby%27%29&outFields=Town_Name,Parcel_ID,Location,Owner,Assessed_Total,Appraised_Land,Appraised_Building,Appraised_Outbuilding,Valuation_Year,Collection_year&returnGeometry=false&f=json",
+          "title": "State of Connecticut parcel data 2025, Waterbury and Derby campuses",
+          "accessed": "2026-12-26",
+          "quote": "Waterbury: 33000; 1190800; 800. Derby: 50800; 293800; 6800"
+        }
+      ],
+      "note": "The towns' full appraised values: Bethel campus 12,030,600 + New Milford campus 1,967,000 + Waterbury campus 1,224,600 + Derby campus 351,400 + two vacant lots in Bethel 303,300 + two residential parcels 533,200. Connecticut taxes 70% of these values; the full value is used here. Bethel's values date from its 2022 revaluation. The church's own books show land and buildings at 21,116,633 before depreciation, which is what they cost, not what they are worth. The state's data is free to reuse; the Bethel and New Milford sites don't say. Republishing terms unclear.",
+      "period": "Bethel: 2022 revaluation. New Milford: 2025. Waterbury and Derby: state data 2025"
+    },
+    "property_parcels": {
+      "status": "sourced",
+      "value": 8,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "county_assessor",
+          "url": "https://bethel.ias-clt.com/parcel.detail.php?id=72%20105%201620",
+          "title": "Town of Bethel assessor database, parcel 72 105 16",
+          "accessed": "2026-12-26",
+          "quote": "Owner 1 Name: WALNUT HILL COMMUNITY CHURCH; Acres: 13.59"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://gis.vgsi.com/newmilfordct/Search.aspx",
+          "title": "Town of New Milford assessor database, search 19 Dorwin Hill Rd",
+          "accessed": "2026-12-26",
+          "quote": "Owner WALNUT HILL COMMUNITY CHURCH"
+        },
+        {
+          "type": "county_assessor",
+          "url": "https://services3.arcgis.com/3FL1kr7L4LvwA2Kb/arcgis/rest/services/Connecticut_CAMA_and_Parcel_Layer_2025/FeatureServer/0/query?where=Owner+LIKE+%27%25WALNUT+HILL+COMM%25%27+AND+Town_Name+IN+%28%27Waterbury%27%2C%27Derby%27%29&outFields=Town_Name,Parcel_ID,Location,Owner,Assessed_Total,Appraised_Land,Appraised_Building,Appraised_Outbuilding,Valuation_Year,Collection_year&returnGeometry=false&f=json",
+          "title": "State of Connecticut parcel data 2025, Waterbury and Derby campuses",
+          "accessed": "2026-12-26",
+          "quote": "274 BUNKER HILL AVE; 27 NINTH ST; Owner: WALNUT HILL COMMUNITY CHURCH"
+        }
+      ],
+      "note": "Four campuses (Bethel, New Milford, Waterbury and Derby), two vacant lots in Bethel, and 2 residential parcels. Searched by owner name across the whole state. The audit says the church owns three homes near the Bethel campus and rents them out. Republishing terms unclear.",
+      "period": "2025 state data and town records on December 26, 2026"
+    },
+    "other_assets": {
+      "status": "self_reported",
+      "value": 1766701,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 3",
+          "accessed": "2026-12-26",
+          "quote": "Cash and cash equivalents 1,754,387; Investments 12,314"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 14",
+          "accessed": "2026-12-26",
+          "quote": "Church in Action fund 669,368; To be released for specific purpose: 1,030,091"
+        }
+      ],
+      "note": "Cash 1,754,387 + investments 12,314. Of what the church holds, 1,030,091 was given for a set purpose, mostly for Church in Action (669,368). No aircraft or endowment is listed. Total assets, with land, buildings and equipment, were 14,297,299. Republishing terms unclear.",
+      "period": "June 30, 2025"
+    },
+    "debt_total": {
+      "status": "self_reported",
+      "value": 0,
+      "year": 2025,
+      "sources": [
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 3",
+          "accessed": "2026-12-26",
+          "quote": "Accounts payable and accrued expenses 166,321; Short-term lease liability, finance leases 17,135; TOTAL LIABILITIES 183,456"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 12",
+          "accessed": "2026-12-26",
+          "quote": "There were no amounts outstanding on the line of credit as of June 30, 2025 and 2024"
+        },
+        {
+          "type": "church_annual_report",
+          "url": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+          "title": "Audited financial statements, June 30, 2025, page 6",
+          "accessed": "2026-12-26",
+          "quote": "Finance leases (20,799); Net cash used in financing activities (20,799)"
+        }
+      ],
+      "note": "No loan. The church's balance sheet lists only unpaid bills (166,321) and an office equipment lease (17,135), and its cash flow for the year shows no loan payments. It has a 500,000 credit line at a bank with nothing borrowed on it. County or town loan records weren't searched. Republishing terms unclear.",
+      "period": "June 30, 2025"
+    }
+  },
+  "campaigns": [],
+  "search_log": [
+    {
+      "source_type": "other",
+      "query": "https://opentithe.vercel.app/api/churches",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "40 listed; this church is not on the site."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://walnuthillcc.org/robots.txt",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Open to all readers; asks for 10 seconds between pages."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://walnuthillcc.org/our-times-and-locations/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Name and address confirmed. Campuses in Bethel, New Milford, Derby (Valley) and Waterbury, plus online."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://walnuthillcc.org/give/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Links the audit, the 2026 annual report and the 2026-27 budget. No reuse terms seen."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://walnuthillcc.org/wp-content/uploads/2026/02/Financial.Audit_.2024.2025.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Signed audit with a clean opinion, January 8, 2026. All money figures come from it."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://walnuthillcc.org/wp-content/uploads/2025/05/AR26-Report-R3B-SinglePages-ForWeb.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2026 annual report. Food pantry, Church in Action gifts and partner counts."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://walnuthillcc.org/wp-content/uploads/2025/05/AR26-Finance-R3B-SinglePages-ForWeb.pdf",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "2026-27 budget: operating 3,724,000, whole budget 4,514,000. Plans only, so used in notes. Average weekly attendance is on page 6."
+    },
+    {
+      "source_type": "church_annual_report",
+      "query": "https://walnuthillcc.org/wp-content/uploads/2025/05/AR25-R5-Report-WEB.pdf",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "2025 annual report: no longer on the church's site. Nothing from it is used."
+    },
+    {
+      "source_type": "church_budget",
+      "query": "https://walnuthillcc.org/wp-content/uploads/2025/05/AR25-R6-Budget-WEB.pdf",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "2025-26 budget: no longer on the church's site. Nothing from it is used."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://walnuthillcc.org/church-in-action/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Supports local and worldwide partners. No amounts by partner."
+    },
+    {
+      "source_type": "church_website",
+      "query": "https://walnuthillcc.org/our-beliefs/",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No denomination named. The history page names none either."
+    },
+    {
+      "source_type": "ecfa",
+      "query": "https://www.ecfa.org/find-a-member/member-profile/?id=20d29959-b794-4d43-ba30-2b27177d50b3",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Member since December 31, 2018. Its 2025 totals match the audit exactly."
+    },
+    {
+      "source_type": "ministrywatch",
+      "query": "Web search: MinistryWatch \"Walnut Hill Community Church\" Bethel CT",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No profile came up."
+    },
+    {
+      "source_type": "propublica",
+      "query": "https://opentithe.vercel.app/api/lookup/990?q=Walnut+Hill+Community+Church&state=CT",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Tax exempt since 1983, no yearly returns listed. Churches don't have to file."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://bethel.ias-clt.com/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Owner search. One of the 7 results belongs to an unrelated company with a similar name and isn't counted."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://gis.vgsi.com/newmilfordct/Search.aspx",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "One parcel, the New Milford campus."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://catalog.data.gov/dataset/connecticut-cama-and-parcel-layer-2025",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "State parcel data for every town, public domain (CC0). Same Bethel parcels and values as the town, plus Waterbury and Derby."
+    },
+    {
+      "source_type": "county_assessor",
+      "query": "https://www.propertyrecordcards.com/",
+      "result": "blocked",
+      "date": "2026-12-26",
+      "note": "Derby's own record cards. The site's robots file turns all automated readers away, so it wasn't opened. The state data covers Derby."
+    },
+    {
+      "source_type": "integrator_case_study",
+      "query": "Web search: Walnut Hill Community Church Bethel CT sound, video or lighting installation",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "Nothing for this church."
+    },
+    {
+      "source_type": "news",
+      "query": "Web search: Walnut Hill Community Church Bethel, purchase, loan, expansion, lawsuit, grant",
+      "result": "not_found",
+      "date": "2026-12-26",
+      "note": "No story about this church's money. A 2026 story on a Bethel church expansion is about a different church."
+    },
+    {
+      "source_type": "other",
+      "query": "https://geocoding.geo.census.gov/geocoder/",
+      "result": "found",
+      "date": "2026-12-26",
+      "note": "Map point for 156 Walnut Hill Rd."
+    }
+  ],
+  "manual_lookups": [
+    {
+      "field": "production_tech",
+      "url": "https://walnuthillcc.org/our-times-and-locations/",
+      "finds": "What sound, video and lighting gear the church uses",
+      "steps": "Visit the Bethel campus, or watch a recent service online. Count cameras, screens, projectors, speakers and stage lights.",
+      "write_down": "The count of each, the campus and the date",
+      "why": "Person only: the videos are on YouTube, which bars automated access.",
+      "minutes": 10
+    },
+    {
+      "field": "revenue_total",
+      "url": "https://walnuthillcc.org/give/",
+      "finds": "The audit for the year ended June 30, 2026",
+      "steps": "Open the give page and look for a newer audit. The last one was signed in January and posted in February.",
+      "write_down": "The link and the year it covers",
+      "why": "Browser AI or person: on December 26, 2026 the newest was for June 30, 2025.",
+      "minutes": 2
+    }
+  ],
+  "church_response": {
+    "status": "none"
+  },
+  "contributions": [
+    {
+      "by": "anonymous",
+      "agent": "Claude",
+      "protocol_version": "1.8",
+      "kind": "research",
+      "date": "2026-12-26",
+      "summary": "First research run. 14 of 18 figures found. Money figures come from the church's own audit for the year ended June 30, 2025 and cover all campuses; property is from town and state records. Missions and local grants aren't split in the audit, and no price is published for sound and video gear."
+    }
+  ],
+  "last_updated": "2026-12-26"
+}
