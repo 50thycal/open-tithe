@@ -60,28 +60,40 @@ async function isSetUp(q: Q) {
   return t.there && (await q.query("select v from settings where k = 'schema'"))[0]?.v === TABLES_NOW;
 }
 
+/** The description, one statement at a time. */
+const STEPS = SCHEMA.split(/;\s*\n/).map((s) => s.trim()).filter(Boolean);
+/** Codes for "someone is using that table" and "another server just made that", which pass by themselves. */
+const PASSING = ["55P03", "40P01", "23505", "42P07", "42701", "42710"];
+
 /**
  * Creates or updates the tables, but only when their description has changed since it was last done here.
- * Doing it locks the tables for a moment, so doing it at every start would get in the way of people loading pages.
+ * Each statement runs on its own and lets go of its table straight away. Doing them all in one go would hold several
+ * tables while waiting for the next, and someone reading two of them would then wait for the set-up while it waits for them.
+ * If it stops halfway, nothing is noted as done and the next start goes through them again.
  */
 async function setUp(db: Db) {
-  for (let tries = 1; !(await isSetUp(db)); tries++) {
-    try {
-      await db.tx(async (q) => {
-        // Servers starting together take turns, and only the first has anything to do.
-        await q.query("select pg_advisory_xact_lock(7215501)");
-        if (await isSetUp(q)) return;
-        // Whoever is reading goes first: give way before the database has to stop one of the two.
-        await q.query("set local lock_timeout = '400ms'");
-        await q.query(SCHEMA);
-        await q.query("insert into settings (k, v) values ('schema', $1) on conflict (k) do update set v = excluded.v", [TABLES_NOW]);
-      });
-    } catch (e) {
-      const busy = ["55P03", "40P01"].includes((e as { code?: string }).code ?? "");
-      if (!busy || tries >= 12) throw e;
-      await new Promise((r) => setTimeout(r, 100 + Math.random() * 300));
-    }
-  }
+  if (await isSetUp(db)) return;
+  const end = Date.now() + 30000;
+  // Servers starting together take turns, and only the first has anything to do. This holds the turn, and no table.
+  await db.tx(async (turn) => {
+    await turn.query("select pg_advisory_xact_lock(7215501)");
+    if (await isSetUp(db)) return;
+    for (const step of STEPS)
+      for (;;) {
+        try {
+          await db.tx(async (q) => {
+            // Whoever comes to read this table waits behind the set-up, so it only waits a moment before letting them by.
+            await q.query("set local lock_timeout = '400ms'");
+            await q.query(step);
+          });
+          break;
+        } catch (e) {
+          if (!PASSING.includes((e as { code?: string }).code ?? "") || Date.now() > end) throw e;
+          await new Promise((r) => setTimeout(r, 100 + Math.random() * 300));
+        }
+      }
+    await db.query("insert into settings (k, v) values ('schema', $1) on conflict (k) do update set v = excluded.v", [TABLES_NOW]);
+  });
 }
 
 async function openMemory(): Promise<Db> {

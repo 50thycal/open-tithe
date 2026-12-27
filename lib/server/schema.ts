@@ -1,5 +1,6 @@
-// Created on first use, inside one transaction, so a new database needs no setup step. Run again only when this text changes.
-// Every statement must stay safe to run again on a database that already has data.
+// Created on first use, so a new database needs no setup step. Run again only when this text changes.
+// Each statement runs on its own (lib/server/db.ts), so it must be safe to run again on a database that already has data,
+// and the site must work if it stops after any of them. End each one with ";" at the end of a line, and no comment line that way.
 export const SCHEMA = `
 create table if not exists users (
   id text primary key,
